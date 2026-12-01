@@ -29732,6 +29732,7 @@
 0.0.0.0 45bet9.com
 0.0.0.0 45betbrasil.com
 0.0.0.0 45betpix.com
+0.0.0.0 45bfhoyi5.vklmczbgt.com
 0.0.0.0 45br-jogospg.com
 0.0.0.0 45br.bet
 0.0.0.0 45br0.com
@@ -49449,6 +49450,7 @@
 0.0.0.0 846win.net
 0.0.0.0 847-luck.com
 0.0.0.0 8473win.com
+0.0.0.0 847593.xyz
 0.0.0.0 847bet.app.br
 0.0.0.0 847bet.net
 0.0.0.0 847bet.net.br
@@ -59101,6 +59103,7 @@
 0.0.0.0 adpiq35fno.mejipogepotu.info
 0.0.0.0 adplay.live
 0.0.0.0 adqen.co
+0.0.0.0 adquirasuarecarga.online
 0.0.0.0 adr60q.bet
 0.0.0.0 adrenaline-canada-com.pages.dev
 0.0.0.0 adriannespain.com
@@ -59942,6 +59945,7 @@
 0.0.0.0 aldeia777.com
 0.0.0.0 aldeia777.org
 0.0.0.0 ale.monster
+0.0.0.0 aleatorio.website
 0.0.0.0 alecksjrplaye.online
 0.0.0.0 alecrimhd.top
 0.0.0.0 aleele.top
@@ -60232,6 +60236,7 @@
 0.0.0.0 alphaplaybr.com
 0.0.0.0 alphaplayer.ddns.net
 0.0.0.0 alphaplayoficial.com
+0.0.0.0 alphaplaypix.com
 0.0.0.0 alphaplayrecargatv.com
 0.0.0.0 alphaplaytv.com
 0.0.0.0 alphaplaytv.com.br
@@ -61169,6 +61174,7 @@
 0.0.0.0 appokpkr.vip
 0.0.0.0 appotter.shop
 0.0.0.0 appph777bet.com
+0.0.0.0 apprecarga.com.br
 0.0.0.0 apps.supremoplay.com.br
 0.0.0.0 apps26.site
 0.0.0.0 appsauratv.com
@@ -61586,6 +61592,7 @@
 0.0.0.0 asia88betwin.org
 0.0.0.0 asiabet7777join.site
 0.0.0.0 asiabet777pg.site
+0.0.0.0 asiafilme.com
 0.0.0.0 asialive88casino.com
 0.0.0.0 asian777.net
 0.0.0.0 asian999.com
@@ -62730,6 +62737,7 @@
 0.0.0.0 baixarfilmestorrent.tech
 0.0.0.0 baixarfilmestorrentgratis.com
 0.0.0.0 baixarseriestorrent.online
+0.0.0.0 baixartorrentfilmes.org
 0.0.0.0 baixartorrenthd.org
 0.0.0.0 baixartorrentshd.org
 0.0.0.0 baixarunitv.com
@@ -62758,6 +62766,7 @@
 0.0.0.0 baixefilmestorrentx.com
 0.0.0.0 baixefilmesviatorrent.info
 0.0.0.0 baixeryoucine.vip
+0.0.0.0 baixetorrentfilmes.org
 0.0.0.0 baixetorrenthd.net
 0.0.0.0 baixetorrenthds.org
 0.0.0.0 baixetorrents.net
@@ -68158,6 +68167,7 @@
 0.0.0.0 blowshop.co
 0.0.0.0 bloxgame.us
 0.0.0.0 blsofc.top
+0.0.0.0 bltbbh6cse.mabuboberahog.info
 0.0.0.0 bltpgn2uwldh.2cdn2604.online
 0.0.0.0 bltv.cloud
 0.0.0.0 blubluplay.site
@@ -71242,6 +71252,7 @@
 0.0.0.0 bts7.top
 0.0.0.0 btsgrg.top
 0.0.0.0 bttd12.com
+0.0.0.0 bttonyelo.net
 0.0.0.0 bttv.lat
 0.0.0.0 btv-center.com
 0.0.0.0 btv-play.com
@@ -71274,17 +71285,20 @@
 0.0.0.0 btvbrasil-oficial.com
 0.0.0.0 btvbrasil.com
 0.0.0.0 btvbrasilcenter.com
+0.0.0.0 btvcanais.shop
 0.0.0.0 btvcenter.com
 0.0.0.0 btvcenterbrasil.com
 0.0.0.0 btvcentral.com
 0.0.0.0 btvcentralbrasil.com
 0.0.0.0 btvip.org
 0.0.0.0 btvlojaoficial.com.br
+0.0.0.0 btvoficial.site
 0.0.0.0 btvoficial.store
 0.0.0.0 btvoficialbrasil.com
 0.0.0.0 btvplaybox.com
 0.0.0.0 btvsa-bangladesh.com
 0.0.0.0 btvstorebrasil.com
+0.0.0.0 btvsuporte.com.br
 0.0.0.0 bu0g0x.com
 0.0.0.0 bu1b8xx.com
 0.0.0.0 bu2k5x.com
@@ -72667,12 +72681,16 @@
 0.0.0.0 canaistop.biz
 0.0.0.0 canaistop.casa
 0.0.0.0 canaistop.club
+0.0.0.0 canaistop.help
+0.0.0.0 canaistop1.asia
 0.0.0.0 canaistop1.beer
 0.0.0.0 canaistop1.casa
+0.0.0.0 canaistop1.click
 0.0.0.0 canaistop1.digital
 0.0.0.0 canaistop1.live
 0.0.0.0 canaistop1.shop
 0.0.0.0 canaistop1.xyz
+0.0.0.0 canaistop2.asia
 0.0.0.0 canaistop2.shop
 0.0.0.0 canaistophd.beer
 0.0.0.0 canaistophd.casa
@@ -74521,6 +74539,7 @@
 0.0.0.0 cineflickcard.com.br
 0.0.0.0 cineflickfilmes.com
 0.0.0.0 cineflicktv.com
+0.0.0.0 cineflix.best
 0.0.0.0 cineflix.group
 0.0.0.0 cineflix.pro
 0.0.0.0 cineflixfilmes.net
@@ -74868,6 +74887,7 @@
 0.0.0.0 classiptv.com
 0.0.0.0 clau.stream
 0.0.0.0 claudecanais.shop
+0.0.0.0 claudecanais.top
 0.0.0.0 claxys.info
 0.0.0.0 claze-br.com
 0.0.0.0 claze-brasil.com
@@ -75990,6 +76010,7 @@
 0.0.0.0 crfboi.one
 0.0.0.0 crh916.bet
 0.0.0.0 cria777.vip
+0.0.0.0 criades.com.br
 0.0.0.0 criar777.app
 0.0.0.0 criar777.co
 0.0.0.0 criar777.net
@@ -77677,6 +77698,7 @@
 0.0.0.0 dezpila.website
 0.0.0.0 dezpila.wiki
 0.0.0.0 dezpila.world
+0.0.0.0 dezpila.wtf
 0.0.0.0 dezpilabr.com
 0.0.0.0 dezpilaoficial.com
 0.0.0.0 dezpilaoficial.com.br
@@ -77861,6 +77883,7 @@
 0.0.0.0 digital-igaming-selot369net.pages.dev
 0.0.0.0 digitalbox2525.top
 0.0.0.0 digitalbrconectplay.win
+0.0.0.0 digitalcods.site
 0.0.0.0 digitalp33.com
 0.0.0.0 digitalplayer.top
 0.0.0.0 digitalrecs.site
@@ -78552,6 +78575,7 @@
 0.0.0.0 dontorrent.channel
 0.0.0.0 dontorrent.meme
 0.0.0.0 dontorrent.moi
+0.0.0.0 dontorrent.shopping
 0.0.0.0 donuts777pg.com.br
 0.0.0.0 donutspg.com
 0.0.0.0 donutspg.net
@@ -79162,6 +79186,7 @@
 0.0.0.0 dunpg.com
 0.0.0.0 duo1000.top
 0.0.0.0 duoplay.bet
+0.0.0.0 duosat-oficial.com
 0.0.0.0 duosat.online
 0.0.0.0 duosatoficialbrasil.com
 0.0.0.0 duplex.fun
@@ -79196,6 +79221,7 @@
 0.0.0.0 dvdplay2.com
 0.0.0.0 dvml.4jf9fevm.com
 0.0.0.0 dvml.4jf9fevm.com.br
+0.0.0.0 dvnn2doda.df87549tk.com
 0.0.0.0 dvrecargas.shop
 0.0.0.0 dvslots.com
 0.0.0.0 dvsluionpkme.cdncdn4.online
@@ -79497,6 +79523,7 @@
 0.0.0.0 e42oymy8bg6.cc
 0.0.0.0 e445x6chtm.cc
 0.0.0.0 e44i2dc.zosqdyfvp.com
+0.0.0.0 e44i2dc01.vhxdcyfgw.com
 0.0.0.0 e45e.com
 0.0.0.0 e487qj.com
 0.0.0.0 e4a9b0.bet
@@ -79706,6 +79733,7 @@
 0.0.0.0 eaicloud.tv
 0.0.0.0 eaicloudoficial.com
 0.0.0.0 eaicloudshop.com.br
+0.0.0.0 eaicloudstore.com
 0.0.0.0 eaigosite.xyz
 0.0.0.0 eaigosite2.xyz
 0.0.0.0 eaitv.cloud
@@ -79983,6 +80011,7 @@
 0.0.0.0 ee998888.com
 0.0.0.0 ee99927.com
 0.0.0.0 ee999998.com
+0.0.0.0 ee9a7718c17fb74335a338aa10e79a91.dyntiptoe.net
 0.0.0.0 eeapg.app.br
 0.0.0.0 eeapg.com
 0.0.0.0 eebbkf.bet
@@ -80193,6 +80222,7 @@
 0.0.0.0 efvfmo5m94.ruhojodewugufuju.info
 0.0.0.0 efvfmo5m94.ruworajopapicaf.info
 0.0.0.0 efvfmo5m94.sabojusugamawev.info
+0.0.0.0 efvfmo5m94.sakagulokagacopo.info
 0.0.0.0 efvfmo5m94.serarafidakosuhi.info
 0.0.0.0 efvfmo5m94.sesetadupodoc.info
 0.0.0.0 efvfmo5m94.sibonihuravojac.info
@@ -80576,6 +80606,7 @@
 0.0.0.0 embedtv.cc
 0.0.0.0 embedtv.cv
 0.0.0.0 embedtv.lat
+0.0.0.0 embedzaum.st
 0.0.0.0 embeleze.top
 0.0.0.0 ember777.com
 0.0.0.0 emberbet-de.de
@@ -80702,6 +80733,7 @@
 0.0.0.0 entrar.cc
 0.0.0.0 entrarapp.xyz
 0.0.0.0 entregador.bet
+0.0.0.0 entregafacil.online
 0.0.0.0 entrelatierrayelcielo-aviso.pages.dev
 0.0.0.0 entrenocaso.com
 0.0.0.0 entretenho.bet
@@ -81391,6 +81423,7 @@
 0.0.0.0 express-planos.store
 0.0.0.0 express-recarga.com
 0.0.0.0 express-recarga.store
+0.0.0.0 express-xplus.shop
 0.0.0.0 expressplay.shop
 0.0.0.0 expresssd.top
 0.0.0.0 expresssdj.top
@@ -82318,6 +82351,7 @@
 0.0.0.0 federalsports.online
 0.0.0.0 feeder.jinbox.nl
 0.0.0.0 feedhop.io
+0.0.0.0 feelfilmes.com
 0.0.0.0 fefd35.bet
 0.0.0.0 fefeduda.online
 0.0.0.0 feft425.top
@@ -82370,6 +82404,7 @@
 0.0.0.0 fenixplusclub.net
 0.0.0.0 fenixtvnet1.shop
 0.0.0.0 fenixtvnet1.top
+0.0.0.0 fenixxb.com
 0.0.0.0 fennelpg.com
 0.0.0.0 fennelpg.net
 0.0.0.0 fentoplay2.com
@@ -82898,6 +82933,7 @@
 0.0.0.0 filmeflix.cloud
 0.0.0.0 filmeflix.forum
 0.0.0.0 filmeflix.homes
+0.0.0.0 filmeflix.work
 0.0.0.0 filmeflix1.site
 0.0.0.0 filmefox.net
 0.0.0.0 filmehd.cc
@@ -83813,6 +83849,7 @@
 0.0.0.0 fotretecv.online
 0.0.0.0 fourmore1.site
 0.0.0.0 fourpg.com
+0.0.0.0 fovdmhwu.sea4fpnhxv.com
 0.0.0.0 fovp459.top
 0.0.0.0 fox-play.top
 0.0.0.0 fox1.xyz
@@ -84516,6 +84553,7 @@
 0.0.0.0 fute-max.pro
 0.0.0.0 futeblox.app
 0.0.0.0 futeblox.com
+0.0.0.0 futeblox.online
 0.0.0.0 futebol-777.com
 0.0.0.0 futebol-pg.com
 0.0.0.0 futebol24h.com.br
@@ -84524,12 +84562,15 @@
 0.0.0.0 futebolaovivo.shop
 0.0.0.0 futebolarte-777.com
 0.0.0.0 futebolbr.bet
+0.0.0.0 futebolgratis.online
 0.0.0.0 futebolgratuito.app
 0.0.0.0 futebolgratuito.co
 0.0.0.0 futebolgratuito.net
 0.0.0.0 futebolgratuito.org
 0.0.0.0 futebolgratuitobrasil.com
 0.0.0.0 futebollaovivo.online
+0.0.0.0 futebolplayhd.app
+0.0.0.0 futebolplayhd.biz
 0.0.0.0 futebolplayhd.cyou
 0.0.0.0 futebolplayhd.lat
 0.0.0.0 futebolplayhd.ooo
@@ -84635,6 +84676,7 @@
 0.0.0.0 futemax.koeln
 0.0.0.0 futemax.kred
 0.0.0.0 futemax.lease
+0.0.0.0 futemax.lighting
 0.0.0.0 futemax.limited
 0.0.0.0 futemax.living
 0.0.0.0 futemax.london
@@ -84695,6 +84737,7 @@
 0.0.0.0 futemax95.shop
 0.0.0.0 futemax99.shop
 0.0.0.0 futemaxaovivo.com
+0.0.0.0 futemaxapp.top
 0.0.0.0 futemaxbr.cc
 0.0.0.0 futemaxbr.lat
 0.0.0.0 futemaxbr.lol
@@ -84722,6 +84765,7 @@
 0.0.0.0 futemaxpr.org
 0.0.0.0 futemaxsp.app
 0.0.0.0 futemaxsp.site
+0.0.0.0 futemaxtv.cfd
 0.0.0.0 futemaxtv.fail
 0.0.0.0 futemaxtv.fun
 0.0.0.0 futemaxtv.lol
@@ -84729,8 +84773,12 @@
 0.0.0.0 futemaxtv.sbs
 0.0.0.0 futemaxtv.show
 0.0.0.0 futemaxtv.vip
+0.0.0.0 futemaxvip.top
+0.0.0.0 futemaxx.fail
+0.0.0.0 futemaxx.rest
 0.0.0.0 futemaxx.shop
 0.0.0.0 futemaxx.top
+0.0.0.0 futemaxx.vip
 0.0.0.0 futemaxxx.top
 0.0.0.0 futemaxxxx.top
 0.0.0.0 futesportes.bet
@@ -86098,6 +86146,7 @@
 0.0.0.0 getbet.com
 0.0.0.0 getcassinobet.com
 0.0.0.0 getfliff.com
+0.0.0.0 getforce.in
 0.0.0.0 getopenplay.xyz
 0.0.0.0 getouts1.sbs
 0.0.0.0 getrush2.xyz
@@ -86105,6 +86154,7 @@
 0.0.0.0 getvideo.com.br
 0.0.0.0 getvideo.su
 0.0.0.0 getxyz.xyz
+0.0.0.0 getyoucine.net
 0.0.0.0 getytvideos.org
 0.0.0.0 geu777.cc
 0.0.0.0 geu777.club
@@ -86824,6 +86874,7 @@
 0.0.0.0 goingbet.co
 0.0.0.0 goingbetvip.com
 0.0.0.0 goiptv.co
+0.0.0.0 goiptvbrasil.com
 0.0.0.0 gojosatorupg.com
 0.0.0.0 gokartpg.bet
 0.0.0.0 gokkenroyaleslotplay-mobile1.com
@@ -87813,6 +87864,7 @@
 0.0.0.0 h3f8q1v6k9.lojedukipavo.info
 0.0.0.0 h3f8q1v6k9.nubisawupode.info
 0.0.0.0 h3f8q1v6k9.pafodimomusaloji.info
+0.0.0.0 h3f8q1v6k9.recitocejemutu.info
 0.0.0.0 h3f8q1v6k9.revumopesahuri.info
 0.0.0.0 h3f8q1v6k9.rokobibucewe.info
 0.0.0.0 h3f8q1v6k9.roramilacojori.info
@@ -88337,6 +88389,7 @@
 0.0.0.0 hdl4012.click
 0.0.0.0 hdl4012central.online
 0.0.0.0 hdl94lu.click
+0.0.0.0 hdmad.com
 0.0.0.0 hdmaster34.lat
 0.0.0.0 hdmo2.com
 0.0.0.0 hdmovie.me
@@ -89767,6 +89820,7 @@
 0.0.0.0 hypeflixone.com
 0.0.0.0 hypeflixonline.biz
 0.0.0.0 hypeflixplus.biz
+0.0.0.0 hypeflixpro.com
 0.0.0.0 hypeflixtop.com
 0.0.0.0 hypeflixtv.biz
 0.0.0.0 hypeflixtv.watch
@@ -90677,6 +90731,7 @@
 0.0.0.0 ilvip20.net
 0.0.0.0 ilvips.com
 0.0.0.0 ilvyk3paect2.kst14.click
+0.0.0.0 imaculadafilmes.com
 0.0.0.0 image-nette.online
 0.0.0.0 image-storage-31.imgcontent.xyz
 0.0.0.0 imagensmilitares1.com.br
@@ -93107,6 +93162,7 @@
 0.0.0.0 jpjanhu.snjqxztkd.com
 0.0.0.0 jpl1524kuv.gekepapagirav.info
 0.0.0.0 jplay888.net
+0.0.0.0 jplayyplanos.online
 0.0.0.0 jpmarcascl.xyz
 0.0.0.0 jpmarcasrf.top
 0.0.0.0 jpnation.win
@@ -101850,6 +101906,7 @@
 0.0.0.0 luly.lat
 0.0.0.0 luly2caldeirao.com
 0.0.0.0 lulymaistv.skin
+0.0.0.0 lumaplay.top
 0.0.0.0 lumbung4d.bet
 0.0.0.0 lumecolors.id
 0.0.0.0 lumo.rest
@@ -103490,6 +103547,7 @@
 0.0.0.0 megafilmeshd50.study
 0.0.0.0 megafilmeshdflix.online
 0.0.0.0 megafilmeshdgratis.art
+0.0.0.0 megafilmeshds.com
 0.0.0.0 megafirereality.com
 0.0.0.0 megafishwin.net
 0.0.0.0 megaflix1.site
@@ -104808,6 +104866,7 @@
 0.0.0.0 movielikers.com
 0.0.0.0 movielive.info
 0.0.0.0 movielumina.com
+0.0.0.0 moviemad3.com
 0.0.0.0 moviemaniak.com
 0.0.0.0 moviemaster-hd.com
 0.0.0.0 moviemoza.com
@@ -105201,6 +105260,7 @@
 0.0.0.0 multicanais.yachts
 0.0.0.0 multicanais.zip
 0.0.0.0 multicanais2.lat
+0.0.0.0 multicanaisbrasil.com
 0.0.0.0 multicanaishd.ac
 0.0.0.0 multicanaishd.ae
 0.0.0.0 multicanaishd.army
@@ -105260,9 +105320,11 @@
 0.0.0.0 multicanaistv.autos
 0.0.0.0 multicanaistv.bio
 0.0.0.0 multicanaistv.boats
+0.0.0.0 multicanaistv.cam
 0.0.0.0 multicanaistv.forum
 0.0.0.0 multicanaistv.my
 0.0.0.0 multicanaistv.pics
+0.0.0.0 multicanaistv.quest
 0.0.0.0 multicanaistv.sbs
 0.0.0.0 multicanaistv.wiki
 0.0.0.0 multicanalpro.com
@@ -106529,6 +106591,7 @@
 0.0.0.0 nexoria.top
 0.0.0.0 nexotvplus.com
 0.0.0.0 nexplanos.com
+0.0.0.0 nexrecargas.com
 0.0.0.0 nextcdn.click
 0.0.0.0 nextertv.top
 0.0.0.0 nextfive.top
@@ -107220,11 +107283,13 @@
 0.0.0.0 nozpg777.vip
 0.0.0.0 np-streamingofficial.shop
 0.0.0.0 np.s25-cloudfront-net.lat
+0.0.0.0 np.sv-nl-02-cloudfront-net.lat
 0.0.0.0 np4dbsfr1cc.com
 0.0.0.0 npay.top
 0.0.0.0 npbouhn8g.cc
 0.0.0.0 npejnw.com
 0.0.0.0 npg8ju.com
+0.0.0.0 nphd.blog
 0.0.0.0 nphd.online
 0.0.0.0 npixbet.com
 0.0.0.0 npl777.vip
@@ -107723,6 +107788,7 @@
 0.0.0.0 offstreamm.top
 0.0.0.0 ofh0qurjmn.tufanubikafiriwe.info
 0.0.0.0 oficialbriza.fun
+0.0.0.0 oficialbtvshop.com
 0.0.0.0 oficialdezpila.com.br
 0.0.0.0 oficialdezpilas.com.br
 0.0.0.0 oficialfactor4kpro.com
@@ -110628,10 +110694,12 @@
 0.0.0.0 pelisflix.living
 0.0.0.0 pelisflix1.cool
 0.0.0.0 pelisflix1.dog
+0.0.0.0 pelisflix1.guru
 0.0.0.0 pelisflix1.kim
 0.0.0.0 pelisflix1.love
 0.0.0.0 pelisflix1.quest
 0.0.0.0 pelisflix1.surf
+0.0.0.0 pelisflix1.team
 0.0.0.0 pelisflix1.today
 0.0.0.0 pelisflix200.bid
 0.0.0.0 pelisflix200.city
@@ -113012,6 +113080,7 @@
 0.0.0.0 pobreflix.cards
 0.0.0.0 pobreflix.cat
 0.0.0.0 pobreflix.courses
+0.0.0.0 pobreflix.deal
 0.0.0.0 pobreflix.design
 0.0.0.0 pobreflix.email
 0.0.0.0 pobreflix.events
@@ -113021,6 +113090,8 @@
 0.0.0.0 pobreflix.house
 0.0.0.0 pobreflix.irish
 0.0.0.0 pobreflix.latino
+0.0.0.0 pobreflix.lifestyle
+0.0.0.0 pobreflix.loan
 0.0.0.0 pobreflix.pictures
 0.0.0.0 pobreflix.productions
 0.0.0.0 pobreflix.racing
@@ -113043,6 +113114,7 @@
 0.0.0.0 pobreflix50.xyz
 0.0.0.0 pobreflix67.xyz
 0.0.0.0 pobreflixbiz.com
+0.0.0.0 pobreflixbr.click
 0.0.0.0 pobreflixbr.my
 0.0.0.0 pobreflixbrasil.makeup
 0.0.0.0 pobreflixbrasil.pro
@@ -113103,6 +113175,7 @@
 0.0.0.0 pobreflixtv.casino
 0.0.0.0 pobreflixtv.ceo
 0.0.0.0 pobreflixtv.chat
+0.0.0.0 pobreflixtv.cheap
 0.0.0.0 pobreflixtv.christmas
 0.0.0.0 pobreflixtv.city
 0.0.0.0 pobreflixtv.codes
@@ -113117,6 +113190,7 @@
 0.0.0.0 pobreflixtv.download
 0.0.0.0 pobreflixtv.email
 0.0.0.0 pobreflixtv.fast
+0.0.0.0 pobreflixtv.fitness
 0.0.0.0 pobreflixtv.food
 0.0.0.0 pobreflixtv.futbol
 0.0.0.0 pobreflixtv.garden
@@ -113150,19 +113224,24 @@
 0.0.0.0 pobreflixtv.tires
 0.0.0.0 pobreflixtv.website
 0.0.0.0 pobreflixtv.yachts
+0.0.0.0 pobreflixtv1filmes.com
 0.0.0.0 pobreflixtvbiz.com
+0.0.0.0 pobreflixtvfilmes.com
 0.0.0.0 pobreflixtvfit.live
 0.0.0.0 pobreflixtvfree.baby
 0.0.0.0 pobreflixtvfree.best
+0.0.0.0 pobreflixtvfree.cc
 0.0.0.0 pobreflixtvfree.cfd
 0.0.0.0 pobreflixtvfree.click
 0.0.0.0 pobreflixtvfree.com
 0.0.0.0 pobreflixtvfree.cv
+0.0.0.0 pobreflixtvfree.lat
 0.0.0.0 pobreflixtvfree.lol
 0.0.0.0 pobreflixtvfree.net
 0.0.0.0 pobreflixtvfree.quest
 0.0.0.0 pobreflixtvfree.space
 0.0.0.0 pobreflixtvfree.surf
+0.0.0.0 pobreflixtvfree.xyz
 0.0.0.0 pobreflixtvgo.beer
 0.0.0.0 pobreflixtvhd.bid
 0.0.0.0 pobreflixtvhd.lat
@@ -113589,6 +113668,7 @@
 0.0.0.0 portalpresentes.com
 0.0.0.0 portalprobr.fun
 0.0.0.0 portalrecargas.store
+0.0.0.0 portalrecargasunitv.com.br
 0.0.0.0 portalscore.pro
 0.0.0.0 portalstrees.com
 0.0.0.0 portaltorrent.com
@@ -114593,6 +114673,7 @@
 0.0.0.0 q218ob.9betyz88.com
 0.0.0.0 q26r85.com
 0.0.0.0 q2ncs8.com
+0.0.0.0 q2riemga.p38ispifr.com
 0.0.0.0 q2t4.sfcqhf.com
 0.0.0.0 q2usjb9.com
 0.0.0.0 q2x8k5.com
@@ -116214,7 +116295,9 @@
 0.0.0.0 recargaboxplayx.com
 0.0.0.0 recargabra.shop
 0.0.0.0 recargacentral.site
+0.0.0.0 recargacerta.online
 0.0.0.0 recargaconecta.online
+0.0.0.0 recargadeunitv.com.br
 0.0.0.0 recargadigitalbr.site
 0.0.0.0 recargadigitalnova.com
 0.0.0.0 recargadigitalstart.com
@@ -116245,12 +116328,14 @@
 0.0.0.0 recargaredeuni.store
 0.0.0.0 recargas.digital
 0.0.0.0 recargas.top
+0.0.0.0 recargasalenova.com
 0.0.0.0 recargasbluetv.com.br
 0.0.0.0 recargascine.com
 0.0.0.0 recargascine.store
 0.0.0.0 recargasdigitais.com
 0.0.0.0 recargasdigital.com
 0.0.0.0 recargasdigital.shop
+0.0.0.0 recargasdigitalstart.com
 0.0.0.0 recargasdochina.app
 0.0.0.0 recargasdochina.com
 0.0.0.0 recargasfacil.info
@@ -116298,6 +116383,7 @@
 0.0.0.0 recargasupk.com
 0.0.0.0 recargasups.com
 0.0.0.0 recargasuptvbox.com
+0.0.0.0 recargasuptvboxa.com
 0.0.0.0 recargasvip.live
 0.0.0.0 recargasyoucine.com
 0.0.0.0 recargatv.store
@@ -116313,6 +116399,7 @@
 0.0.0.0 recargaunitv.com.br
 0.0.0.0 recargaunitv.net.br
 0.0.0.0 recargaunitv.org
+0.0.0.0 recargaunitv.space
 0.0.0.0 recargaunitv2026.com
 0.0.0.0 recargaunitv2027.com
 0.0.0.0 recargaunitv24h.com.br
@@ -116427,6 +116514,7 @@
 0.0.0.0 redecanais.men
 0.0.0.0 redecanais.monster
 0.0.0.0 redecanais.nexus
+0.0.0.0 redecanais.now
 0.0.0.0 redecanais.org.im
 0.0.0.0 redecanais.party
 0.0.0.0 redecanais.phd
@@ -116437,6 +116525,8 @@
 0.0.0.0 redecanais.quest
 0.0.0.0 redecanais.red
 0.0.0.0 redecanais.reisen
+0.0.0.0 redecanais.ro
+0.0.0.0 redecanais.sk
 0.0.0.0 redecanais.social
 0.0.0.0 redecanais.solutions
 0.0.0.0 redecanais.soy
@@ -116444,6 +116534,7 @@
 0.0.0.0 redecanais.study
 0.0.0.0 redecanais.surf
 0.0.0.0 redecanais.sx
+0.0.0.0 redecanais.tf
 0.0.0.0 redecanais.tires
 0.0.0.0 redecanais.tr
 0.0.0.0 redecanais.tv.in
@@ -116456,6 +116547,7 @@
 0.0.0.0 redecanaisbluray.bond
 0.0.0.0 redecanaisbluray.monster
 0.0.0.0 redecanaisbr.shop
+0.0.0.0 redecanaisby.cv
 0.0.0.0 redecanaisby.dog
 0.0.0.0 redecanaiseu.baby
 0.0.0.0 redecanaisfhd.my
@@ -116469,6 +116561,7 @@
 0.0.0.0 redecanaishd.club
 0.0.0.0 redecanaishd.courses
 0.0.0.0 redecanaishd.date
+0.0.0.0 redecanaishd.diy
 0.0.0.0 redecanaishd.forum
 0.0.0.0 redecanaishd.garden
 0.0.0.0 redecanaishd.gay
@@ -116477,6 +116570,7 @@
 0.0.0.0 redecanaishd.homes
 0.0.0.0 redecanaishd.lifestyle
 0.0.0.0 redecanaishd.living
+0.0.0.0 redecanaishd.locker
 0.0.0.0 redecanaishd.makeup
 0.0.0.0 redecanaishd.monster
 0.0.0.0 redecanaishd.onl
@@ -116587,9 +116681,11 @@
 0.0.0.0 redetoons.org
 0.0.0.0 redetoons.pl
 0.0.0.0 redetoons.press
+0.0.0.0 redetoons.pw
 0.0.0.0 redetoons.red
 0.0.0.0 redetoons.space
 0.0.0.0 redetoons.store
+0.0.0.0 redetoons.tf
 0.0.0.0 redetoons.tv
 0.0.0.0 redetoons.watch
 0.0.0.0 redetoons.win
@@ -119375,6 +119471,7 @@
 0.0.0.0 seriesflixhd.bid
 0.0.0.0 seriesflixhd.boats
 0.0.0.0 seriesflixhd.casa
+0.0.0.0 seriesflixhd.cfd
 0.0.0.0 seriesflixhd.hair
 0.0.0.0 seriesflixhd.ink
 0.0.0.0 seriesflixhd.lol
@@ -119395,11 +119492,13 @@
 0.0.0.0 seriesflixonline.biz
 0.0.0.0 seriesflixplay.com
 0.0.0.0 seriesflixpop.com
+0.0.0.0 seriesflixpro.com
 0.0.0.0 seriesflixs.us
 0.0.0.0 seriesflixtv.se
 0.0.0.0 seriesflixweb.asia
 0.0.0.0 seriesflixweb.cfd
 0.0.0.0 seriesflixweb.com
+0.0.0.0 seriesflixweb.garden
 0.0.0.0 seriesflixweb.ink
 0.0.0.0 seriesflv.sbs
 0.0.0.0 seriesmp4.club
@@ -119744,6 +119843,7 @@
 0.0.0.0 shopnet.com.mx
 0.0.0.0 shopperclickworld1098.top
 0.0.0.0 shoppingbee.nl
+0.0.0.0 shoppingkey.shop
 0.0.0.0 shoppingvpn.com
 0.0.0.0 shorekeeper.app
 0.0.0.0 shortsdown.com
@@ -121142,6 +121242,7 @@
 0.0.0.0 spnsd4.bet
 0.0.0.0 spooktv09.top
 0.0.0.0 sporeach.sbs
+0.0.0.0 sporrtsonline.top
 0.0.0.0 sport-bet.club
 0.0.0.0 sport-bet.net
 0.0.0.0 sport-bola-pemula.lp-pool-dewi8.pages.dev
@@ -121716,6 +121817,7 @@
 0.0.0.0 starplaydn.top
 0.0.0.0 starplayfilmes.club
 0.0.0.0 starplayoficial.com
+0.0.0.0 starplaytv.app.br
 0.0.0.0 starplayweb.online
 0.0.0.0 starpriime.online
 0.0.0.0 starqtests.com
@@ -122201,6 +122303,7 @@
 0.0.0.0 superflix49.lol
 0.0.0.0 superflix50.lol
 0.0.0.0 superflix53.lol
+0.0.0.0 superflix55.lol
 0.0.0.0 superflixapi.baby
 0.0.0.0 superflixapi.beer
 0.0.0.0 superflixapi.boats
@@ -123073,6 +123176,7 @@
 0.0.0.0 taka777.bet
 0.0.0.0 taka777.org
 0.0.0.0 takebet.vip
+0.0.0.0 takegot.net
 0.0.0.0 takogflag.net
 0.0.0.0 talaopg.app
 0.0.0.0 talaopg.com
@@ -123271,6 +123375,7 @@
 0.0.0.0 tdad2.top
 0.0.0.0 tdbleo95.me
 0.0.0.0 tdc-bonn.de
+0.0.0.0 tdeqnak2lm.nabojaravisasov.info
 0.0.0.0 tdevrocks.com.br
 0.0.0.0 tdg555.top
 0.0.0.0 tdgra.cy16nyc0.com
@@ -124487,11 +124592,13 @@
 0.0.0.0 torrentfilmesx.top
 0.0.0.0 torrentgalaxy-official.is
 0.0.0.0 torrentgalaxy.hair
+0.0.0.0 torrentkong.cc
 0.0.0.0 torrentsfilmehd.net
 0.0.0.0 torrentsfilmeshd.com
 0.0.0.0 torrentsfilmeshds.com
 0.0.0.0 torrentsfilmeshds.net
 0.0.0.0 torrentsfilmeshds.org
+0.0.0.0 torrentxfilmes.com
 0.0.0.0 torrentzz.com
 0.0.0.0 torresbet.com
 0.0.0.0 torresmo77.top
@@ -125734,6 +125841,7 @@
 0.0.0.0 u9efz6z.com
 0.0.0.0 u9fu4yy5.com
 0.0.0.0 u9h4fx.com
+0.0.0.0 u9ion.xyz
 0.0.0.0 u9ion01.online
 0.0.0.0 u9n0sfx.com
 0.0.0.0 u9q28m.com
@@ -126229,6 +126337,7 @@
 0.0.0.0 umm9.com
 0.0.0.0 umm9.org
 0.0.0.0 umm99.com
+0.0.0.0 umpassinhoafrente.com.br
 0.0.0.0 umpkcatr0b1.h34560.top
 0.0.0.0 umq8t0f8.com
 0.0.0.0 umry3i7drdoo.longt.shop
@@ -126464,9 +126573,11 @@
 0.0.0.0 unitv-recargas.club
 0.0.0.0 unitv-recargas.shop
 0.0.0.0 unitv-renova.lat
+0.0.0.0 unitv.beer
 0.0.0.0 unitv.cam
 0.0.0.0 unitv.cards
 0.0.0.0 unitv.codes
+0.0.0.0 unitv.eat
 0.0.0.0 unitv.gifts
 0.0.0.0 unitv.mrabelo-dev.xyz
 0.0.0.0 unitv.pics
@@ -126525,6 +126636,7 @@
 0.0.0.0 unitvfut.app
 0.0.0.0 unitvgame.shop
 0.0.0.0 unitvgift.com.br
+0.0.0.0 unitvgooficial.com
 0.0.0.0 unitvinstalar.com.br
 0.0.0.0 unitvip.com.br
 0.0.0.0 unitvld.shop
@@ -126543,6 +126655,7 @@
 0.0.0.0 unitvnetweb.yuurw.com
 0.0.0.0 unitvnetwork.org
 0.0.0.0 unitvoficial.cards
+0.0.0.0 unitvoficial.casa
 0.0.0.0 unitvoficial.digital
 0.0.0.0 unitvoficial.net.br
 0.0.0.0 unitvoficial.org
@@ -126560,6 +126673,7 @@
 0.0.0.0 unitvplay.net
 0.0.0.0 unitvplay.online
 0.0.0.0 unitvpllanoos.shop
+0.0.0.0 unitvpremium.com.br
 0.0.0.0 unitvpremium.io
 0.0.0.0 unitvpro.shop
 0.0.0.0 unitvpro.smartpos.app
@@ -126582,6 +126696,7 @@
 0.0.0.0 unitvrecargas.pro
 0.0.0.0 unitvrecargas.shop
 0.0.0.0 unitvrecargashop.com.br
+0.0.0.0 unitvrecargatv.com
 0.0.0.0 unitvreenovee.shop
 0.0.0.0 unitvrenoveaqui.shop
 0.0.0.0 unitvrevendas.com
@@ -126589,6 +126704,7 @@
 0.0.0.0 unitvs.net
 0.0.0.0 unitvs.top
 0.0.0.0 unitvsmart.com.br
+0.0.0.0 unitvstreaming.com
 0.0.0.0 unitvteste.com.br
 0.0.0.0 unitvteste.online
 0.0.0.0 unitvz.com
@@ -127041,6 +127157,7 @@
 0.0.0.0 uuuu2233.com
 0.0.0.0 uuuu777.net.br
 0.0.0.0 uuuujogo.bet
+0.0.0.0 uuxcep.ka26v9du.com
 0.0.0.0 uuyy.bet
 0.0.0.0 uuyyaa.com
 0.0.0.0 uuz.club
@@ -128906,6 +129023,7 @@
 0.0.0.0 vl3ck.com
 0.0.0.0 vl777.fun
 0.0.0.0 vlanglobal.top
+0.0.0.0 vlcfilmes.com
 0.0.0.0 vligtfozhi.sacoheholedo.info
 0.0.0.0 vlkajai68bp8.iatech.fun
 0.0.0.0 vlli18.bet
@@ -132450,6 +132568,7 @@
 0.0.0.0 wt61trodjb97.kst14.click
 0.0.0.0 wt78by.com
 0.0.0.0 wtbr01.site
+0.0.0.0 wtbvkl.e4067y9r.com
 0.0.0.0 wtc.lat
 0.0.0.0 wte67.bet
 0.0.0.0 wtechtv.site
@@ -133650,6 +133769,7 @@
 0.0.0.0 www.megafilmeshd50.study
 0.0.0.0 www.mg1.bet
 0.0.0.0 www.minharecarga.site
+0.0.0.0 www.minharecarga.store
 0.0.0.0 www.minharecargas.online
 0.0.0.0 www.mioplustv.com
 0.0.0.0 www.mnl777.asia
@@ -134032,6 +134152,7 @@
 0.0.0.0 www.s98mm.com
 0.0.0.0 www.sagaming.com
 0.0.0.0 www.sala777.net
+0.0.0.0 www.santaeletronicos.com.br
 0.0.0.0 www.satcia.click
 0.0.0.0 www.satcia.site
 0.0.0.0 www.satcia.store
@@ -134165,10 +134286,12 @@
 0.0.0.0 www.unitvbr.site
 0.0.0.0 www.unitvfacil.top
 0.0.0.0 www.unitvip.com.br
+0.0.0.0 www.unitvoficial.fun
 0.0.0.0 www.unitvoficialplanos.com.br
 0.0.0.0 www.unitvoriginal.online
 0.0.0.0 www.unitvparatodos.com
 0.0.0.0 www.unitvplay.online
+0.0.0.0 www.unitvrecargaoficialvip.com.br
 0.0.0.0 www.unitvrecargas.pro
 0.0.0.0 www.unitvvoficialrecarga.com.br
 0.0.0.0 www.unitvwebs.net
@@ -135206,6 +135329,7 @@
 0.0.0.0 xpcard.click
 0.0.0.0 xpcard.lat
 0.0.0.0 xpcards.lat
+0.0.0.0 xpcards.shop
 0.0.0.0 xpgs.zipwjuxsg.com
 0.0.0.0 xpi.uk.com
 0.0.0.0 xpinv.site
@@ -135771,6 +135895,7 @@
 0.0.0.0 y5r3qw.com
 0.0.0.0 y5t7m4h2.com
 0.0.0.0 y5x7qw.com
+0.0.0.0 y62ksft63.com
 0.0.0.0 y651c.bet
 0.0.0.0 y6b9z4r7.rejakulonuwufumi.info
 0.0.0.0 y6d9.b0o5u1j.com
@@ -137299,6 +137424,7 @@
 0.0.0.0 zg99a.com
 0.0.0.0 zgdqdl4hegwi.ppdjiobabuh.xyz
 0.0.0.0 zgfw959.bid
+0.0.0.0 zgfzar9h.xrkufe808.com
 0.0.0.0 zgg777.com
 0.0.0.0 zgpg1.vip
 0.0.0.0 zgpg2.vip
@@ -137507,6 +137633,7 @@
 0.0.0.0 zp929a07z.com
 0.0.0.0 zpfqqs.com
 0.0.0.0 zpinfinity.com
+0.0.0.0 zplay.top
 0.0.0.0 zpollz.top
 0.0.0.0 zppoqk.com
 0.0.0.0 zprx800.click
