@@ -72649,6 +72649,7 @@
 0.0.0.0 canaisaovivotop.digital
 0.0.0.0 canaisaovivotop.world
 0.0.0.0 canaisaovivotop.xyz
+0.0.0.0 canaishd.top
 0.0.0.0 canaishdtop.casa
 0.0.0.0 canaishdtop.digital
 0.0.0.0 canaishdtop.shop
@@ -72660,7 +72661,9 @@
 0.0.0.0 canaisplaytop.beer
 0.0.0.0 canaisplaytop.digital
 0.0.0.0 canaisplaytop.shop
+0.0.0.0 canaistop.asia
 0.0.0.0 canaistop.beer
+0.0.0.0 canaistop.best
 0.0.0.0 canaistop.biz
 0.0.0.0 canaistop.casa
 0.0.0.0 canaistop.club
@@ -106305,6 +106308,7 @@
 0.0.0.0 netbetcassino.top
 0.0.0.0 netcine.asia
 0.0.0.0 netcine.mom
+0.0.0.0 netcine.wiki
 0.0.0.0 netcinebc.lat
 0.0.0.0 netcinebk.lat
 0.0.0.0 netcinebt.lat
@@ -106319,6 +106323,8 @@
 0.0.0.0 netcinepo.lat
 0.0.0.0 netcinerave.site
 0.0.0.0 netcinesg.lat
+0.0.0.0 netcinesh.lat
+0.0.0.0 netcinety.lat
 0.0.0.0 netcineva.lat
 0.0.0.0 netcinevu.lat
 0.0.0.0 netcinewy.lat
@@ -134919,6 +134925,7 @@
 0.0.0.0 xihuefg.com
 0.0.0.0 xil4yp7y3.com
 0.0.0.0 xilften.asia
+0.0.0.0 xilften.best
 0.0.0.0 xilften.buzz
 0.0.0.0 xilften.cyou
 0.0.0.0 xilften.fr
