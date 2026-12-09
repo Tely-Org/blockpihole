@@ -69789,6 +69789,8 @@
 0.0.0.0 assimpg.bet
 0.0.0.0 assimpg.net
 0.0.0.0 assimpg.vip
+0.0.0.0 assinajogos.com
+0.0.0.0 assinajogos.com.br
 0.0.0.0 assinaplus.com.br
 0.0.0.0 assinarpg.app
 0.0.0.0 assinarpg.bet
@@ -124992,6 +124994,7 @@
 0.0.0.0 presidentoto.vip
 0.0.0.0 presidenttoto.vip
 0.0.0.0 pressmonkey.xyz
+0.0.0.0 pressplaygames.com.br
 0.0.0.0 pressplayx.to
 0.0.0.0 pressplayz.to
 0.0.0.0 presunto777.bet
