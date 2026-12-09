@@ -35,11 +35,13 @@
 0.0.0.0 00001bet11.com
 0.0.0.0 00001bet1k.com
 0.0.0.0 00001bet1m.com
+0.0.0.0 00001bet2.com
 0.0.0.0 00001bet22.com
 0.0.0.0 00001bet2a.com
 0.0.0.0 00001bet2k.com
 0.0.0.0 00001bet33.com
 0.0.0.0 00001bet3g.com
+0.0.0.0 00001bet55.com
 0.0.0.0 00001betaff.com
 0.0.0.0 00001betaviator.com
 0.0.0.0 00001betbet.com
@@ -304,6 +306,8 @@
 0.0.0.0 0007bet10.com
 0.0.0.0 0007betapp.com
 0.0.0.0 0007betbet.com
+0.0.0.0 0007betjogar.com
+0.0.0.0 0007betlive.com
 0.0.0.0 0007betpg.com
 0.0.0.0 0007betvip.com
 0.0.0.0 0007jogo.com
@@ -441,6 +445,7 @@
 0.0.0.0 001bet.net
 0.0.0.0 001bet.net.br
 0.0.0.0 001bet.org
+0.0.0.0 001bet.team
 0.0.0.0 001bet.vu
 0.0.0.0 001bet0.com
 0.0.0.0 001bet00.com
@@ -484,6 +489,7 @@
 0.0.0.0 001betgc.com
 0.0.0.0 001betgo.com
 0.0.0.0 001beti.com
+0.0.0.0 001betic.com
 0.0.0.0 001betid.com
 0.0.0.0 001betif.com
 0.0.0.0 001betii.com
@@ -870,12 +876,14 @@
 0.0.0.0 0022bet.vu
 0.0.0.0 0022bet.win
 0.0.0.0 0022bet1.com
+0.0.0.0 0022bet88.com
 0.0.0.0 0022betac.com
 0.0.0.0 0022betad.com
 0.0.0.0 0022betapp.com
 0.0.0.0 0022betapp.net
 0.0.0.0 0022betavi.com
 0.0.0.0 0022betbet.com
+0.0.0.0 0022betbet.com.br
 0.0.0.0 0022betbr.com
 0.0.0.0 0022betbr8.com
 0.0.0.0 0022betbr9.com
@@ -1001,6 +1009,7 @@
 0.0.0.0 0033betfb.com
 0.0.0.0 0033betff.com
 0.0.0.0 0033betg.com
+0.0.0.0 0033betgg.com
 0.0.0.0 0033betj.com
 0.0.0.0 0033betl7.com
 0.0.0.0 0033betlogin.com
@@ -1125,6 +1134,7 @@
 0.0.0.0 0055bet.best
 0.0.0.0 0055bet.click
 0.0.0.0 0055bet.cloud
+0.0.0.0 0055bet.club
 0.0.0.0 0055bet.io
 0.0.0.0 0055bet.live
 0.0.0.0 0055bet.me
@@ -1172,8 +1182,10 @@
 0.0.0.0 0055betaviator.com
 0.0.0.0 0055betb8.com
 0.0.0.0 0055betbb.com
+0.0.0.0 0055betbet.com
 0.0.0.0 0055betbets.com
 0.0.0.0 0055betbg.com
+0.0.0.0 0055betbr.com
 0.0.0.0 0055betbra.com
 0.0.0.0 0055betbv.com.br
 0.0.0.0 0055betc2.com
@@ -1232,6 +1244,7 @@
 0.0.0.0 0055betnaipe.com
 0.0.0.0 0055betnn.com
 0.0.0.0 0055betnr.com
+0.0.0.0 0055betoficial.com
 0.0.0.0 0055betonline.com
 0.0.0.0 0055betoo.com
 0.0.0.0 0055betp1.com
@@ -1706,6 +1719,8 @@
 0.0.0.0 0077bet-q.com
 0.0.0.0 0077bet-vv.com
 0.0.0.0 0077bet.best
+0.0.0.0 0077bet.bet
+0.0.0.0 0077bet.co
 0.0.0.0 0077bet.org
 0.0.0.0 0077bet.vip
 0.0.0.0 0077betapp.com
@@ -1722,8 +1737,11 @@
 0.0.0.0 0077betpp.com
 0.0.0.0 0077betpromo.com
 0.0.0.0 0077bets.com
+0.0.0.0 0077betsh.com
+0.0.0.0 0077betsj.com
 0.0.0.0 0077bettt.com
 0.0.0.0 0077betvi.com
+0.0.0.0 0077betvip.com
 0.0.0.0 0077betxb.com
 0.0.0.0 0077betxxx.com
 0.0.0.0 0077betyp.com
@@ -1734,6 +1752,8 @@
 0.0.0.0 00789bet.club
 0.0.0.0 00789bet.net
 0.0.0.0 0078bet.app
+0.0.0.0 0078bet.com
+0.0.0.0 0078bet.com.br
 0.0.0.0 0078bet.net
 0.0.0.0 0078bet.org
 0.0.0.0 0078bet.vu
@@ -1764,6 +1784,7 @@
 0.0.0.0 007bet.bio
 0.0.0.0 007bet.biz
 0.0.0.0 007bet.blog
+0.0.0.0 007bet.cc
 0.0.0.0 007bet.click
 0.0.0.0 007bet.club
 0.0.0.0 007bet.com.br
@@ -1773,10 +1794,12 @@
 0.0.0.0 007bet.io
 0.0.0.0 007bet.lat
 0.0.0.0 007bet.mobi
+0.0.0.0 007bet.net
 0.0.0.0 007bet.one
 0.0.0.0 007bet.onl
 0.0.0.0 007bet.pro
 0.0.0.0 007bet.pw
+0.0.0.0 007bet.quest
 0.0.0.0 007bet.run
 0.0.0.0 007bet.tech
 0.0.0.0 007bet.vin
@@ -2108,8 +2131,11 @@
 0.0.0.0 0088bet.co
 0.0.0.0 0088bet.com.br
 0.0.0.0 0088bet.id
+0.0.0.0 0088bet.live
+0.0.0.0 0088bet.net.br
 0.0.0.0 0088bet.onl
 0.0.0.0 0088bet.pro
+0.0.0.0 0088bet.shop
 0.0.0.0 0088bet.vu
 0.0.0.0 0088bet.win
 0.0.0.0 0088bet0088.com
@@ -2117,6 +2143,7 @@
 0.0.0.0 0088bet02.com
 0.0.0.0 0088bet07.com
 0.0.0.0 0088bet08.com
+0.0.0.0 0088bet09.com
 0.0.0.0 0088bet10.com
 0.0.0.0 0088bet123.com
 0.0.0.0 0088bet14.com
@@ -2131,6 +2158,8 @@
 0.0.0.0 0088bet23.com
 0.0.0.0 0088bet2a.com
 0.0.0.0 0088bet2m.com
+0.0.0.0 0088bet31.com
+0.0.0.0 0088bet34.com
 0.0.0.0 0088bet37.com
 0.0.0.0 0088bet3m.com
 0.0.0.0 0088bet44.com
@@ -2151,9 +2180,14 @@
 0.0.0.0 0088betbrasil.com
 0.0.0.0 0088betbrazil.com
 0.0.0.0 0088betbrl.com
+0.0.0.0 0088betclub.com
+0.0.0.0 0088betcom.com
 0.0.0.0 0088betd.com
+0.0.0.0 0088betdd.com
+0.0.0.0 0088bete.com
 0.0.0.0 0088betff.com
 0.0.0.0 0088betg.com
+0.0.0.0 0088betgg.com
 0.0.0.0 0088beth.com
 0.0.0.0 0088bethh.com
 0.0.0.0 0088betios.com
@@ -2184,7 +2218,10 @@
 0.0.0.0 008bet-com.com
 0.0.0.0 008bet-o.com
 0.0.0.0 008bet.bet
+0.0.0.0 008bet.com.br
+0.0.0.0 008bet.one
 0.0.0.0 008bet.org
+0.0.0.0 008bet.top
 0.0.0.0 008bet1a.com
 0.0.0.0 008bet4.com
 0.0.0.0 008bet8.com
@@ -2193,6 +2230,7 @@
 0.0.0.0 008betbet.com
 0.0.0.0 008betbr.com
 0.0.0.0 008betbra.com
+0.0.0.0 008betcom.com
 0.0.0.0 008betfc.com
 0.0.0.0 008bethot.com
 0.0.0.0 008betjogos.com
@@ -2200,6 +2238,7 @@
 0.0.0.0 008betpk.com
 0.0.0.0 008betvi.com
 0.0.0.0 008betw.com
+0.0.0.0 008betweb.com
 0.0.0.0 008bingo.com
 0.0.0.0 008gb777.com
 0.0.0.0 008kbet.com
@@ -2582,6 +2621,9 @@
 0.0.0.0 00q5dgqazl2xo.5pg8171.cc
 0.0.0.0 00q7z.com
 0.0.0.0 00r123.com
+0.0.0.0 00real.net
+0.0.0.0 00real.top
+0.0.0.0 00real.vip
 0.0.0.0 00realbet1.com
 0.0.0.0 00rr.vip
 0.0.0.0 00rrwwyk7g.com
@@ -2666,12 +2708,14 @@
 0.0.0.0 0101betapp.net
 0.0.0.0 0101betapp.org
 0.0.0.0 0101betapps.com
+0.0.0.0 0101betaviator.com
 0.0.0.0 0101betb1.com
 0.0.0.0 0101betbb.com
 0.0.0.0 0101betbeleza.com
 0.0.0.0 0101betbet.com
 0.0.0.0 0101betbet.com.br
 0.0.0.0 0101betbets.com
+0.0.0.0 0101betbl.com
 0.0.0.0 0101betbr.com
 0.0.0.0 0101betbr.com.br
 0.0.0.0 0101betbr8.com
@@ -2728,7 +2772,9 @@
 0.0.0.0 011bet2k.com
 0.0.0.0 011betapp.com
 0.0.0.0 011betapp.net
+0.0.0.0 011betbet.com.br
 0.0.0.0 011betbr.com
+0.0.0.0 011betka.com
 0.0.0.0 011betpg.com
 0.0.0.0 011bett.com
 0.0.0.0 011sbet.com
@@ -2944,6 +2990,7 @@
 0.0.0.0 013betdownload.com
 0.0.0.0 013betf.com
 0.0.0.0 013betfb.com
+0.0.0.0 013betfeira.com
 0.0.0.0 013betgame.com
 0.0.0.0 013betgo.com
 0.0.0.0 013beth.com
@@ -3355,6 +3402,9 @@
 0.0.0.0 022bet.cc
 0.0.0.0 022bet.net
 0.0.0.0 022bet.org
+0.0.0.0 022le1.com
+0.0.0.0 022le2.com
+0.0.0.0 022le3.com
 0.0.0.0 0233win.com
 0.0.0.0 0238-bet.com
 0.0.0.0 0238bet.vip
@@ -3369,6 +3419,7 @@
 0.0.0.0 023bet1m.com
 0.0.0.0 023bet2a.com
 0.0.0.0 023bet2k.com
+0.0.0.0 023beta.com
 0.0.0.0 023betb.com
 0.0.0.0 023betml.com
 0.0.0.0 023betpg.com
@@ -3412,7 +3463,9 @@
 0.0.0.0 0285pg.cc
 0.0.0.0 0285win.com
 0.0.0.0 0288bet-o.com
+0.0.0.0 0288bet.com.br
 0.0.0.0 0288bet.love
+0.0.0.0 0288bet.net
 0.0.0.0 0288bet.org
 0.0.0.0 0288bet.vip
 0.0.0.0 0288bet0.com
@@ -3431,17 +3484,21 @@
 0.0.0.0 0288beta.com
 0.0.0.0 0288beta1.com
 0.0.0.0 0288betb.com
+0.0.0.0 0288betbd.com
 0.0.0.0 0288betbet.com
 0.0.0.0 0288betbra.com
 0.0.0.0 0288betjogo.com
 0.0.0.0 0288betmm.com
 0.0.0.0 0288betn.com
+0.0.0.0 0288betnn.com
 0.0.0.0 0288beto.com
 0.0.0.0 0288betp.com
 0.0.0.0 0288betpp.com
 0.0.0.0 0288betq.com
 0.0.0.0 0288betqq.com
+0.0.0.0 0288betrr.com
 0.0.0.0 0288betslots.com
+0.0.0.0 0288betss.com
 0.0.0.0 0288betv.com
 0.0.0.0 0288vip.com
 0.0.0.0 029463.bet
@@ -3475,6 +3532,7 @@
 0.0.0.0 02bet.net
 0.0.0.0 02bet.org
 0.0.0.0 02bet.pro
+0.0.0.0 02bet.quest
 0.0.0.0 02bet0.com
 0.0.0.0 02bet02bet.com
 0.0.0.0 02bet2.com
@@ -3594,6 +3652,7 @@
 0.0.0.0 032bet.xyz
 0.0.0.0 032win.org
 0.0.0.0 032win55.com
+0.0.0.0 0333bet.com.br
 0.0.0.0 0333pg.com
 0.0.0.0 0333win.com
 0.0.0.0 0333win.net
@@ -3635,6 +3694,7 @@
 0.0.0.0 036win.org
 0.0.0.0 036win.pro
 0.0.0.0 0377bet.com
+0.0.0.0 0377bet.com.br
 0.0.0.0 03797351.com
 0.0.0.0 037win-vip.com
 0.0.0.0 037win.app
@@ -3904,6 +3964,7 @@
 0.0.0.0 04973.st
 0.0.0.0 0497337.com
 0.0.0.0 049737.com
+0.0.0.0 049910.com
 0.0.0.0 049bet.com.br
 0.0.0.0 04awg.com
 0.0.0.0 04bb19.com
@@ -4061,6 +4122,7 @@
 0.0.0.0 0567win.com.br
 0.0.0.0 056bet.vip
 0.0.0.0 0573pu.com
+0.0.0.0 0577bet.com.br
 0.0.0.0 057888.vip
 0.0.0.0 05797341.com
 0.0.0.0 057win-vip.com
@@ -4343,6 +4405,7 @@
 0.0.0.0 06nk88bet.com
 0.0.0.0 06popvai.com
 0.0.0.0 06r123.com
+0.0.0.0 06rr.net
 0.0.0.0 06ssbet.com
 0.0.0.0 06titikbet.org
 0.0.0.0 06titikbetgg.online
@@ -4552,6 +4615,7 @@
 0.0.0.0 0777bet.cam
 0.0.0.0 0777bet.club
 0.0.0.0 0777bet.com
+0.0.0.0 0777bet.cyou
 0.0.0.0 0777bet.fun
 0.0.0.0 0777bet.io
 0.0.0.0 0777bet.live
@@ -4559,6 +4623,7 @@
 0.0.0.0 0777bet.mx
 0.0.0.0 0777bet.one
 0.0.0.0 0777bet.org
+0.0.0.0 0777bet.sbs
 0.0.0.0 0777bet.top
 0.0.0.0 0777bet.xyz
 0.0.0.0 0777bet7.com
@@ -4569,7 +4634,10 @@
 0.0.0.0 0777betbr8.com
 0.0.0.0 0777bete.com
 0.0.0.0 0777betfree.com
+0.0.0.0 0777beth.com
+0.0.0.0 0777betr.com
 0.0.0.0 0777betregister.com
+0.0.0.0 0777bett.com
 0.0.0.0 0777betu.com
 0.0.0.0 077bet-02.com
 0.0.0.0 077bet-03.com
@@ -4883,6 +4951,7 @@
 0.0.0.0 0821betapp.com
 0.0.0.0 0821betbet.com
 0.0.0.0 0821betpg.com
+0.0.0.0 0822bet.com
 0.0.0.0 082888.vip
 0.0.0.0 0828bet.com
 0.0.0.0 0828bet.vip
@@ -5032,6 +5101,7 @@
 0.0.0.0 087-bet.com
 0.0.0.0 087632.fun
 0.0.0.0 0877-bet.com
+0.0.0.0 0877bet-br.com
 0.0.0.0 0877bet-o.com
 0.0.0.0 0877bet.app
 0.0.0.0 0877bet.bet
@@ -5060,10 +5130,12 @@
 0.0.0.0 0888bet.asia
 0.0.0.0 0888bet.best
 0.0.0.0 0888bet.bid
+0.0.0.0 0888bet.club
 0.0.0.0 0888bet.com.br
 0.0.0.0 0888bet.games
 0.0.0.0 0888bet.pro
 0.0.0.0 0888bet.run
+0.0.0.0 0888bet.win
 0.0.0.0 0888bet.world
 0.0.0.0 0888bet.ws
 0.0.0.0 0888bet2.com
@@ -5073,7 +5145,9 @@
 0.0.0.0 088bet.bet
 0.0.0.0 088bet.cam
 0.0.0.0 088bet.club
+0.0.0.0 088bet.com.br
 0.0.0.0 088bet.pro
+0.0.0.0 088bet.quest
 0.0.0.0 088bet1k.com
 0.0.0.0 088bet1m.com
 0.0.0.0 088bet2k.com
@@ -5283,6 +5357,7 @@
 0.0.0.0 092025.online
 0.0.0.0 0921bet.com
 0.0.0.0 0921bet.vip
+0.0.0.0 0922bet.com
 0.0.0.0 0928bet.cc
 0.0.0.0 0928bet.com
 0.0.0.0 0928bet.vip
@@ -5294,6 +5369,7 @@
 0.0.0.0 092beta.com
 0.0.0.0 092eo39l.com
 0.0.0.0 092win.vip
+0.0.0.0 0933bet.cc
 0.0.0.0 0933bet.com
 0.0.0.0 0933bet.org
 0.0.0.0 0933bet.vip
@@ -5434,6 +5510,7 @@
 0.0.0.0 0990betjogo.com
 0.0.0.0 0990betpix.com
 0.0.0.0 09929051.com
+0.0.0.0 0992bet.com.br
 0.0.0.0 0993.app
 0.0.0.0 0995bet.com
 0.0.0.0 0997win1.com
@@ -5657,7 +5734,9 @@
 0.0.0.0 09r.bet
 0.0.0.0 09r123.com
 0.0.0.0 09rbet.com
+0.0.0.0 09rr1.com
 0.0.0.0 09rr19.com
+0.0.0.0 09rrbr.com
 0.0.0.0 09t.bet
 0.0.0.0 09titikbetgg.online
 0.0.0.0 09tr88appbet.com
@@ -5849,9 +5928,11 @@
 0.0.0.0 0okwin7.com
 0.0.0.0 0oo389vj3o.com
 0.0.0.0 0ooj49vj48.com
+0.0.0.0 0opei8.com
 0.0.0.0 0p0piv3jt.com
 0.0.0.0 0p27ufre9hiv.kst14.click
 0.0.0.0 0paltogel.xyz
+0.0.0.0 0pcj389fu4.com
 0.0.0.0 0plfatytqhyg.cdncdn4.online
 0.0.0.0 0plj3v939.com
 0.0.0.0 0pmvd217.com
@@ -5864,6 +5945,7 @@
 0.0.0.0 0rdfwhqjzj.com
 0.0.0.0 0rr17.com
 0.0.0.0 0rr27.com
+0.0.0.0 0rraposta.com
 0.0.0.0 0rrbet.org
 0.0.0.0 0rsbet.com
 0.0.0.0 0rubd19mqkjy.tztech.fun
@@ -6077,6 +6159,7 @@
 0.0.0.0 0zzz.cam
 0.0.0.0 1-0xbet.nl
 0.0.0.0 1-111bet.com
+0.0.0.0 1-22bet.com
 0.0.0.0 1-5win.com
 0.0.0.0 1-777bet.com
 0.0.0.0 1-8kbet.com
@@ -6423,6 +6506,7 @@
 0.0.0.0 1001win.com
 0.0.0.0 1001winmaju.com
 0.0.0.0 1002bet.com
+0.0.0.0 10032bets10.net
 0.0.0.0 10033bets10.net
 0.0.0.0 1003bet.com
 0.0.0.0 1003bet.net
@@ -6908,6 +6992,7 @@
 0.0.0.0 1090b.cc
 0.0.0.0 1090bet.net
 0.0.0.0 1090tempobet.com
+0.0.0.0 1091abet.com
 0.0.0.0 1091b.cc
 0.0.0.0 1091tempobet.com
 0.0.0.0 1092tempobet.com
@@ -7087,6 +7172,8 @@
 0.0.0.0 10brbet2k.com
 0.0.0.0 10brbetml.com
 0.0.0.0 10brincopg.com
+0.0.0.0 10brl-10.com
+0.0.0.0 10brl-bet.com
 0.0.0.0 10brl-jogospg.com
 0.0.0.0 10brl.app
 0.0.0.0 10brl.bet
@@ -7097,6 +7184,10 @@
 0.0.0.0 10brl.net.br
 0.0.0.0 10brl.org
 0.0.0.0 10brl.vip
+0.0.0.0 10brl1.com
+0.0.0.0 10brl2.com
+0.0.0.0 10brl3.com
+0.0.0.0 10brlapp.com
 0.0.0.0 10brlbet-9.com
 0.0.0.0 10brlbet-com.com
 0.0.0.0 10brlbet.com
@@ -7107,6 +7198,7 @@
 0.0.0.0 10brlbet7.com
 0.0.0.0 10brlbetbr.com
 0.0.0.0 10brlbr8.com
+0.0.0.0 10brlvip.com
 0.0.0.0 10cacuocuytinbet.com
 0.0.0.0 10cadobongdauybet.com
 0.0.0.0 10casino10.com
@@ -7501,6 +7593,7 @@
 0.0.0.0 11111betapk.com
 0.0.0.0 11111betapk.net
 0.0.0.0 11111betlogin.com
+0.0.0.0 1111abet.com
 0.0.0.0 1111b.bet
 0.0.0.0 1111b.casino
 0.0.0.0 1111b.club
@@ -7545,6 +7638,7 @@
 0.0.0.0 1111bet-login.club
 0.0.0.0 1111bet-login.homes
 0.0.0.0 1111bet-login.net
+0.0.0.0 1111bet-login.org
 0.0.0.0 1111bet-o.com
 0.0.0.0 1111bet-tada.com
 0.0.0.0 1111bet-vip.app
@@ -7573,7 +7667,10 @@
 0.0.0.0 1111bet.fan
 0.0.0.0 1111bet.fit
 0.0.0.0 1111bet.fun
+0.0.0.0 1111bet.fyi
 0.0.0.0 1111bet.game
+0.0.0.0 1111bet.homes
+0.0.0.0 1111bet.icu
 0.0.0.0 1111bet.lat
 0.0.0.0 1111bet.lc
 0.0.0.0 1111bet.lol
@@ -7582,6 +7679,7 @@
 0.0.0.0 1111bet.mom
 0.0.0.0 1111bet.mx
 0.0.0.0 1111bet.net
+0.0.0.0 1111bet.net.br
 0.0.0.0 1111bet.ng
 0.0.0.0 1111bet.one
 0.0.0.0 1111bet.onl
@@ -7620,6 +7718,7 @@
 0.0.0.0 1111bet1.vip
 0.0.0.0 1111bet10.com
 0.0.0.0 1111bet11.com
+0.0.0.0 1111bet111.com
 0.0.0.0 1111bet1111bet.net
 0.0.0.0 1111bet12.com
 0.0.0.0 1111bet13.com
@@ -7639,6 +7738,7 @@
 0.0.0.0 1111bet2.id
 0.0.0.0 1111bet2.org
 0.0.0.0 1111bet2.pro
+0.0.0.0 1111bet2.vip
 0.0.0.0 1111bet2.win
 0.0.0.0 1111bet20.com
 0.0.0.0 1111bet21.com
@@ -7664,6 +7764,7 @@
 0.0.0.0 1111bet2apk.net
 0.0.0.0 1111bet2apk.org
 0.0.0.0 1111bet2k.com
+0.0.0.0 1111bet3.com
 0.0.0.0 1111bet33.app
 0.0.0.0 1111bet33.asia
 0.0.0.0 1111bet33.club
@@ -7691,7 +7792,10 @@
 0.0.0.0 1111bet45.com
 0.0.0.0 1111bet47.com
 0.0.0.0 1111bet48.com
+0.0.0.0 1111bet5.com
+0.0.0.0 1111bet50.com
 0.0.0.0 1111bet51.com
+0.0.0.0 1111bet54.com
 0.0.0.0 1111bet55.com
 0.0.0.0 1111bet555.com
 0.0.0.0 1111bet555.net
@@ -7708,6 +7812,7 @@
 0.0.0.0 1111bet84.com
 0.0.0.0 1111bet88.com
 0.0.0.0 1111bet888.com
+0.0.0.0 1111bet89.com
 0.0.0.0 1111bet97.com
 0.0.0.0 1111bet99.com
 0.0.0.0 1111bet999.com
@@ -7722,6 +7827,7 @@
 0.0.0.0 1111beta.net
 0.0.0.0 1111beta.onl
 0.0.0.0 1111beta.win
+0.0.0.0 1111beta.ws
 0.0.0.0 1111beta1.com
 0.0.0.0 1111beta2.com
 0.0.0.0 1111beta3.com
@@ -7735,16 +7841,24 @@
 0.0.0.0 1111betapk.club
 0.0.0.0 1111betapk.com
 0.0.0.0 1111betapk.games
+0.0.0.0 1111betapk.homes
 0.0.0.0 1111betapk.id
 0.0.0.0 1111betapk.net
+0.0.0.0 1111betapk.onl
 0.0.0.0 1111betapk.sbs
 0.0.0.0 1111betapk.vin
 0.0.0.0 1111betapk.vu
+0.0.0.0 1111betapk.win
 0.0.0.0 1111betaposta.com
 0.0.0.0 1111betapostas.com
 0.0.0.0 1111betapp.app
 0.0.0.0 1111betapp.cam
+0.0.0.0 1111betapp.cfd
+0.0.0.0 1111betapp.click
+0.0.0.0 1111betapp.com
+0.0.0.0 1111betapp.homes
 0.0.0.0 1111betapp.id
+0.0.0.0 1111betapp.onl
 0.0.0.0 1111betapp.pro
 0.0.0.0 1111betapp.vip
 0.0.0.0 1111betapp.vu
@@ -7753,6 +7867,8 @@
 0.0.0.0 1111betapps.cam
 0.0.0.0 1111betat.com
 0.0.0.0 1111betb1.com
+0.0.0.0 1111betb4.com
+0.0.0.0 1111betb6.com
 0.0.0.0 1111betbb.com
 0.0.0.0 1111betbd.app
 0.0.0.0 1111betbd.best
@@ -7778,20 +7894,27 @@
 0.0.0.0 1111betcom.app
 0.0.0.0 1111betcom.bet
 0.0.0.0 1111betcom.cam
+0.0.0.0 1111betcom.net
 0.0.0.0 1111betcom.org
 0.0.0.0 1111betcricket.com
 0.0.0.0 1111betd.com
 0.0.0.0 1111betdb.com
 0.0.0.0 1111betdbbl.com
+0.0.0.0 1111betdd.com
 0.0.0.0 1111betdosh.com
 0.0.0.0 1111betdow.com
 0.0.0.0 1111betdui.com
 0.0.0.0 1111betek.com
+0.0.0.0 1111betf.com
+0.0.0.0 1111betff.com
+0.0.0.0 1111betfk.com
 0.0.0.0 1111betfo.com
 0.0.0.0 1111betfree.com
 0.0.0.0 1111betgates.com
+0.0.0.0 1111beth.com
 0.0.0.0 1111beth5.com
 0.0.0.0 1111bethello.com
+0.0.0.0 1111beti.com
 0.0.0.0 1111betios.com
 0.0.0.0 1111betj.com
 0.0.0.0 1111betjdb.com
@@ -7801,14 +7924,19 @@
 0.0.0.0 1111betmines.com
 0.0.0.0 1111betmm.com
 0.0.0.0 1111betmn.com
+0.0.0.0 1111betnavi.com
 0.0.0.0 1111betnoy.com
 0.0.0.0 1111betonline.com
+0.0.0.0 1111betp.com
 0.0.0.0 1111betpaga.com
 0.0.0.0 1111betpanch.com
 0.0.0.0 1111betplus.com
+0.0.0.0 1111betpt.com
 0.0.0.0 1111betregister.com
+0.0.0.0 1111bets-app.com
 0.0.0.0 1111bets.app
 0.0.0.0 1111bets.bet
+0.0.0.0 1111bets.org
 0.0.0.0 1111bets.pro
 0.0.0.0 1111betsaat.com
 0.0.0.0 1111betsg.com
@@ -8207,6 +8335,7 @@
 0.0.0.0 111bet.casa
 0.0.0.0 111bet.cash
 0.0.0.0 111bet.ceo
+0.0.0.0 111bet.cfd
 0.0.0.0 111bet.cl
 0.0.0.0 111bet.cloud
 0.0.0.0 111bet.club
@@ -8219,6 +8348,7 @@
 0.0.0.0 111bet.fyi
 0.0.0.0 111bet.games
 0.0.0.0 111bet.homes
+0.0.0.0 111bet.icu
 0.0.0.0 111bet.lat
 0.0.0.0 111bet.link
 0.0.0.0 111bet.lol
@@ -8232,6 +8362,7 @@
 0.0.0.0 111bet.poker
 0.0.0.0 111bet.pro
 0.0.0.0 111bet.pw
+0.0.0.0 111bet.quest
 0.0.0.0 111bet.run
 0.0.0.0 111bet.sbs
 0.0.0.0 111bet.shop
@@ -8390,6 +8521,10 @@
 0.0.0.0 111vipbet.com
 0.0.0.0 111vvbet.com
 0.0.0.0 111win.bar
+0.0.0.0 111win.club
+0.0.0.0 111win.games
+0.0.0.0 111win.io
+0.0.0.0 111win.online
 0.0.0.0 111win1.com
 0.0.0.0 111win2.com
 0.0.0.0 111win222.com
@@ -8399,6 +8534,8 @@
 0.0.0.0 111winbet.org
 0.0.0.0 111winbrasil.com
 0.0.0.0 111winbrazil.com
+0.0.0.0 111winlogin.com
+0.0.0.0 111winvip.com
 0.0.0.0 111wwbet.com
 0.0.0.0 111x.bet
 0.0.0.0 111x2.com
@@ -8423,6 +8560,7 @@
 0.0.0.0 112-win.com
 0.0.0.0 1120b.cc
 0.0.0.0 1120tempobet.com
+0.0.0.0 1121abet.com
 0.0.0.0 1121tempobet.com
 0.0.0.0 11225566.me
 0.0.0.0 1122b.org
@@ -8442,10 +8580,12 @@
 0.0.0.0 1122betkd.com
 0.0.0.0 1122betl7.com
 0.0.0.0 1122betlink.com
+0.0.0.0 1122betlogin.com
 0.0.0.0 1122betml.com
 0.0.0.0 1122betorg.com
 0.0.0.0 1122betp.com
 0.0.0.0 1122betpwa.com
+0.0.0.0 1122betrtp.com
 0.0.0.0 1122bets10.com
 0.0.0.0 1122betvi.com
 0.0.0.0 1122betxxx.com
@@ -8531,6 +8671,7 @@
 0.0.0.0 1130tempobet.com
 0.0.0.0 11318win.com
 0.0.0.0 1131tempobet.com
+0.0.0.0 11322bet.com
 0.0.0.0 1132bet.com
 0.0.0.0 1132tempobet.com
 0.0.0.0 1133221.com
@@ -8538,6 +8679,7 @@
 0.0.0.0 1133bet.bet
 0.0.0.0 1133bet.net
 0.0.0.0 1133bet.net.br
+0.0.0.0 1133bet11.cc
 0.0.0.0 1133betpg.com
 0.0.0.0 1133tempobet.com
 0.0.0.0 1133win-a.com
@@ -8622,6 +8764,7 @@
 0.0.0.0 113win.win
 0.0.0.0 114-win.com
 0.0.0.0 1140tempobet.com
+0.0.0.0 1141abet.com
 0.0.0.0 1141tempobet.com
 0.0.0.0 1142tempobet.com
 0.0.0.0 1143tempobet.com
@@ -8726,7 +8869,9 @@
 0.0.0.0 114wins.com
 0.0.0.0 115-win.com
 0.0.0.0 1150tempobet.com
+0.0.0.0 1151abet.com
 0.0.0.0 1151tempobet.com
+0.0.0.0 11522bet.com
 0.0.0.0 1152tempobet.com
 0.0.0.0 1153tempobet.com
 0.0.0.0 1154tempobet.com
@@ -8748,12 +8893,14 @@
 0.0.0.0 1155tempobet.com
 0.0.0.0 1156tempobet.com
 0.0.0.0 1157b.cc
+0.0.0.0 1157bet-1.com
 0.0.0.0 1157bet.bet
 0.0.0.0 1157bet.cc
 0.0.0.0 1157bet.com
 0.0.0.0 1157bet.me
 0.0.0.0 1157bet.net
 0.0.0.0 1157bet.top
+0.0.0.0 1157bet1.com
 0.0.0.0 1157bet222.com
 0.0.0.0 1157bet444.com
 0.0.0.0 1157bet66.com
@@ -8826,8 +8973,10 @@
 0.0.0.0 115winbet.com
 0.0.0.0 115winbr.com
 0.0.0.0 115wins.com
+0.0.0.0 116-bet.com
 0.0.0.0 116-win.com
 0.0.0.0 1160tempobet.com
+0.0.0.0 1161abet.com
 0.0.0.0 1164.cn.com
 0.0.0.0 1165bet.com
 0.0.0.0 1165winph.com
@@ -8913,6 +9062,7 @@
 0.0.0.0 116xwin789jp.lat
 0.0.0.0 117-r7casino.casino
 0.0.0.0 117-win.com
+0.0.0.0 1171abet.com
 0.0.0.0 1171bet.com
 0.0.0.0 1171betapp.com
 0.0.0.0 1171betjogo.com
@@ -8952,6 +9102,7 @@
 0.0.0.0 117betml.com
 0.0.0.0 117betpg.com
 0.0.0.0 117brl.com
+0.0.0.0 117brl.net
 0.0.0.0 117brlbet.com
 0.0.0.0 117ir1.vip
 0.0.0.0 117jogo-1a.com
@@ -8977,6 +9128,7 @@
 0.0.0.0 117winbet.com
 0.0.0.0 117winbr.com
 0.0.0.0 118-win.com
+0.0.0.0 1181abet.com
 0.0.0.0 1181bet.com
 0.0.0.0 1181betapp.com
 0.0.0.0 1181betjogo.com
@@ -9245,7 +9397,9 @@
 0.0.0.0 118winwa.com
 0.0.0.0 118winwin.com
 0.0.0.0 119-bet-app.com
+0.0.0.0 119-bet.com
 0.0.0.0 119-win.com
+0.0.0.0 1191abet.com
 0.0.0.0 1191b.cc
 0.0.0.0 1191bet.com
 0.0.0.0 1191betapp.com
@@ -9326,6 +9480,10 @@
 0.0.0.0 11a33.com
 0.0.0.0 11a8pgbet.com
 0.0.0.0 11a8q.app
+0.0.0.0 11aa.app
+0.0.0.0 11aa.biz
+0.0.0.0 11aa.club
+0.0.0.0 11aa.co
 0.0.0.0 11aa.men
 0.0.0.0 11aa.mom
 0.0.0.0 11aa.win
@@ -9343,6 +9501,7 @@
 0.0.0.0 11abet.bet
 0.0.0.0 11abet.cam
 0.0.0.0 11abet.co
+0.0.0.0 11abet.com
 0.0.0.0 11abet.com.br
 0.0.0.0 11abet.net
 0.0.0.0 11abet.website
@@ -9350,6 +9509,7 @@
 0.0.0.0 11abet1k.com
 0.0.0.0 11abet1m.com
 0.0.0.0 11abet2k.com
+0.0.0.0 11abeta.com
 0.0.0.0 11abetah.com
 0.0.0.0 11abetavi.com
 0.0.0.0 11abetcp.com
@@ -9364,6 +9524,7 @@
 0.0.0.0 11acombet.top
 0.0.0.0 11ad777.com
 0.0.0.0 11ampsbobet.pro
+0.0.0.0 11ann.net
 0.0.0.0 11ap8.com
 0.0.0.0 11apop.com
 0.0.0.0 11atq.com
@@ -9385,6 +9546,7 @@
 0.0.0.0 11bet.baby
 0.0.0.0 11bet.band
 0.0.0.0 11bet.bar
+0.0.0.0 11bet.bargains
 0.0.0.0 11bet.beauty
 0.0.0.0 11bet.beer
 0.0.0.0 11bet.best
@@ -9408,6 +9570,7 @@
 0.0.0.0 11bet.dev
 0.0.0.0 11bet.fans
 0.0.0.0 11bet.farm
+0.0.0.0 11bet.fashion
 0.0.0.0 11bet.finance
 0.0.0.0 11bet.fish
 0.0.0.0 11bet.fit
@@ -9420,12 +9583,14 @@
 0.0.0.0 11bet.hair
 0.0.0.0 11bet.health
 0.0.0.0 11bet.help
+0.0.0.0 11bet.holiday
 0.0.0.0 11bet.how
 0.0.0.0 11bet.icu
 0.0.0.0 11bet.immo
 0.0.0.0 11bet.in
 0.0.0.0 11bet.info
 0.0.0.0 11bet.ing
+0.0.0.0 11bet.institute
 0.0.0.0 11bet.istanbul
 0.0.0.0 11bet.kids
 0.0.0.0 11bet.kiwi
@@ -9434,9 +9599,11 @@
 0.0.0.0 11bet.li
 0.0.0.0 11bet.life
 0.0.0.0 11bet.loan
+0.0.0.0 11bet.loans
 0.0.0.0 11bet.lol
 0.0.0.0 11bet.london
 0.0.0.0 11bet.lt
+0.0.0.0 11bet.marketing
 0.0.0.0 11bet.men
 0.0.0.0 11bet.menu
 0.0.0.0 11bet.mobi
@@ -9446,6 +9613,7 @@
 0.0.0.0 11bet.name
 0.0.0.0 11bet.navy
 0.0.0.0 11bet.net
+0.0.0.0 11bet.news
 0.0.0.0 11bet.nz
 0.0.0.0 11bet.onl
 0.0.0.0 11bet.online
@@ -9461,11 +9629,14 @@
 0.0.0.0 11bet.rent
 0.0.0.0 11bet.report
 0.0.0.0 11bet.rip
+0.0.0.0 11bet.rocks
 0.0.0.0 11bet.run
 0.0.0.0 11bet.sarl
+0.0.0.0 11bet.schule
 0.0.0.0 11bet.sh
 0.0.0.0 11bet.shop
 0.0.0.0 11bet.site
+0.0.0.0 11bet.soccer
 0.0.0.0 11bet.soy
 0.0.0.0 11bet.spa
 0.0.0.0 11bet.srl
@@ -9476,6 +9647,7 @@
 0.0.0.0 11bet.tips
 0.0.0.0 11bet.today
 0.0.0.0 11bet.top
+0.0.0.0 11bet.travel
 0.0.0.0 11bet.tube
 0.0.0.0 11bet.tv
 0.0.0.0 11bet.us
@@ -9992,6 +10164,7 @@
 0.0.0.0 1200bet.net
 0.0.0.0 1200win-bet.com
 0.0.0.0 1200win1a.com
+0.0.0.0 1201abet.com
 0.0.0.0 1204win.com
 0.0.0.0 1205.cdn11embed.xyz
 0.0.0.0 12072672.vipsinotv.com
@@ -10046,6 +10219,7 @@
 0.0.0.0 121-win.com
 0.0.0.0 121.heyherstopgo.store
 0.0.0.0 1210.playerembcanais.com
+0.0.0.0 1211abet.com
 0.0.0.0 1212.d1play.shop
 0.0.0.0 12122479.com
 0.0.0.0 1212bet.net
@@ -10106,6 +10280,7 @@
 0.0.0.0 1218betxc.com
 0.0.0.0 1218bety.com
 0.0.0.0 1218betz.com
+0.0.0.0 121abet.com
 0.0.0.0 121bet-1.com
 0.0.0.0 121bet-2.com
 0.0.0.0 121bet-app.com
@@ -10246,6 +10421,7 @@
 0.0.0.0 122-122bet.com
 0.0.0.0 122-win.com
 0.0.0.0 12217228.com
+0.0.0.0 1221abet.com
 0.0.0.0 12222bet.best
 0.0.0.0 12222bet.click
 0.0.0.0 12222bet.net
@@ -10254,6 +10430,7 @@
 0.0.0.0 1222bet.bar
 0.0.0.0 1222bet.bet
 0.0.0.0 1222bet.cam
+0.0.0.0 1222bet.click
 0.0.0.0 1222bet.club
 0.0.0.0 1222bet.games
 0.0.0.0 1222bet.homes
@@ -10268,6 +10445,7 @@
 0.0.0.0 1222bet.vu
 0.0.0.0 1222bet.world
 0.0.0.0 1222bet.xyz
+0.0.0.0 1222betapp.com
 0.0.0.0 1222betav.com
 0.0.0.0 1222betb.com
 0.0.0.0 1222betco.com
@@ -10331,12 +10509,15 @@
 0.0.0.0 122bet-5.com
 0.0.0.0 122bet-a1.com
 0.0.0.0 122bet-al.com
+0.0.0.0 122bet-app.com
 0.0.0.0 122bet-baji.com
 0.0.0.0 122bet-bet.net
 0.0.0.0 122bet-brazil.com
+0.0.0.0 122bet-brl.com
 0.0.0.0 122bet-e.com
 0.0.0.0 122bet-go.com
 0.0.0.0 122bet-jdb.com
+0.0.0.0 122bet-jogoapp.com
 0.0.0.0 122bet-l1.com
 0.0.0.0 122bet-m.com
 0.0.0.0 122bet-win.com
@@ -10436,6 +10617,7 @@
 0.0.0.0 122bet86.com
 0.0.0.0 122bet87.com
 0.0.0.0 122bet888.com
+0.0.0.0 122bet9.com
 0.0.0.0 122bet90.com
 0.0.0.0 122bet91.com
 0.0.0.0 122bet92.com
@@ -10497,6 +10679,7 @@
 0.0.0.0 123.pediupro.sbs
 0.0.0.0 1231-bet.com
 0.0.0.0 123123.arkron.shop
+0.0.0.0 1231abet.com
 0.0.0.0 1231bet.org
 0.0.0.0 1231betpg.com
 0.0.0.0 1232bet.org
@@ -11286,6 +11469,7 @@
 0.0.0.0 123zolinkbet.com
 0.0.0.0 123zzbet.com
 0.0.0.0 124-win.com
+0.0.0.0 1241abet.com
 0.0.0.0 1241win.com
 0.0.0.0 1243bet.app
 0.0.0.0 1243bet.com
@@ -11325,6 +11509,7 @@
 0.0.0.0 125131.ad8hdomain0206.shop
 0.0.0.0 125131.adh8hdadomain0906.shop
 0.0.0.0 125131.domain229u8098.shop
+0.0.0.0 1251abet.com
 0.0.0.0 1256172.bet
 0.0.0.0 1256789.com
 0.0.0.0 1256betpg.com
@@ -11346,6 +11531,7 @@
 0.0.0.0 125win.win
 0.0.0.0 125wins.online
 0.0.0.0 126-win.com
+0.0.0.0 1261abet.com
 0.0.0.0 1266bet.com
 0.0.0.0 1266win-bet.com
 0.0.0.0 1266win.bet
@@ -11385,6 +11571,7 @@
 0.0.0.0 126winoficial.com
 0.0.0.0 127-r7casino.casino
 0.0.0.0 1270b.com
+0.0.0.0 1271abet.com
 0.0.0.0 1276bet.com
 0.0.0.0 1277bet.org
 0.0.0.0 1277bet.top
@@ -11432,6 +11619,7 @@
 0.0.0.0 127win222.com
 0.0.0.0 127win3.com
 0.0.0.0 127win444.com
+0.0.0.0 1281abet.com
 0.0.0.0 1286b.cc
 0.0.0.0 1287b.cc
 0.0.0.0 1288b.cc
@@ -11578,6 +11766,7 @@
 0.0.0.0 12brl-bet.com
 0.0.0.0 12brl-vip.com
 0.0.0.0 12brl.org
+0.0.0.0 12brlaposta.com
 0.0.0.0 12brlapp.com
 0.0.0.0 12brlbet.com
 0.0.0.0 12brlbet.com.br
@@ -11649,13 +11838,22 @@
 0.0.0.0 12pindao.com
 0.0.0.0 12pk888.com
 0.0.0.0 12playlinkbet.com
+0.0.0.0 12q-1.com
+0.0.0.0 12q-vip.com
 0.0.0.0 12q.bet
 0.0.0.0 12q.com
+0.0.0.0 12q.vip
 0.0.0.0 12q12q.com
+0.0.0.0 12q3.com
 0.0.0.0 12qaposta.com
+0.0.0.0 12qapp.com
+0.0.0.0 12qbet.com
 0.0.0.0 12qbet6.com
 0.0.0.0 12qbetapp.com
 0.0.0.0 12qbetpg.com
+0.0.0.0 12qbr.com
+0.0.0.0 12qgo.com
+0.0.0.0 12qlogin.com
 0.0.0.0 12r123.com
 0.0.0.0 12rools.com
 0.0.0.0 12shiobetspin.art
@@ -11850,6 +12048,7 @@
 0.0.0.0 1300bet.app
 0.0.0.0 1300bet.vip
 0.0.0.0 1300bet.win
+0.0.0.0 1301abet.com
 0.0.0.0 1301bet.com
 0.0.0.0 1301bet.net
 0.0.0.0 1301betpg.com
@@ -11886,6 +12085,7 @@
 0.0.0.0 1316betz.com
 0.0.0.0 1317bet.bet
 0.0.0.0 131955pg.com
+0.0.0.0 131abet.com
 0.0.0.0 131bet.app
 0.0.0.0 131bet.app.br
 0.0.0.0 131bet.bet
@@ -11908,6 +12108,7 @@
 0.0.0.0 131bety.com
 0.0.0.0 131betz.com
 0.0.0.0 131win.win
+0.0.0.0 1321abet.com
 0.0.0.0 1321bet.com
 0.0.0.0 1321win.com
 0.0.0.0 1321win.me
@@ -12276,6 +12477,7 @@
 0.0.0.0 135win.net
 0.0.0.0 135win.win
 0.0.0.0 136-win.com
+0.0.0.0 1361abet.com
 0.0.0.0 1365pg.com
 0.0.0.0 1366win-bet.com
 0.0.0.0 1366win-com.com
@@ -12491,6 +12693,7 @@
 0.0.0.0 136winwin.com
 0.0.0.0 137-r7casino.casino
 0.0.0.0 1370bet.com
+0.0.0.0 1371abet.com
 0.0.0.0 1372cfr.bet
 0.0.0.0 1373bet.bond
 0.0.0.0 1373bet.org
@@ -12509,7 +12712,9 @@
 0.0.0.0 1377bet.vip
 0.0.0.0 1377bet00.com
 0.0.0.0 1377bet01.com
+0.0.0.0 1377bet11.com
 0.0.0.0 1377bet1a.com
+0.0.0.0 1377betaposta.com
 0.0.0.0 1377betpix.com
 0.0.0.0 1377win.net
 0.0.0.0 137bet.com.br
@@ -12537,6 +12742,7 @@
 0.0.0.0 137luckbet.com
 0.0.0.0 137win.bet
 0.0.0.0 137win.win
+0.0.0.0 1381abet.com
 0.0.0.0 1384g.com
 0.0.0.0 1387bet.com
 0.0.0.0 1388bet.net
@@ -12585,6 +12791,7 @@
 0.0.0.0 138win.org
 0.0.0.0 138win.site
 0.0.0.0 138winvn.com
+0.0.0.0 1391abet.com
 0.0.0.0 13928889143.com
 0.0.0.0 1393bet.com
 0.0.0.0 1395bet.com
@@ -12882,6 +13089,7 @@
 0.0.0.0 140158.pp1008d5d5d5-1.shop
 0.0.0.0 140158.pp1008d5d5d5d2.shop
 0.0.0.0 140158.pp29298929.shop
+0.0.0.0 1401abet.com
 0.0.0.0 140bet.site
 0.0.0.0 140bet12.com
 0.0.0.0 140bet123.com
@@ -12889,11 +13097,13 @@
 0.0.0.0 140f1fuj715.cc
 0.0.0.0 140win.bet
 0.0.0.0 140win.win
+0.0.0.0 1411abet.com
 0.0.0.0 14123.cc
 0.0.0.0 141bet.net
 0.0.0.0 141bet.org
 0.0.0.0 141bet1.com
 0.0.0.0 141betz.com
+0.0.0.0 1421abet.com
 0.0.0.0 1423bet.app
 0.0.0.0 1423bet.biz
 0.0.0.0 1423bet.club
@@ -12905,6 +13115,7 @@
 0.0.0.0 142bet1.com
 0.0.0.0 142win.bet
 0.0.0.0 142win.win
+0.0.0.0 1431abet.com
 0.0.0.0 143bet.bet
 0.0.0.0 143bet.net
 0.0.0.0 143bet.org
@@ -12916,6 +13127,7 @@
 0.0.0.0 143win.bet
 0.0.0.0 143win.win
 0.0.0.0 144-bet.com
+0.0.0.0 1441abet.com
 0.0.0.0 1444bet.app
 0.0.0.0 1444bet.asia
 0.0.0.0 1444bet.best
@@ -13081,6 +13293,7 @@
 0.0.0.0 144winapp.com
 0.0.0.0 144winbet.com
 0.0.0.0 1450kbet.com
+0.0.0.0 1451abet.com
 0.0.0.0 1452159.com
 0.0.0.0 1454bet.com
 0.0.0.0 1455pp.com
@@ -13128,6 +13341,7 @@
 0.0.0.0 147bet.club
 0.0.0.0 147bvkkec.com
 0.0.0.0 147swo1.com
+0.0.0.0 1481abet.com
 0.0.0.0 1481betvole.com
 0.0.0.0 1483b.com
 0.0.0.0 1484g.com
@@ -13162,6 +13376,7 @@
 0.0.0.0 148winpkr.com
 0.0.0.0 148winpkr.site
 0.0.0.0 149-r7casino.casino
+0.0.0.0 1491abet.com
 0.0.0.0 149bet.net
 0.0.0.0 149bet.org
 0.0.0.0 149bet1.com
@@ -13509,6 +13724,7 @@
 0.0.0.0 1500bet.bet
 0.0.0.0 1500bet.net
 0.0.0.0 1500bet.org
+0.0.0.0 1501abet.com
 0.0.0.0 150869.com
 0.0.0.0 150bet.bet
 0.0.0.0 150bet.net
@@ -13519,6 +13735,7 @@
 0.0.0.0 151-bet.com
 0.0.0.0 151-r7casino.casino
 0.0.0.0 1510bet.com
+0.0.0.0 1511abet.com
 0.0.0.0 1511b.tv
 0.0.0.0 1515bet.net
 0.0.0.0 1515bet.org
@@ -13537,12 +13754,14 @@
 0.0.0.0 1516betzl.com
 0.0.0.0 1517bet.com
 0.0.0.0 1517win.com
+0.0.0.0 151abet.com
 0.0.0.0 151bet.bet
 0.0.0.0 151bet.net
 0.0.0.0 151bet.org
 0.0.0.0 151bet1.com
 0.0.0.0 151betspa.com
 0.0.0.0 152.233.nextcdn.click
+0.0.0.0 1521abet.com
 0.0.0.0 1525b.com
 0.0.0.0 1525bet.com
 0.0.0.0 1526bet.com
@@ -13860,6 +14079,7 @@
 0.0.0.0 156betzo.com
 0.0.0.0 156betzz.com
 0.0.0.0 157-r7casino.casino
+0.0.0.0 1571abet.com
 0.0.0.0 1571bet.com
 0.0.0.0 1575win.com
 0.0.0.0 1575win.net
@@ -13922,6 +14142,7 @@
 0.0.0.0 158h.xyz
 0.0.0.0 158win.org
 0.0.0.0 158winpg.club
+0.0.0.0 1591abet.com
 0.0.0.0 159bet.app
 0.0.0.0 159bet.cc
 0.0.0.0 159bet.net
@@ -14098,6 +14319,7 @@
 0.0.0.0 16.kihniki.top
 0.0.0.0 16.painelz.top
 0.0.0.0 16.prox55.top
+0.0.0.0 1601abet.com
 0.0.0.0 1603win.com
 0.0.0.0 1607embcanais.xyz
 0.0.0.0 160bet.bet
@@ -14114,6 +14336,7 @@
 0.0.0.0 160betpg.com
 0.0.0.0 160betz.com
 0.0.0.0 161.co
+0.0.0.0 1611abet.com
 0.0.0.0 1615bet.net
 0.0.0.0 1615bet.org
 0.0.0.0 1615betpg.com
@@ -14187,6 +14410,7 @@
 0.0.0.0 161betzk.com
 0.0.0.0 161betzr.com
 0.0.0.0 161vipbet.com
+0.0.0.0 1621abet.com
 0.0.0.0 1622bet.com
 0.0.0.0 1623-win.com
 0.0.0.0 162344bet.com
@@ -14210,6 +14434,7 @@
 0.0.0.0 162win.org
 0.0.0.0 162wina.com
 0.0.0.0 163-r7casino.casino
+0.0.0.0 1631abet.com
 0.0.0.0 1633bet.vip
 0.0.0.0 1633betx.com
 0.0.0.0 16352-palm.tx-4kott.com
@@ -14239,6 +14464,7 @@
 0.0.0.0 164pg.com
 0.0.0.0 164pg.top
 0.0.0.0 1650bet.com
+0.0.0.0 1651abet.com
 0.0.0.0 1656b.cc
 0.0.0.0 1656bet.com
 0.0.0.0 1657b.cc
@@ -14287,6 +14513,7 @@
 0.0.0.0 1660b.cc
 0.0.0.0 1660b.com
 0.0.0.0 1660b.tv
+0.0.0.0 1661abet.com
 0.0.0.0 1661b.cc
 0.0.0.0 1661bet.net
 0.0.0.0 1661bet.org
@@ -14530,6 +14757,7 @@
 0.0.0.0 166winjogos.com
 0.0.0.0 166winjogos.com.br
 0.0.0.0 1670b.cc
+0.0.0.0 1671abet.com
 0.0.0.0 1671b.cc
 0.0.0.0 1672bet.com
 0.0.0.0 1676b.com
@@ -14556,6 +14784,7 @@
 0.0.0.0 1685betjogo.com
 0.0.0.0 1686luck.com
 0.0.0.0 1688-starbet.net
+0.0.0.0 16888bet.com
 0.0.0.0 1688b.tv
 0.0.0.0 1688bet.co
 0.0.0.0 1688pg.app
@@ -14807,6 +15036,7 @@
 0.0.0.0 168wins.xyz
 0.0.0.0 168xbetx.com
 0.0.0.0 169-r7casino.casino
+0.0.0.0 1691abet.com
 0.0.0.0 1693bet.app
 0.0.0.0 1693bet.net
 0.0.0.0 1699-win.com
@@ -15064,6 +15294,7 @@
 0.0.0.0 17.koktop.life
 0.0.0.0 17.painelz.top
 0.0.0.0 17.prox55.top
+0.0.0.0 1701abet.com
 0.0.0.0 1701bet.com
 0.0.0.0 1708bet.com
 0.0.0.0 1709.cdnembedcanais.xyz
@@ -15075,6 +15306,7 @@
 0.0.0.0 170betjogos.com
 0.0.0.0 170betpg.com
 0.0.0.0 170betpix.com
+0.0.0.0 1711abet.com
 0.0.0.0 1715bet.com
 0.0.0.0 1715win.vip
 0.0.0.0 1715win22.com
@@ -15093,6 +15325,7 @@
 0.0.0.0 171bet7.com
 0.0.0.0 171betpg.com
 0.0.0.0 172-win.com
+0.0.0.0 1721abet.com
 0.0.0.0 1727bet.com
 0.0.0.0 1727w.bet
 0.0.0.0 1728win.com
@@ -15153,6 +15386,7 @@
 0.0.0.0 173bet.net
 0.0.0.0 173betvnd.vip
 0.0.0.0 173pgpg.com
+0.0.0.0 1741abet.com
 0.0.0.0 1743b.com
 0.0.0.0 1744523coc.cloud
 0.0.0.0 17484.lb02.bestpmp.cloud
@@ -15239,6 +15473,7 @@
 0.0.0.0 17719.ad8hdomain0206.shop
 0.0.0.0 17719.adh8hdadomain0906.shop
 0.0.0.0 17719.domain229u8098.shop
+0.0.0.0 1771abet.com
 0.0.0.0 1771bet.bet
 0.0.0.0 1771bet.cc
 0.0.0.0 1771bet.club
@@ -15313,6 +15548,7 @@
 0.0.0.0 1777bet.wiki
 0.0.0.0 1777bet.win
 0.0.0.0 1777bet.wine
+0.0.0.0 1777bet0.one
 0.0.0.0 1777bet11.best
 0.0.0.0 1777bet11.click
 0.0.0.0 1777bet11.onl
@@ -15322,6 +15558,7 @@
 0.0.0.0 1777betb5.com
 0.0.0.0 1777betbr8.com
 0.0.0.0 1777betcom.cam
+0.0.0.0 1777betd.com
 0.0.0.0 1777betf.com
 0.0.0.0 1777betgates.com
 0.0.0.0 1777betregister.com
@@ -15377,17 +15614,25 @@
 0.0.0.0 178bet.app
 0.0.0.0 178bet.bet
 0.0.0.0 178bet.biz
+0.0.0.0 178bet.club
 0.0.0.0 178bet.io
 0.0.0.0 178bet.live
 0.0.0.0 178bet.net
 0.0.0.0 178bet.org
 0.0.0.0 178bet.tech
+0.0.0.0 178bet.top
+0.0.0.0 178bet.win
+0.0.0.0 178bet.xyz
 0.0.0.0 178bet2.com
 0.0.0.0 178bet7.com
+0.0.0.0 178betapp.com
+0.0.0.0 178betbet.com
 0.0.0.0 178betbrasil.com
+0.0.0.0 178betvip.com
 0.0.0.0 178qbet.com
 0.0.0.0 178top1.cc
 0.0.0.0 179-r7casino.casino
+0.0.0.0 1791abet.com
 0.0.0.0 179238.00jd9domain2405.space
 0.0.0.0 179238.12890832109domain1605.shop
 0.0.0.0 179238.28y89d2domain2105.shop
@@ -15628,6 +15873,7 @@
 0.0.0.0 18.fxf11.sbs
 0.0.0.0 18.kihniki.top
 0.0.0.0 18.koktop.life
+0.0.0.0 1801abet.com
 0.0.0.0 180381.sbs
 0.0.0.0 180bet.app
 0.0.0.0 180bet.bet
@@ -15725,6 +15971,8 @@
 0.0.0.0 183bet1.com
 0.0.0.0 184403.my
 0.0.0.0 1846bet.com
+0.0.0.0 18481.vip
+0.0.0.0 18482.vip
 0.0.0.0 1848bet.bet
 0.0.0.0 1848betjogos.com
 0.0.0.0 1848betpg.com
@@ -15765,10 +16013,16 @@
 0.0.0.0 185win55.com
 0.0.0.0 186-win.com
 0.0.0.0 1863pg.com
+0.0.0.0 1865bet.app
 0.0.0.0 1865bet.bet
 0.0.0.0 1865bet.cc
+0.0.0.0 1865bet.net
 0.0.0.0 1865bet.org
+0.0.0.0 1865bet2.com
 0.0.0.0 1865bet222.org
+0.0.0.0 1865betapp.com
+0.0.0.0 1865betbet.com
+0.0.0.0 1865betbr.com
 0.0.0.0 1865betpg.com
 0.0.0.0 186bet.com.br
 0.0.0.0 186bet.me
@@ -15897,6 +16151,7 @@
 0.0.0.0 1887win.com
 0.0.0.0 1888-bra.com
 0.0.0.0 18888bet.bet
+0.0.0.0 18888bet.net
 0.0.0.0 18888bet.pro
 0.0.0.0 18888bet.win
 0.0.0.0 1888b.app
@@ -15912,14 +16167,17 @@
 0.0.0.0 1888bet.app
 0.0.0.0 1888bet.asia
 0.0.0.0 1888bet.bar
+0.0.0.0 1888bet.bio
 0.0.0.0 1888bet.biz
 0.0.0.0 1888bet.blog
+0.0.0.0 1888bet.cam
 0.0.0.0 1888bet.cc
 0.0.0.0 1888bet.click
 0.0.0.0 1888bet.co
 0.0.0.0 1888bet.id
 0.0.0.0 1888bet.im
 0.0.0.0 1888bet.lat
+0.0.0.0 1888bet.live
 0.0.0.0 1888bet.one
 0.0.0.0 1888bet.onl
 0.0.0.0 1888bet.org
@@ -15929,8 +16187,10 @@
 0.0.0.0 1888bet.site
 0.0.0.0 1888bet.vin
 0.0.0.0 1888bet.vu
+0.0.0.0 1888bet.website
 0.0.0.0 1888bet.wine
 0.0.0.0 1888bet1.online
+0.0.0.0 1888bet1888.com
 0.0.0.0 1888bet1k.com
 0.0.0.0 1888bet1m.com
 0.0.0.0 1888bet250.com
@@ -15938,9 +16198,12 @@
 0.0.0.0 1888bet2k.com
 0.0.0.0 1888betag.com
 0.0.0.0 1888betaposta.com
+0.0.0.0 1888betapp.com
 0.0.0.0 1888betappbet.com
+0.0.0.0 1888betapplink.com
 0.0.0.0 1888betbet.com
 0.0.0.0 1888betbookiebet.com
+0.0.0.0 1888betbr.com
 0.0.0.0 1888betbrasil.com
 0.0.0.0 1888betcasinobet.com
 0.0.0.0 1888betnohubet.com
@@ -17175,6 +17438,7 @@
 0.0.0.0 1abcbet.com
 0.0.0.0 1abet.bet
 0.0.0.0 1abet.com.br
+0.0.0.0 1abet.vip
 0.0.0.0 1abetpg.com
 0.0.0.0 1abetvip.com
 0.0.0.0 1abowin777.com
@@ -17512,7 +17776,9 @@
 0.0.0.0 1dbet.bet
 0.0.0.0 1dbet.biz
 0.0.0.0 1dbet.casino
+0.0.0.0 1dbet.com.br
 0.0.0.0 1dbet.net
+0.0.0.0 1dbet.onl
 0.0.0.0 1dbet.pro
 0.0.0.0 1dbet.win
 0.0.0.0 1dbet01.com
@@ -17533,8 +17799,10 @@
 0.0.0.0 1dbetl7.com
 0.0.0.0 1dbetml.com
 0.0.0.0 1dbetmobile.com
+0.0.0.0 1dbetonline.com
 0.0.0.0 1dbetpg.com
 0.0.0.0 1dbetr.com
+0.0.0.0 1dbetsy.com
 0.0.0.0 1dbetu5.com
 0.0.0.0 1dbetvip.com
 0.0.0.0 1dbetwe.com
@@ -17593,6 +17861,7 @@
 0.0.0.0 1fpbet.com
 0.0.0.0 1frj7i7bh2pu.hideaki.online
 0.0.0.0 1ftf777.com
+0.0.0.0 1funbet.com
 0.0.0.0 1fys3kyijtr0.iatech.fun
 0.0.0.0 1gajep.com
 0.0.0.0 1game300.com
@@ -17684,6 +17953,7 @@
 0.0.0.0 1n8agt.com
 0.0.0.0 1ndt0nj8ip2v.kst14.click
 0.0.0.0 1ni5.1ej9cgfz.com
+0.0.0.0 1niso5.com
 0.0.0.0 1njw4fttse.jesaronawapojumo.info
 0.0.0.0 1nn567.com
 0.0.0.0 1nnbet.com.br
@@ -17875,6 +18145,7 @@
 0.0.0.0 1wdnmk.com
 0.0.0.0 1wdpkcj.com
 0.0.0.0 1wdwca.com
+0.0.0.0 1wdyqn.life
 0.0.0.0 1wecqj.com
 0.0.0.0 1wedsa.life
 0.0.0.0 1wehph.life
@@ -17898,6 +18169,7 @@
 0.0.0.0 1win-2.com
 0.0.0.0 1win-2.site
 0.0.0.0 1win-21.com
+0.0.0.0 1win-777.casino
 0.0.0.0 1win-app.com.br
 0.0.0.0 1win-apps.in
 0.0.0.0 1win-bet-88.com
@@ -18083,8 +18355,10 @@
 0.0.0.0 1win-luckyjet.org
 0.0.0.0 1win-md.org
 0.0.0.0 1win-mozambique.org
+0.0.0.0 1win-official.com
 0.0.0.0 1win-oficial.com
 0.0.0.0 1win-oficial.com.br
+0.0.0.0 1win-onewin.com
 0.0.0.0 1win-sitio-oficial-argentina.com
 0.0.0.0 1win-somali.com
 0.0.0.0 1win-tj.org
@@ -18098,6 +18372,7 @@
 0.0.0.0 1win.agency
 0.0.0.0 1win.am
 0.0.0.0 1win.ao
+0.0.0.0 1win.app
 0.0.0.0 1win.ar
 0.0.0.0 1win.archi
 0.0.0.0 1win.associates
@@ -18154,6 +18429,7 @@
 0.0.0.0 1win.com.mx
 0.0.0.0 1win.com.pa
 0.0.0.0 1win.com.pk
+0.0.0.0 1win.com.pt
 0.0.0.0 1win.com.py
 0.0.0.0 1win.com.se
 0.0.0.0 1win.com.sg
@@ -18188,6 +18464,7 @@
 0.0.0.0 1win.fun
 0.0.0.0 1win.fyi
 0.0.0.0 1win.ga
+0.0.0.0 1win.games
 0.0.0.0 1win.ge
 0.0.0.0 1win.gen.in
 0.0.0.0 1win.gg
@@ -18289,6 +18566,7 @@
 0.0.0.0 1win.tv
 0.0.0.0 1win.tv.br
 0.0.0.0 1win.tw
+0.0.0.0 1win.us
 0.0.0.0 1win.uy
 0.0.0.0 1win.vip
 0.0.0.0 1win.vote
@@ -18297,6 +18575,7 @@
 0.0.0.0 1win.wales
 0.0.0.0 1win.web.tr
 0.0.0.0 1win.web.za
+0.0.0.0 1win.win
 0.0.0.0 1win.wine
 0.0.0.0 1win.work
 0.0.0.0 1win.wtf
@@ -18330,6 +18609,7 @@
 0.0.0.0 1win1.uk
 0.0.0.0 1win1.world
 0.0.0.0 1win100.com
+0.0.0.0 1win1000.casino
 0.0.0.0 1win1002.casino
 0.0.0.0 1win1004.casino
 0.0.0.0 1win1005.casino
@@ -18417,6 +18697,7 @@
 0.0.0.0 1win555.com
 0.0.0.0 1win582.com
 0.0.0.0 1win5925.shop
+0.0.0.0 1win6.com
 0.0.0.0 1win619.com
 0.0.0.0 1win626.casino
 0.0.0.0 1win627.com
@@ -18493,6 +18774,7 @@
 0.0.0.0 1win878.casino
 0.0.0.0 1win879.com
 0.0.0.0 1win88.cc
+0.0.0.0 1win9.com
 0.0.0.0 1win9.pro
 0.0.0.0 1win9.top
 0.0.0.0 1win9278.online
@@ -18557,6 +18839,7 @@
 0.0.0.0 1wlpms.life
 0.0.0.0 1wlqzt.life
 0.0.0.0 1wlsei.life
+0.0.0.0 1wmvjy.life
 0.0.0.0 1wncbn.life
 0.0.0.0 1wodyx.life
 0.0.0.0 1woekh.life
@@ -18566,6 +18849,7 @@
 0.0.0.0 1wotru.com
 0.0.0.0 1wozew.life
 0.0.0.0 1wpape.life
+0.0.0.0 1wpdjb.com
 0.0.0.0 1wpltl.life
 0.0.0.0 1wpmmw.com
 0.0.0.0 1wpsvs.life
@@ -18625,6 +18909,7 @@
 0.0.0.0 1x-slots.bet
 0.0.0.0 1x-ui.com
 0.0.0.0 1x222.com
+0.0.0.0 1x2apostar.com
 0.0.0.0 1x2betsport.com
 0.0.0.0 1x3.baby
 0.0.0.0 1x44my.com
@@ -18657,7 +18942,11 @@
 0.0.0.0 1xbet-0f1p.top
 0.0.0.0 1xbet-0f1s.top
 0.0.0.0 1xbet-apostas-br.com
+0.0.0.0 1xbet-apostas-br.org
 0.0.0.0 1xbet-apostas.bet
+0.0.0.0 1xbet-apostas.com
+0.0.0.0 1xbet-apostas.info
+0.0.0.0 1xbet-apostas.org
 0.0.0.0 1xbet-app-apk-download.com
 0.0.0.0 1xbet-app-bangladesh.com
 0.0.0.0 1xbet-app-casino.com
@@ -18901,6 +19190,7 @@
 0.0.0.0 1xbetbonustunisia.com
 0.0.0.0 1xbetbonusuz.com
 0.0.0.0 1xbetbonusz30ribu.cyou
+0.0.0.0 1xbetbr-apostar.com
 0.0.0.0 1xbetbrandmax.shop
 0.0.0.0 1xbetbrapp.com
 0.0.0.0 1xbetbrasil.click
@@ -18908,6 +19198,7 @@
 0.0.0.0 1xbetbrazil.biz
 0.0.0.0 1xbetbrazil.com
 0.0.0.0 1xbetbrazilian.com
+0.0.0.0 1xbetcasadeapostas-br.com
 0.0.0.0 1xbetcassino.com
 0.0.0.0 1xbetcl.cl
 0.0.0.0 1xbetfair.club
@@ -19267,6 +19558,7 @@
 0.0.0.0 2010bra.bet
 0.0.0.0 2010bra.com
 0.0.0.0 2010bra.win
+0.0.0.0 2011abet.com
 0.0.0.0 2011bra.bet
 0.0.0.0 2011bra.win
 0.0.0.0 2012bra.win
@@ -19644,6 +19936,7 @@
 0.0.0.0 208-bet.com
 0.0.0.0 208-win.com
 0.0.0.0 208.115.224.66.sportbanner.win
+0.0.0.0 2081abet.com
 0.0.0.0 2081bet-jogospg.com
 0.0.0.0 2081bet.app.br
 0.0.0.0 2081bet.net.br
@@ -19704,6 +19997,7 @@
 0.0.0.0 20bbbet.com
 0.0.0.0 20bbet.com
 0.0.0.0 20bet-24x.com
+0.0.0.0 20bet-aposta-br.com
 0.0.0.0 20bet-app-login.com
 0.0.0.0 20bet-app.store
 0.0.0.0 20bet-bet.it
@@ -19958,6 +20252,7 @@
 0.0.0.0 212jwbet.com
 0.0.0.0 212krca2.com
 0.0.0.0 212win.win
+0.0.0.0 2131abet.com
 0.0.0.0 2132bet.com
 0.0.0.0 2134win.com
 0.0.0.0 2135b.cc
@@ -20031,6 +20326,7 @@
 0.0.0.0 217win.bet
 0.0.0.0 217win.com
 0.0.0.0 217win.win
+0.0.0.0 2181abet.com
 0.0.0.0 218b.com
 0.0.0.0 218bet.net
 0.0.0.0 218bet.org
@@ -20159,6 +20455,7 @@
 0.0.0.0 2210bet.win
 0.0.0.0 2210betpix.com.br
 0.0.0.0 2210betspa.com
+0.0.0.0 2211abet.com
 0.0.0.0 2211bet.bet
 0.0.0.0 2211bet.net
 0.0.0.0 2212bet.net
@@ -20169,6 +20466,7 @@
 0.0.0.0 2216win.com
 0.0.0.0 2218460.fluxivon.cc
 0.0.0.0 2218460.norvixal.cc
+0.0.0.0 221abet.com
 0.0.0.0 221bet.app.br
 0.0.0.0 221bet.bet
 0.0.0.0 221bet.net
@@ -20207,6 +20505,7 @@
 0.0.0.0 22222-bet.org
 0.0.0.0 22222-bet.vip
 0.0.0.0 222222bet.app
+0.0.0.0 222222bet.asia
 0.0.0.0 222222bet.bet
 0.0.0.0 222222bet.cam
 0.0.0.0 222222bet.net
@@ -20220,7 +20519,10 @@
 0.0.0.0 22222bet.biz
 0.0.0.0 22222bet.cam
 0.0.0.0 22222bet.casino
+0.0.0.0 22222bet.cfd
+0.0.0.0 22222bet.click
 0.0.0.0 22222bet.club
+0.0.0.0 22222bet.fun
 0.0.0.0 22222bet.games
 0.0.0.0 22222bet.id
 0.0.0.0 22222bet.io
@@ -20232,6 +20534,8 @@
 0.0.0.0 22222bet.poker
 0.0.0.0 22222bet.pro
 0.0.0.0 22222bet.win
+0.0.0.0 22222betlogin.cfd
+0.0.0.0 22222betlogin.icu
 0.0.0.0 2222b.app
 0.0.0.0 2222b.casino
 0.0.0.0 2222b.club
@@ -20261,16 +20565,22 @@
 0.0.0.0 2222bet-com.cam
 0.0.0.0 2222bet-com.com
 0.0.0.0 2222bet-com.net
+0.0.0.0 2222bet-download-apk.click
 0.0.0.0 2222bet-download.app
 0.0.0.0 2222bet-download.net
 0.0.0.0 2222bet-download.org
 0.0.0.0 2222bet-jogospg.com
 0.0.0.0 2222bet-login-bonus.com
+0.0.0.0 2222bet-login-password.click
+0.0.0.0 2222bet-login-password.homes
 0.0.0.0 2222bet-login.app
 0.0.0.0 2222bet-login.club
 0.0.0.0 2222bet-login.net
 0.0.0.0 2222bet-login.vip
 0.0.0.0 2222bet-play.com
+0.0.0.0 2222bet-registration-login.click
+0.0.0.0 2222bet-review.click
+0.0.0.0 2222bet-review.homes
 0.0.0.0 2222bet-signup.com
 0.0.0.0 2222bet-slot.com
 0.0.0.0 2222bet-top.com
@@ -20293,12 +20603,16 @@
 0.0.0.0 2222bet.cfd
 0.0.0.0 2222bet.cloud
 0.0.0.0 2222bet.cyou
+0.0.0.0 2222bet.day
 0.0.0.0 2222bet.express
 0.0.0.0 2222bet.fan
 0.0.0.0 2222bet.fit
+0.0.0.0 2222bet.fyi
 0.0.0.0 2222bet.game
 0.0.0.0 2222bet.gg
 0.0.0.0 2222bet.guru
+0.0.0.0 2222bet.homes
+0.0.0.0 2222bet.icu
 0.0.0.0 2222bet.lat
 0.0.0.0 2222bet.lol
 0.0.0.0 2222bet.ltd
@@ -20312,6 +20626,7 @@
 0.0.0.0 2222bet.org
 0.0.0.0 2222bet.page
 0.0.0.0 2222bet.party
+0.0.0.0 2222bet.quest
 0.0.0.0 2222bet.space
 0.0.0.0 2222bet.today
 0.0.0.0 2222bet.tv
@@ -20337,6 +20652,7 @@
 0.0.0.0 2222bet4m.com
 0.0.0.0 2222bet55.com
 0.0.0.0 2222bet555.com
+0.0.0.0 2222bet56.com
 0.0.0.0 2222bet63.com
 0.0.0.0 2222bet666.com
 0.0.0.0 2222bet68.com
@@ -20349,15 +20665,19 @@
 0.0.0.0 2222bet79.com
 0.0.0.0 2222bet7m.com
 0.0.0.0 2222bet80.com
+0.0.0.0 2222bet81.com
 0.0.0.0 2222bet82.com
 0.0.0.0 2222bet86.com
 0.0.0.0 2222bet88.com
 0.0.0.0 2222bet888.com
 0.0.0.0 2222bet89.com
 0.0.0.0 2222bet8m.com
+0.0.0.0 2222bet90.com
 0.0.0.0 2222bet93.com
+0.0.0.0 2222bet97.com
 0.0.0.0 2222bet999.com
 0.0.0.0 2222bet9m.com
+0.0.0.0 2222beta.com
 0.0.0.0 2222beta.com.br
 0.0.0.0 2222beta1.com
 0.0.0.0 2222beta2.com
@@ -20368,7 +20688,9 @@
 0.0.0.0 2222betapk.cfd
 0.0.0.0 2222betapk.click
 0.0.0.0 2222betapk.club
+0.0.0.0 2222betapk.onl
 0.0.0.0 2222betapk.sbs
+0.0.0.0 2222betapk.win
 0.0.0.0 2222betapk.xyz
 0.0.0.0 2222betbet.net
 0.0.0.0 2222betbrazil.com
@@ -20390,9 +20712,13 @@
 0.0.0.0 2222betl5.com
 0.0.0.0 2222betl7.com
 0.0.0.0 2222betl9.com
+0.0.0.0 2222betlive.com
 0.0.0.0 2222betlogin.bet
 0.0.0.0 2222betlogin.cam
+0.0.0.0 2222betlogin.cfd
 0.0.0.0 2222betlogin.com
+0.0.0.0 2222betlogin.homes
+0.0.0.0 2222betlogin.id
 0.0.0.0 2222betlogin.pro
 0.0.0.0 2222betloginbd.com
 0.0.0.0 2222betloginbdapp.com
@@ -20464,6 +20790,7 @@
 0.0.0.0 222bet-app.org
 0.0.0.0 222bet-app.vip
 0.0.0.0 222bet-jogospg.com
+0.0.0.0 222bet.at
 0.0.0.0 222bet.bar
 0.0.0.0 222bet.bid
 0.0.0.0 222bet.bingo
@@ -20475,6 +20802,7 @@
 0.0.0.0 222bet.click
 0.0.0.0 222bet.cloud
 0.0.0.0 222bet.club
+0.0.0.0 222bet.cyou
 0.0.0.0 222bet.dev
 0.0.0.0 222bet.events
 0.0.0.0 222bet.express
@@ -20497,6 +20825,7 @@
 0.0.0.0 222bet.plus
 0.0.0.0 222bet.poker
 0.0.0.0 222bet.pw
+0.0.0.0 222bet.sbs
 0.0.0.0 222bet.shop
 0.0.0.0 222bet.site
 0.0.0.0 222bet.store
@@ -20697,6 +21026,7 @@
 0.0.0.0 222zzbet.com
 0.0.0.0 223-r7casino.casino
 0.0.0.0 2230b.cc
+0.0.0.0 2231abet.com
 0.0.0.0 2231b.cc
 0.0.0.0 2232bet.com
 0.0.0.0 2232betpix.com
@@ -20784,6 +21114,7 @@
 0.0.0.0 223win.bet
 0.0.0.0 223win.win
 0.0.0.0 223win223.com
+0.0.0.0 2241abet.com
 0.0.0.0 2242bet.com
 0.0.0.0 2244bet.net
 0.0.0.0 2244bet.org
@@ -20800,6 +21131,7 @@
 0.0.0.0 224pg.net
 0.0.0.0 224pg.top
 0.0.0.0 2250b.cc
+0.0.0.0 2251abet.com
 0.0.0.0 2252b.cc
 0.0.0.0 2252bet.com
 0.0.0.0 2252betpix.com
@@ -20858,6 +21190,7 @@
 0.0.0.0 225betbrazil.com
 0.0.0.0 225win.net
 0.0.0.0 225win.win
+0.0.0.0 2261abet.com
 0.0.0.0 22666bet.com.br
 0.0.0.0 22666bet.org
 0.0.0.0 22666bets.com
@@ -20883,6 +21216,7 @@
 0.0.0.0 226win.win
 0.0.0.0 227-r7casino.casino
 0.0.0.0 2270aa222.com
+0.0.0.0 2271abet.com
 0.0.0.0 2272win.com
 0.0.0.0 2273bet.com
 0.0.0.0 2276bet.com
@@ -20936,6 +21270,7 @@
 0.0.0.0 227jogos.com
 0.0.0.0 227kkbet.vip
 0.0.0.0 227win.vip
+0.0.0.0 2281abet.com
 0.0.0.0 2285bet.com
 0.0.0.0 2287b.top
 0.0.0.0 22888bet-jogospg.com
@@ -21014,6 +21349,7 @@
 0.0.0.0 228win.vip
 0.0.0.0 228win.win
 0.0.0.0 228win8.com
+0.0.0.0 2291abet.com
 0.0.0.0 22999bet.app
 0.0.0.0 22999bet.bet
 0.0.0.0 22999bet.cam
@@ -21046,26 +21382,41 @@
 0.0.0.0 229bet.win
 0.0.0.0 229bet1.com
 0.0.0.0 229betpg.com
+0.0.0.0 229bm.com
 0.0.0.0 229gw3ryc23.cc
 0.0.0.0 229win.vip
 0.0.0.0 22a.com
 0.0.0.0 22aa222.com
 0.0.0.0 22aa5gbet.com
+0.0.0.0 22abc.app
+0.0.0.0 22abc.bet
+0.0.0.0 22abc.club
+0.0.0.0 22abc.io
+0.0.0.0 22abc.net
 0.0.0.0 22abcbet.club
 0.0.0.0 22abcbet.com
 0.0.0.0 22abcbet.net
+0.0.0.0 22abet.bet
 0.0.0.0 22abr.vip
 0.0.0.0 22ad777.com
 0.0.0.0 22aeb.vip
+0.0.0.0 22ago.com
+0.0.0.0 22aj-app.com
+0.0.0.0 22aj-bet.com
 0.0.0.0 22aj.bet
 0.0.0.0 22aj.info
 0.0.0.0 22aj.net
 0.0.0.0 22aj.net.br
 0.0.0.0 22aj.org
 0.0.0.0 22aj.vip
+0.0.0.0 22ajbr.com
+0.0.0.0 22ajgo.com
+0.0.0.0 22ajvip.com
 0.0.0.0 22alfa.casino
+0.0.0.0 22alogin.com
 0.0.0.0 22appbet.com
 0.0.0.0 22avip.app
+0.0.0.0 22avip.bet
 0.0.0.0 22awin.com
 0.0.0.0 22awin.com.br
 0.0.0.0 22azh.vip
@@ -21115,9 +21466,12 @@
 0.0.0.0 22bet.buzz
 0.0.0.0 22bet.bz
 0.0.0.0 22bet.cafe
+0.0.0.0 22bet.cam
+0.0.0.0 22bet.cash
 0.0.0.0 22bet.center
 0.0.0.0 22bet.cfd
 0.0.0.0 22bet.city
+0.0.0.0 22bet.cl
 0.0.0.0 22bet.club
 0.0.0.0 22bet.co.tz
 0.0.0.0 22bet.com.ee
@@ -21125,19 +21479,30 @@
 0.0.0.0 22bet.com.pe
 0.0.0.0 22bet.cx
 0.0.0.0 22bet.day
+0.0.0.0 22bet.dev
+0.0.0.0 22bet.eu
 0.0.0.0 22bet.express
 0.0.0.0 22bet.fi
 0.0.0.0 22bet.fit
+0.0.0.0 22bet.fyi
 0.0.0.0 22bet.gd
 0.0.0.0 22bet.ge
+0.0.0.0 22bet.help
 0.0.0.0 22bet.im
+0.0.0.0 22bet.info.pl
+0.0.0.0 22bet.ink
 0.0.0.0 22bet.irish
 0.0.0.0 22bet.jetzt
 0.0.0.0 22bet.lc
 0.0.0.0 22bet.live
+0.0.0.0 22bet.locker
 0.0.0.0 22bet.lol
+0.0.0.0 22bet.love
 0.0.0.0 22bet.lu
 0.0.0.0 22bet.lv
+0.0.0.0 22bet.media
+0.0.0.0 22bet.mobile
+0.0.0.0 22bet.monster
 0.0.0.0 22bet.net
 0.0.0.0 22bet.net.br
 0.0.0.0 22bet.net.co
@@ -21146,7 +21511,10 @@
 0.0.0.0 22bet.online
 0.0.0.0 22bet.ooo
 0.0.0.0 22bet.phd
+0.0.0.0 22bet.pics
+0.0.0.0 22bet.pk
 0.0.0.0 22bet.plus
+0.0.0.0 22bet.red
 0.0.0.0 22bet.rzeszow.pl
 0.0.0.0 22bet.sbs
 0.0.0.0 22bet.site
@@ -21158,6 +21526,7 @@
 0.0.0.0 22bet.vu
 0.0.0.0 22bet.website
 0.0.0.0 22bet.win
+0.0.0.0 22bet.wine
 0.0.0.0 22bet.you
 0.0.0.0 22bet1.app
 0.0.0.0 22bet1.club
@@ -21250,7 +21619,13 @@
 0.0.0.0 22betz3.com
 0.0.0.0 22bk.net
 0.0.0.0 22bq777.com
+0.0.0.0 22br-bet.com
+0.0.0.0 22br-go.com
+0.0.0.0 22br-vip.com
+0.0.0.0 22br.app
+0.0.0.0 22br.net
 0.0.0.0 22br.site
+0.0.0.0 22br.win
 0.0.0.0 22br1.net
 0.0.0.0 22br1.org
 0.0.0.0 22br1.top
@@ -21346,6 +21721,7 @@
 0.0.0.0 22brlbet.com
 0.0.0.0 22brlbet.net
 0.0.0.0 22brlbet.org
+0.0.0.0 22brvip.com
 0.0.0.0 22brx.vip
 0.0.0.0 22casino1.com
 0.0.0.0 22casino2.com
@@ -21518,6 +21894,7 @@
 0.0.0.0 230.win-grupo.com
 0.0.0.0 2300bet.net
 0.0.0.0 2300bet.org
+0.0.0.0 2301abet.com
 0.0.0.0 23088-lodge.cdn-o2.me
 0.0.0.0 230bet.net
 0.0.0.0 230win.bet
@@ -21527,6 +21904,7 @@
 0.0.0.0 231win.bet
 0.0.0.0 231win.win
 0.0.0.0 232.com
+0.0.0.0 2321abet.com
 0.0.0.0 2322bet.com
 0.0.0.0 2322betpix.com
 0.0.0.0 2325bet.bet
@@ -21553,6 +21931,7 @@
 0.0.0.0 232win.net
 0.0.0.0 232win.win
 0.0.0.0 233-r7casino.casino
+0.0.0.0 2331abet.com
 0.0.0.0 2333bet.app
 0.0.0.0 2333bet.net
 0.0.0.0 2333bet.org
@@ -21606,6 +21985,7 @@
 0.0.0.0 233win.win
 0.0.0.0 234-win.bet
 0.0.0.0 234.bxdtxs.space
+0.0.0.0 2341abet.com
 0.0.0.0 2342bet.com
 0.0.0.0 2343828.com
 0.0.0.0 2344-bet.com
@@ -21742,9 +22122,15 @@
 0.0.0.0 234t22.com
 0.0.0.0 234t33.com
 0.0.0.0 234t66.com
+0.0.0.0 234tiger-bet.com
 0.0.0.0 234tiger.bet
 0.0.0.0 234tiger.com
 0.0.0.0 234tiger.net
+0.0.0.0 234tiger1.com
+0.0.0.0 234tigerapp.com
+0.0.0.0 234tigerbet.com
+0.0.0.0 234tigerbr.com
+0.0.0.0 234tigervip.com
 0.0.0.0 234uubet.com
 0.0.0.0 234vip-jogospg.com
 0.0.0.0 234vip.win
@@ -21842,6 +22228,7 @@
 0.0.0.0 235betpix.com
 0.0.0.0 235win.bet
 0.0.0.0 235win.win
+0.0.0.0 2361abet.com
 0.0.0.0 23655pp.com
 0.0.0.0 2369bet.org
 0.0.0.0 236bet-jogospg.com
@@ -22325,6 +22712,7 @@
 0.0.0.0 248bet2.com
 0.0.0.0 248bet4.com
 0.0.0.0 248phdream.com
+0.0.0.0 2491abet.com
 0.0.0.0 2499bet.app
 0.0.0.0 2499bet.bet
 0.0.0.0 2499bet.org
@@ -22657,13 +23045,17 @@
 0.0.0.0 2566bet.bet
 0.0.0.0 2566bet.net
 0.0.0.0 2569bet.com
+0.0.0.0 256bet-app.com
+0.0.0.0 256bet-bet.com
 0.0.0.0 256bet.app
 0.0.0.0 256bet.app.br
 0.0.0.0 256bet.com
 0.0.0.0 256bet.me
+0.0.0.0 256bet.net
 0.0.0.0 256bet.store
 0.0.0.0 256bet.website
 0.0.0.0 256bet.win
+0.0.0.0 256bet.xyz
 0.0.0.0 256bet12.com
 0.0.0.0 256bet123.com
 0.0.0.0 256bet13.com
@@ -22671,12 +23063,18 @@
 0.0.0.0 256bet850.com
 0.0.0.0 256bet974.com
 0.0.0.0 256betao.com
+0.0.0.0 256betapp.com
+0.0.0.0 256betbet.com
 0.0.0.0 256betbonus.com
+0.0.0.0 256betbr.com
 0.0.0.0 256betbrazil.com
 0.0.0.0 256betcassino1.com
 0.0.0.0 256betjogos.com.br
+0.0.0.0 256betlogin.com
+0.0.0.0 256betoficial.com
 0.0.0.0 256betpix.com.br
 0.0.0.0 256betpix2.com.br
+0.0.0.0 256betvip.com
 0.0.0.0 256jogologin.com
 0.0.0.0 2571.top
 0.0.0.0 25710.cc
@@ -23236,6 +23634,7 @@
 0.0.0.0 26a26.cc
 0.0.0.0 26a26a.net
 0.0.0.0 26a27.cc
+0.0.0.0 26a6a.net
 0.0.0.0 26a8g.com
 0.0.0.0 26apostabrasil.com
 0.0.0.0 26axt.com
@@ -23357,6 +23756,7 @@
 0.0.0.0 26win63.com
 0.0.0.0 26yd.bet
 0.0.0.0 27-bb.com
+0.0.0.0 27-bet.com
 0.0.0.0 27-r7casino.casino
 0.0.0.0 27-vx.com
 0.0.0.0 2700bet.app.br
@@ -23509,14 +23909,20 @@
 0.0.0.0 27777bet.cam
 0.0.0.0 27777bet.casino
 0.0.0.0 27777bet.cc
+0.0.0.0 27777bet.cfd
 0.0.0.0 27777bet.club
 0.0.0.0 27777bet.co
 0.0.0.0 27777bet.games
+0.0.0.0 27777bet.icu
 0.0.0.0 27777bet.one
+0.0.0.0 27777bet0.com
 0.0.0.0 27777bet1.com
+0.0.0.0 27777betapk.com
 0.0.0.0 27777betb1.com
 0.0.0.0 27777betb2.com
 0.0.0.0 27777betb5.com
+0.0.0.0 27777betb6.com
+0.0.0.0 27777betbd.com
 0.0.0.0 2777b.com
 0.0.0.0 2777b.io
 0.0.0.0 2777b.net
@@ -23534,12 +23940,15 @@
 0.0.0.0 2777bet.casa
 0.0.0.0 2777bet.cash
 0.0.0.0 2777bet.ceo
+0.0.0.0 2777bet.cfd
 0.0.0.0 2777bet.cloud
 0.0.0.0 2777bet.com
 0.0.0.0 2777bet.com.br
+0.0.0.0 2777bet.cyou
 0.0.0.0 2777bet.express
 0.0.0.0 2777bet.fit
 0.0.0.0 2777bet.homes
+0.0.0.0 2777bet.icu
 0.0.0.0 2777bet.lat
 0.0.0.0 2777bet.lol
 0.0.0.0 2777bet.ltd
@@ -23984,7 +24393,12 @@
 0.0.0.0 285winbra.com
 0.0.0.0 286-win.com
 0.0.0.0 2860win-bet.com
+0.0.0.0 2860win-br.com
+0.0.0.0 2860win-go.com
+0.0.0.0 2860win-vip.com
 0.0.0.0 2860win.net
+0.0.0.0 2860winbet.com
+0.0.0.0 2860winbr.com
 0.0.0.0 2860winbr.com.br
 0.0.0.0 286bet.app
 0.0.0.0 286bet.club
@@ -24028,13 +24442,17 @@
 0.0.0.0 2887bet.com
 0.0.0.0 2888-bet.net
 0.0.0.0 28888bet.cam
+0.0.0.0 28888bet.com.br
 0.0.0.0 28888bet.net
 0.0.0.0 28888bet.org
 0.0.0.0 2888b.app
 0.0.0.0 2888b.cc
 0.0.0.0 2888b.top
+0.0.0.0 2888bet-apk.com
 0.0.0.0 2888bet-app.com
 0.0.0.0 2888bet-br.com
+0.0.0.0 2888bet-game.com
+0.0.0.0 2888bet-game.com.pk
 0.0.0.0 2888bet.ai
 0.0.0.0 2888bet.app
 0.0.0.0 2888bet.bar
@@ -24057,8 +24475,10 @@
 0.0.0.0 2888bet.ml
 0.0.0.0 2888bet.mom
 0.0.0.0 2888bet.net
+0.0.0.0 2888bet.net.pk
 0.0.0.0 2888bet.onl
 0.0.0.0 2888bet.org
+0.0.0.0 2888bet.pk
 0.0.0.0 2888bet.pw
 0.0.0.0 2888bet.run
 0.0.0.0 2888bet.top
@@ -24074,13 +24494,18 @@
 0.0.0.0 2888bet77.com
 0.0.0.0 2888bet88.app
 0.0.0.0 2888bet88.com
+0.0.0.0 2888bet88.pro
 0.0.0.0 2888bet888.pro
 0.0.0.0 2888bet9.com
 0.0.0.0 2888betaa.com
 0.0.0.0 2888betapk.net
 0.0.0.0 2888betapp.com
+0.0.0.0 2888betapp.com.pk
 0.0.0.0 2888betapp.net
+0.0.0.0 2888betapp.pk
 0.0.0.0 2888betav.com
+0.0.0.0 2888betbr.com
+0.0.0.0 2888betbrasil.com
 0.0.0.0 2888betco.com
 0.0.0.0 2888betcom.com
 0.0.0.0 2888betcom.net
@@ -24203,8 +24628,13 @@
 0.0.0.0 289vu8kk.com
 0.0.0.0 289vvu3uo.com
 0.0.0.0 289win-bet.com
+0.0.0.0 289win-vip.com
+0.0.0.0 289win.app
 0.0.0.0 289win.bet
+0.0.0.0 289win.biz
 0.0.0.0 289win.com
+0.0.0.0 289win.games
+0.0.0.0 289win.io
 0.0.0.0 289win.vip
 0.0.0.0 289win.win
 0.0.0.0 289win.xyz
@@ -24391,6 +24821,7 @@
 0.0.0.0 28s34.com
 0.0.0.0 28s35.com
 0.0.0.0 28s38.com
+0.0.0.0 28s40.com
 0.0.0.0 28t00.com
 0.0.0.0 28t1.com
 0.0.0.0 28t4.com
@@ -25286,6 +25717,7 @@
 0.0.0.0 2uuup8.vip
 0.0.0.0 2uuzxj.com
 0.0.0.0 2v-pg.com
+0.0.0.0 2vav9u.com
 0.0.0.0 2vbet.com.br
 0.0.0.0 2vcbet.com
 0.0.0.0 2vffwdf6wkur.2cdn2604.online
@@ -25976,6 +26408,7 @@
 0.0.0.0 3191c.com
 0.0.0.0 3191c.xyz
 0.0.0.0 3191d.com
+0.0.0.0 3191dbet.com
 0.0.0.0 3191djj88h5.com
 0.0.0.0 3191djsjh5.com
 0.0.0.0 3191dksjfh5.com
@@ -27685,12 +28118,14 @@
 0.0.0.0 33bet.cash
 0.0.0.0 33bet.ceo
 0.0.0.0 33bet.fun
+0.0.0.0 33bet.help
 0.0.0.0 33bet.icu
 0.0.0.0 33bet.id
 0.0.0.0 33bet.info
 0.0.0.0 33bet.lat
 0.0.0.0 33bet.life
 0.0.0.0 33bet.live
+0.0.0.0 33bet.lol
 0.0.0.0 33bet.mom
 0.0.0.0 33bet.name
 0.0.0.0 33bet.one
@@ -27796,6 +28231,7 @@
 0.0.0.0 33k.games
 0.0.0.0 33lhqr9odtei.hideaki.online
 0.0.0.0 33lida.com
+0.0.0.0 33login.com
 0.0.0.0 33n19.com
 0.0.0.0 33nbet.com.br
 0.0.0.0 33nfhi.com
@@ -28722,6 +29158,7 @@
 0.0.0.0 35733.bet
 0.0.0.0 35733.com
 0.0.0.0 3573311.com
+0.0.0.0 35733aposta.com
 0.0.0.0 35733brbet.com
 0.0.0.0 3574bet.com
 0.0.0.0 3577bet.net
@@ -29473,16 +29910,30 @@
 0.0.0.0 3699b.top
 0.0.0.0 3699luck.com
 0.0.0.0 369b.me
+0.0.0.0 369bet-bet.com
 0.0.0.0 369bet-win.com
 0.0.0.0 369bet.app
+0.0.0.0 369bet.biz
+0.0.0.0 369bet.casino
+0.0.0.0 369bet.club
+0.0.0.0 369bet.co
+0.0.0.0 369bet.games
+0.0.0.0 369bet.info
 0.0.0.0 369bet.live
 0.0.0.0 369bet.net
+0.0.0.0 369bet.online
+0.0.0.0 369bet.site
 0.0.0.0 369bet.today
+0.0.0.0 369bet.top
 0.0.0.0 369bet.win
 0.0.0.0 369bet.world
+0.0.0.0 369bet.xyz
 0.0.0.0 369bet3.com
 0.0.0.0 369bet365.com
+0.0.0.0 369betapp.com
+0.0.0.0 369betgo.com
 0.0.0.0 369betpix.com
+0.0.0.0 369betvip.com
 0.0.0.0 369joker-pgslot.com
 0.0.0.0 369joker-pgslot.net
 0.0.0.0 369luck.bet
@@ -29659,6 +30110,7 @@
 0.0.0.0 371brl.club
 0.0.0.0 372bet.net
 0.0.0.0 373-win.com
+0.0.0.0 3730aposta.com
 0.0.0.0 3730bet.com
 0.0.0.0 3730win.com
 0.0.0.0 3733bet.com
@@ -29791,9 +30243,16 @@
 0.0.0.0 377betpix.com
 0.0.0.0 377betpix.com.br
 0.0.0.0 377betvip.com
+0.0.0.0 377bra.app
 0.0.0.0 377bra.bet
+0.0.0.0 377bra.co
+0.0.0.0 377bra.com
+0.0.0.0 377bra.net
+0.0.0.0 377bra.vip
+0.0.0.0 377bra.win
 0.0.0.0 377brabet.com
 0.0.0.0 377brabet.org
+0.0.0.0 377bravip.org
 0.0.0.0 377fun.bet
 0.0.0.0 377jogo.com.br
 0.0.0.0 377jogo.pro
@@ -30390,6 +30849,7 @@
 0.0.0.0 38bet9.com
 0.0.0.0 38betaposta.com
 0.0.0.0 38betpaga.com
+0.0.0.0 38br.com
 0.0.0.0 38brbet.com
 0.0.0.0 38brl.bet
 0.0.0.0 38brlbet.com
@@ -30762,6 +31222,7 @@
 0.0.0.0 3976bet.com
 0.0.0.0 3976bet.org
 0.0.0.0 3976bet.vip
+0.0.0.0 3976c1.com
 0.0.0.0 3976d7.cc
 0.0.0.0 3976g.com
 0.0.0.0 3976go.com
@@ -31079,6 +31540,7 @@
 0.0.0.0 39vpd11.com
 0.0.0.0 39vpdba.com
 0.0.0.0 39vpdd6.com
+0.0.0.0 39vvip3.com
 0.0.0.0 39vvpl.com
 0.0.0.0 39vwbl.com
 0.0.0.0 39vx01.com
@@ -31117,6 +31579,7 @@
 0.0.0.0 3b8yzzf.vip
 0.0.0.0 3bbetrtp.com
 0.0.0.0 3bd3.cam
+0.0.0.0 3bes3k.com
 0.0.0.0 3bet-app.com
 0.0.0.0 3bet-br.com
 0.0.0.0 3bet-vip.com
@@ -31188,6 +31651,7 @@
 0.0.0.0 3bet.so
 0.0.0.0 3bet.social
 0.0.0.0 3bet.store
+0.0.0.0 3bet.study
 0.0.0.0 3bet.tech
 0.0.0.0 3bet.tips
 0.0.0.0 3bet.to
@@ -31317,6 +31781,7 @@
 0.0.0.0 3jg.bet
 0.0.0.0 3jhoxrngivia.aberlado.shop
 0.0.0.0 3jic13euaq.vafiwidicupiga.info
+0.0.0.0 3jjlc.com
 0.0.0.0 3jmlh7kbxyob.cdncdn4.online
 0.0.0.0 3jnbvyflno.sacoheholedo.info
 0.0.0.0 3jr75i.com
@@ -31331,6 +31796,12 @@
 0.0.0.0 3k777bet.com
 0.0.0.0 3kbetaposta.com
 0.0.0.0 3kbetpix.com
+0.0.0.0 3kbr.app
+0.0.0.0 3kbr.bet
+0.0.0.0 3kbr.cc
+0.0.0.0 3kbr.lumosgaming.app
+0.0.0.0 3kbr.net
+0.0.0.0 3kbr.to
 0.0.0.0 3kcgxcw957.com
 0.0.0.0 3kjogo.com
 0.0.0.0 3kk.app
@@ -31341,6 +31812,7 @@
 0.0.0.0 3kk.site
 0.0.0.0 3kk.vip
 0.0.0.0 3kkvip.bet
+0.0.0.0 3koxpxf.vip
 0.0.0.0 3krdg1bq9v.com
 0.0.0.0 3krdpzhvwz.jepijibujelodihe.info
 0.0.0.0 3kvipbet.net
@@ -31429,6 +31901,7 @@
 0.0.0.0 3q531yhk.com
 0.0.0.0 3q97r1.com
 0.0.0.0 3q9m4k.com
+0.0.0.0 3qbos5pphp.com
 0.0.0.0 3qeu777.com
 0.0.0.0 3qm9.s6wk01s8.com
 0.0.0.0 3qq.bet
@@ -31823,12 +32296,18 @@
 0.0.0.0 40pmbetpix.com
 0.0.0.0 40pmbetvip.com
 0.0.0.0 40sefu6.bet
+0.0.0.0 40win-1.com
+0.0.0.0 40win-app.com
+0.0.0.0 40win-bet.com
+0.0.0.0 40win-vip.com
 0.0.0.0 40win.ai
 0.0.0.0 40win.app
 0.0.0.0 40win.bot
+0.0.0.0 40win.club
 0.0.0.0 40win.com
 0.0.0.0 40win.com.br
 0.0.0.0 40win.dev
+0.0.0.0 40win.games
 0.0.0.0 40win.love
 0.0.0.0 40win.me
 0.0.0.0 40win.my
@@ -31837,6 +32316,7 @@
 0.0.0.0 40win.shop
 0.0.0.0 40win.top
 0.0.0.0 40win.website
+0.0.0.0 40win.xyz
 0.0.0.0 40win00.com
 0.0.0.0 40win1.vip
 0.0.0.0 40win11.com
@@ -31910,9 +32390,17 @@
 0.0.0.0 40win98.com
 0.0.0.0 40win99.com
 0.0.0.0 40winao.com
+0.0.0.0 40winapp.com
+0.0.0.0 40winapp.org
 0.0.0.0 40winbet.app
+0.0.0.0 40winbet.com
+0.0.0.0 40winbet.net
 0.0.0.0 40winbetpg.com
 0.0.0.0 40winbr.com
+0.0.0.0 40winbr.net
+0.0.0.0 40wingo.com
+0.0.0.0 40winvip.com
+0.0.0.0 40winvip.org
 0.0.0.0 41-r7casino.casino
 0.0.0.0 410bet.net
 0.0.0.0 410bet.org
@@ -32358,6 +32846,7 @@
 0.0.0.0 43betbrasil.com
 0.0.0.0 43betpix.com
 0.0.0.0 43cs1i.b.322ss2.cyou
+0.0.0.0 43cyio7826.cc
 0.0.0.0 43e6h3.bet
 0.0.0.0 43jogo.com
 0.0.0.0 43r.bet
@@ -33240,6 +33729,7 @@
 0.0.0.0 45555betl.com
 0.0.0.0 45555beto.com
 0.0.0.0 45555betpg.com
+0.0.0.0 4555aposta.com
 0.0.0.0 4555b.com
 0.0.0.0 4555b.net
 0.0.0.0 4555bet-1a.com
@@ -33438,6 +33928,7 @@
 0.0.0.0 456boi.top
 0.0.0.0 456bra.app
 0.0.0.0 456bra.bet
+0.0.0.0 456bra.com
 0.0.0.0 456bra.net
 0.0.0.0 456bra.top
 0.0.0.0 456bra.win
@@ -34063,6 +34554,7 @@
 0.0.0.0 47bet9.com
 0.0.0.0 47betbrasil.com
 0.0.0.0 47casinobossy.com
+0.0.0.0 47cdvodkz.cc
 0.0.0.0 47e7777.vip
 0.0.0.0 47hpl59ngr.hehosehicewonu.info
 0.0.0.0 47hpl59ngr.junojagukiwifa.info
@@ -34191,6 +34683,7 @@
 0.0.0.0 4888bet.net
 0.0.0.0 4888bet.one
 0.0.0.0 4888bet.onl
+0.0.0.0 4888bet.poker
 0.0.0.0 4888bet.pro
 0.0.0.0 4888bet.top
 0.0.0.0 4888bet.vin
@@ -34198,6 +34691,7 @@
 0.0.0.0 4888bet.win
 0.0.0.0 4888bet.world
 0.0.0.0 4888bet.xyz
+0.0.0.0 4888betka.com
 0.0.0.0 4888betoi.com
 0.0.0.0 4889bet.com
 0.0.0.0 488bet-jogospg.com
@@ -34346,10 +34840,20 @@
 0.0.0.0 48pgyy.com
 0.0.0.0 48pgzz.com
 0.0.0.0 48redirect.com
+0.0.0.0 48t-bet.com
+0.0.0.0 48t-vip.com
 0.0.0.0 48t.bet
+0.0.0.0 48t1.com
+0.0.0.0 48t10.com
+0.0.0.0 48t3.com
 0.0.0.0 48t3r.bet
 0.0.0.0 48taposta.com
+0.0.0.0 48tapp.com
+0.0.0.0 48tbet.com
+0.0.0.0 48tbr.com
+0.0.0.0 48tgo.com
 0.0.0.0 48tt.top
+0.0.0.0 48tvip.com
 0.0.0.0 48win.net
 0.0.0.0 48win.win
 0.0.0.0 48win555.com
@@ -34568,6 +35072,7 @@
 0.0.0.0 4ae8rd.bet
 0.0.0.0 4affsf.com
 0.0.0.0 4amhzjfcgr.gecocologikek.info
+0.0.0.0 4and.el7k7csw.com
 0.0.0.0 4anonovopg.com
 0.0.0.0 4ao49.bet
 0.0.0.0 4ap777.com
@@ -34707,6 +35212,7 @@
 0.0.0.0 4dnstv.xyz
 0.0.0.0 4dprizelogin.xyz
 0.0.0.0 4drjdcvpcmvy.cdnkopy1.top
+0.0.0.0 4dsl0tzeus88.space
 0.0.0.0 4dv2ywwrb3yx.cdnmore1.top
 0.0.0.0 4dv43.bet
 0.0.0.0 4dwin.xyz
@@ -34840,6 +35346,7 @@
 0.0.0.0 4nykbuuq5.wnvurygcq.com
 0.0.0.0 4o7cm2515k.com
 0.0.0.0 4oa54rg.com
+0.0.0.0 4ofvik4.vip
 0.0.0.0 4outonopgbet.com
 0.0.0.0 4paredeflix.pro
 0.0.0.0 4pcuzm54nit8.kst14.click
@@ -34865,6 +35372,7 @@
 0.0.0.0 4psportingbet.com
 0.0.0.0 4pws6wzj.com
 0.0.0.0 4pyrz25.xyz
+0.0.0.0 4qby38kpz2.com
 0.0.0.0 4qh7x.bet
 0.0.0.0 4qqzgw.com
 0.0.0.0 4qvosbt3op.fusopulifujufi.info
@@ -35018,6 +35526,7 @@
 0.0.0.0 4xxx.bet
 0.0.0.0 4y-ott.online
 0.0.0.0 4y2e11rr.com
+0.0.0.0 4y5hy.com
 0.0.0.0 4yfsege37.club
 0.0.0.0 4ygjd30.com
 0.0.0.0 4yl2unh.xyz
@@ -35545,6 +36054,7 @@
 0.0.0.0 51brasil.com
 0.0.0.0 51cbg.com.br
 0.0.0.0 51cgw1-1.wiki
+0.0.0.0 51dbet.vip
 0.0.0.0 51eftgb.club
 0.0.0.0 51ex88.com
 0.0.0.0 51jl.bet
@@ -36098,11 +36608,20 @@
 0.0.0.0 53sn.0939.online
 0.0.0.0 53sn.1056.online
 0.0.0.0 53svv.com
+0.0.0.0 53win-app.com
+0.0.0.0 53win-vip.com
+0.0.0.0 53win.app
 0.0.0.0 53win.bet
+0.0.0.0 53win.biz
+0.0.0.0 53win.club
+0.0.0.0 53win.co
+0.0.0.0 53win.games
+0.0.0.0 53win.io
 0.0.0.0 53win.net
 0.0.0.0 53win.win
 0.0.0.0 53win1.com
 0.0.0.0 53win555.com
+0.0.0.0 53winapp.com
 0.0.0.0 54-r7casino.casino
 0.0.0.0 5400bet.com
 0.0.0.0 540bet.net
@@ -36111,6 +36630,7 @@
 0.0.0.0 5419.bet
 0.0.0.0 5419b.com
 0.0.0.0 5419win.com
+0.0.0.0 541abet.com
 0.0.0.0 5421v.com
 0.0.0.0 5429xyqbd73.xyz
 0.0.0.0 542bet.net
@@ -36218,7 +36738,16 @@
 0.0.0.0 54999-jogospg.com
 0.0.0.0 54999.bet
 0.0.0.0 54999111.com
+0.0.0.0 54999a2.com
+0.0.0.0 54999a3.com
+0.0.0.0 54999b1.com
+0.0.0.0 54999b2.com
+0.0.0.0 54999b3.com
 0.0.0.0 54999bet-12.com
+0.0.0.0 54999c.net
+0.0.0.0 54999c1.com
+0.0.0.0 54999c2.com
+0.0.0.0 54999d1.com
 0.0.0.0 54999f.com
 0.0.0.0 5499bet.com
 0.0.0.0 549bet.net
@@ -36351,7 +36880,10 @@
 0.0.0.0 550bet.win
 0.0.0.0 550betpix.com
 0.0.0.0 550brl.bet
+0.0.0.0 550brl.top
+0.0.0.0 550brl.vip
 0.0.0.0 550brl2.com
+0.0.0.0 550brlapp.com
 0.0.0.0 550brlbet.com
 0.0.0.0 550ww.app
 0.0.0.0 550ww.biz
@@ -36536,6 +37068,8 @@
 0.0.0.0 5542bet.org
 0.0.0.0 5542bet.website
 0.0.0.0 5542betpix.com
+0.0.0.0 5542d1.com
+0.0.0.0 5542e1.com
 0.0.0.0 5542luck.com
 0.0.0.0 5542win.com
 0.0.0.0 5544bet.app.br
@@ -36870,7 +37404,10 @@
 0.0.0.0 555slotpg.net
 0.0.0.0 555ttbet.com
 0.0.0.0 555u.app
+0.0.0.0 555u.biz
 0.0.0.0 555u.co
+0.0.0.0 555u.info
+0.0.0.0 555u.io
 0.0.0.0 555u.org
 0.0.0.0 555u.tv
 0.0.0.0 555unave.com
@@ -37299,7 +37836,16 @@
 0.0.0.0 559xw8.com
 0.0.0.0 559xw9.com
 0.0.0.0 559xx.vip
+0.0.0.0 55aa-bet.com
+0.0.0.0 55aa-br.com
+0.0.0.0 55aa-vip.com
+0.0.0.0 55aa.app
+0.0.0.0 55aa.biz
+0.0.0.0 55aa.club
+0.0.0.0 55aa.co
 0.0.0.0 55aa.com
+0.0.0.0 55aa.site
+0.0.0.0 55aa.win
 0.0.0.0 55aa1.com
 0.0.0.0 55aa101.com
 0.0.0.0 55aa111.com
@@ -37307,6 +37853,7 @@
 0.0.0.0 55aa14.com
 0.0.0.0 55aa16.com
 0.0.0.0 55aa19.com
+0.0.0.0 55aa2.com
 0.0.0.0 55aa22.com
 0.0.0.0 55aa2200.com
 0.0.0.0 55aa2211.com
@@ -37364,7 +37911,9 @@
 0.0.0.0 55aa93.com
 0.0.0.0 55aa95.com
 0.0.0.0 55aaaposta.com
+0.0.0.0 55aabr.com
 0.0.0.0 55ac.bet
+0.0.0.0 55acaposta.com
 0.0.0.0 55acbet.com
 0.0.0.0 55acbet.com.br
 0.0.0.0 55acbet.net
@@ -37468,6 +38017,10 @@
 0.0.0.0 55boom.com
 0.0.0.0 55bq777.com
 0.0.0.0 55brbet.com.br
+0.0.0.0 55brl.app
+0.0.0.0 55brl.bet
+0.0.0.0 55brl.info
+0.0.0.0 55brl.net
 0.0.0.0 55c-1.com
 0.0.0.0 55c-app.com
 0.0.0.0 55c-go.com
@@ -37543,15 +38096,25 @@
 0.0.0.0 55d777.com
 0.0.0.0 55d888.com
 0.0.0.0 55d999.com
+0.0.0.0 55dd-vip.com
+0.0.0.0 55dd.app
+0.0.0.0 55dd.biz
 0.0.0.0 55dd.com
+0.0.0.0 55dd.site
+0.0.0.0 55dd.win
 0.0.0.0 55dd1.cc
+0.0.0.0 55dd1.com
 0.0.0.0 55dd11.cc
 0.0.0.0 55dd2.cc
+0.0.0.0 55dd2.com
+0.0.0.0 55dd3.com
 0.0.0.0 55dd5.cc
 0.0.0.0 55dd8.cc
+0.0.0.0 55ddbr.com
 0.0.0.0 55ddbs.com
 0.0.0.0 55ddjn.com
 0.0.0.0 55ddqu.com
+0.0.0.0 55ddvip.com
 0.0.0.0 55ddxr.com
 0.0.0.0 55dpg.com
 0.0.0.0 55dqoegjvp3q.kst14.click
@@ -37605,19 +38168,25 @@
 0.0.0.0 55jogar.game
 0.0.0.0 55jogar.info
 0.0.0.0 55jogar.io
+0.0.0.0 55jogar.net
 0.0.0.0 55jogar.net.br
 0.0.0.0 55jogar.org
 0.0.0.0 55jogar.pro
 0.0.0.0 55jogar.vip
+0.0.0.0 55jogar.win
 0.0.0.0 55jogar.xyz
 0.0.0.0 55jogarlink.vip
+0.0.0.0 55jogo-1.com
 0.0.0.0 55jogo.app
+0.0.0.0 55jogo.co
 0.0.0.0 55jogo.com.br
 0.0.0.0 55jogo.shop
 0.0.0.0 55jogo4.com.br
+0.0.0.0 55jogoapp.com
 0.0.0.0 55jogobet.com
 0.0.0.0 55jogobet.net
 0.0.0.0 55jogobeti.com
+0.0.0.0 55jogogo.com
 0.0.0.0 55jogos.cc
 0.0.0.0 55k.club
 0.0.0.0 55k.games
@@ -37712,6 +38281,8 @@
 0.0.0.0 55nnvip.com
 0.0.0.0 55ok8.com
 0.0.0.0 55ola.vip
+0.0.0.0 55org1.com
+0.0.0.0 55orgbet.com
 0.0.0.0 55pg.app
 0.0.0.0 55pg.casino
 0.0.0.0 55pg.games
@@ -38134,6 +38705,14 @@
 0.0.0.0 55vinappbet.com
 0.0.0.0 55vip.mobi
 0.0.0.0 55vip777casino.com
+0.0.0.0 55vv-1.com
+0.0.0.0 55vv-bet.com
+0.0.0.0 55vv.app
+0.0.0.0 55vv.bet
+0.0.0.0 55vv.club
+0.0.0.0 55vv.co
+0.0.0.0 55vv.games
+0.0.0.0 55vv.win
 0.0.0.0 55vv01.com
 0.0.0.0 55vv04.com
 0.0.0.0 55vv07.com
@@ -38217,6 +38796,8 @@
 0.0.0.0 55vv96.com
 0.0.0.0 55vv98.com
 0.0.0.0 55vv99.com
+0.0.0.0 55vvaposta.com
+0.0.0.0 55vvapp.com
 0.0.0.0 55vvbet.app
 0.0.0.0 55vvbet.best
 0.0.0.0 55vvbet.com
@@ -38230,6 +38811,7 @@
 0.0.0.0 55vvbetr.com
 0.0.0.0 55vvbets.com
 0.0.0.0 55vvbetv.com
+0.0.0.0 55vvbr.com
 0.0.0.0 55w.club
 0.0.0.0 55win.bet
 0.0.0.0 55win10.com
@@ -38613,6 +39195,7 @@
 0.0.0.0 56558xx.vip
 0.0.0.0 5655bet.com
 0.0.0.0 5655bet.net
+0.0.0.0 56564aposta.com
 0.0.0.0 5656bet.bet
 0.0.0.0 5656bet.org
 0.0.0.0 5657bet.bet
@@ -38756,7 +39339,15 @@
 0.0.0.0 567bet.tech
 0.0.0.0 567bet.win
 0.0.0.0 567betaposta.com
+0.0.0.0 567br-app.com
+0.0.0.0 567br.app
+0.0.0.0 567br.bet
+0.0.0.0 567br.biz
+0.0.0.0 567br.co
 0.0.0.0 567br.com
+0.0.0.0 567br.net
+0.0.0.0 567br.online
+0.0.0.0 567br.win
 0.0.0.0 567br0.com
 0.0.0.0 567br01.com
 0.0.0.0 567br02.com
@@ -38786,11 +39377,14 @@
 0.0.0.0 567brabet.com
 0.0.0.0 567brabet.com.br
 0.0.0.0 567brabetr.com
+0.0.0.0 567brapp.com
 0.0.0.0 567brbet.com
 0.0.0.0 567brbet.net
 0.0.0.0 567brbet.org
 0.0.0.0 567brbeti.com
 0.0.0.0 567brbets.com
+0.0.0.0 567brbr.com
+0.0.0.0 567brvip.com
 0.0.0.0 567fapostas.com
 0.0.0.0 567fjogo.com
 0.0.0.0 567k11.com
@@ -39095,9 +39689,11 @@
 0.0.0.0 56pgcasino.co.uk
 0.0.0.0 56pgslot.com
 0.0.0.0 56pix.bet
+0.0.0.0 56pmor2fmz.com
 0.0.0.0 56rr.bet
 0.0.0.0 56slotpg.com
 0.0.0.0 56t.support
+0.0.0.0 56taposta.com
 0.0.0.0 56tbe.com
 0.0.0.0 56u8v6pf.com
 0.0.0.0 56ultra.sos21april.buzz
@@ -39196,6 +39792,7 @@
 0.0.0.0 5715bet.com
 0.0.0.0 5716b.com
 0.0.0.0 5716b.shop
+0.0.0.0 571abet.com
 0.0.0.0 571b.com
 0.0.0.0 571bet.app
 0.0.0.0 571bet.info
@@ -39924,6 +40521,7 @@
 0.0.0.0 582win.net
 0.0.0.0 582win.vip
 0.0.0.0 582win.win
+0.0.0.0 583.cc
 0.0.0.0 5832b.top
 0.0.0.0 5833b.cc
 0.0.0.0 5833b.shop
@@ -39975,12 +40573,18 @@
 0.0.0.0 5852b.top
 0.0.0.0 5853-jogospg.com
 0.0.0.0 5853.bet
+0.0.0.0 5853a.app
+0.0.0.0 5853a.net
 0.0.0.0 5853a1.com
+0.0.0.0 5853a2.com
+0.0.0.0 5853a3.com
 0.0.0.0 5853aa.net
 0.0.0.0 5853aa2.com
+0.0.0.0 5853b.app
 0.0.0.0 5853b.net
 0.0.0.0 5853b.top
 0.0.0.0 5853b.xyz
+0.0.0.0 5853b2.com
 0.0.0.0 5853bb.com
 0.0.0.0 5853bb.net
 0.0.0.0 5853bet-jogospg.com
@@ -39988,7 +40592,12 @@
 0.0.0.0 5853bet.bet
 0.0.0.0 5853bet.org
 0.0.0.0 5853brbet.com
+0.0.0.0 5853c.app
 0.0.0.0 5853c.net
+0.0.0.0 5853c1.com
+0.0.0.0 5853d.net
+0.0.0.0 5853d.xyz
+0.0.0.0 5853d1.com
 0.0.0.0 5853e.xyz
 0.0.0.0 5853e1.com
 0.0.0.0 5853g.net
@@ -39996,6 +40605,11 @@
 0.0.0.0 5853h.net
 0.0.0.0 5853h1.com
 0.0.0.0 5853h3.com
+0.0.0.0 5853k1.com
+0.0.0.0 5853k2.com
+0.0.0.0 5853k3.com
+0.0.0.0 5853m1.com
+0.0.0.0 5853p.app
 0.0.0.0 5853s7.com
 0.0.0.0 5853sq.com
 0.0.0.0 5854b.top
@@ -40388,6 +41002,7 @@
 0.0.0.0 58winbet.vip
 0.0.0.0 58winda.com
 0.0.0.0 58x.bet
+0.0.0.0 58y6hbp74x.com
 0.0.0.0 58zjedgrocah.kst14.click
 0.0.0.0 5900bet.com
 0.0.0.0 5900bet.net
@@ -40403,6 +41018,7 @@
 0.0.0.0 590bet.net
 0.0.0.0 590win.vip
 0.0.0.0 591-win.com
+0.0.0.0 591.bet
 0.0.0.0 591663.com
 0.0.0.0 5917bet.com
 0.0.0.0 5917bet.net
@@ -40682,7 +41298,9 @@
 0.0.0.0 595betpix.com.br
 0.0.0.0 595betplay.com
 0.0.0.0 595brl.bet
+0.0.0.0 595brl1.com
 0.0.0.0 595brlbet.com
+0.0.0.0 595brlvip.com
 0.0.0.0 5962b.top
 0.0.0.0 5963b.top
 0.0.0.0 5964b.top
@@ -40800,6 +41418,7 @@
 0.0.0.0 59a55.com
 0.0.0.0 59a6d8.com
 0.0.0.0 59a88.com
+0.0.0.0 59app.org
 0.0.0.0 59b.bet
 0.0.0.0 59bb18.com
 0.0.0.0 59bet-jogospg.com
@@ -40881,6 +41500,7 @@
 0.0.0.0 59bett1.com
 0.0.0.0 59bett3.com
 0.0.0.0 59br.com
+0.0.0.0 59br.org
 0.0.0.0 59br0.com
 0.0.0.0 59br1.com
 0.0.0.0 59br18.com
@@ -40969,11 +41589,22 @@
 0.0.0.0 59rbetpg.com
 0.0.0.0 59rtty.vip
 0.0.0.0 59rwky.vip
+0.0.0.0 59win.app
 0.0.0.0 59win.bet
+0.0.0.0 59win.biz
+0.0.0.0 59win.casino
+0.0.0.0 59win.club
+0.0.0.0 59win.co
+0.0.0.0 59win.io
 0.0.0.0 59win.net
+0.0.0.0 59win.online
 0.0.0.0 59win.win
+0.0.0.0 59win.xyz
 0.0.0.0 59win555.com
 0.0.0.0 59win59.com
+0.0.0.0 59winapp.com
+0.0.0.0 59winbet.com
+0.0.0.0 59winbr.com
 0.0.0.0 59yqq.com
 0.0.0.0 59ywa.com
 0.0.0.0 59yww.com
@@ -41162,6 +41793,7 @@
 0.0.0.0 5d4aycpd.com
 0.0.0.0 5dab777.com
 0.0.0.0 5dancapg.com
+0.0.0.0 5djqv1.com
 0.0.0.0 5dk0umwi9zf0.iatech.fun
 0.0.0.0 5dv6rwz.cc
 0.0.0.0 5e2t1.com
@@ -41598,6 +42230,7 @@
 0.0.0.0 5hhh98.com
 0.0.0.0 5hhham.com
 0.0.0.0 5hhhpg.com
+0.0.0.0 5hjsj3.com
 0.0.0.0 5honrapg.com
 0.0.0.0 5horse5.pro
 0.0.0.0 5how2lbe.nyfdwctjz.com
@@ -41737,6 +42370,7 @@
 0.0.0.0 5mpgvip.org
 0.0.0.0 5mrhg95.lat
 0.0.0.0 5n-bet.com
+0.0.0.0 5n1c7.5c1w7h.com
 0.0.0.0 5n4hf7.me
 0.0.0.0 5n5mu6hadlm3.1cdn2604.online
 0.0.0.0 5n7m.org
@@ -41758,6 +42392,7 @@
 0.0.0.0 5nnn.com.br
 0.0.0.0 5no777.com
 0.0.0.0 5nq2rypmfaec.vivita.fun
+0.0.0.0 5nrdt0d6.com
 0.0.0.0 5nsr8bk1yefm.kst14.click
 0.0.0.0 5nvip.bet
 0.0.0.0 5nvip.vip
@@ -41836,6 +42471,11 @@
 0.0.0.0 5rr.com
 0.0.0.0 5rr.com.br
 0.0.0.0 5rr.game
+0.0.0.0 5rr.games
+0.0.0.0 5rr.io
+0.0.0.0 5rr.site
+0.0.0.0 5rr.top
+0.0.0.0 5rr.xyz
 0.0.0.0 5rr77.vip
 0.0.0.0 5rrg.vip
 0.0.0.0 5rri.vip
@@ -41915,16 +42555,32 @@
 0.0.0.0 5u98b.bet
 0.0.0.0 5uapp.net
 0.0.0.0 5ub.art
+0.0.0.0 5ubet-1.com
+0.0.0.0 5ubet-2.com
 0.0.0.0 5ubet-jogospg.com
 0.0.0.0 5ubet.bet
+0.0.0.0 5ubet.biz
+0.0.0.0 5ubet.io
 0.0.0.0 5ubet.me
+0.0.0.0 5ubet.online
+0.0.0.0 5ubet.vip
+0.0.0.0 5ubet.win
+0.0.0.0 5ubet.xyz
+0.0.0.0 5ubet10.com
 0.0.0.0 5ubet12.com
 0.0.0.0 5ubet123.com
+0.0.0.0 5ubet2.com
+0.0.0.0 5ubet3.com
 0.0.0.0 5ubet5.com
 0.0.0.0 5ubetabc.com
 0.0.0.0 5ubetao.com
 0.0.0.0 5ubetb.com
+0.0.0.0 5ubetbet.com
+0.0.0.0 5ubetbr.com
+0.0.0.0 5ubetgo.com
+0.0.0.0 5ubetoficial.com
 0.0.0.0 5ubetplay.com
+0.0.0.0 5ubetvip.com
 0.0.0.0 5ucfcn.pro
 0.0.0.0 5ulogin.com
 0.0.0.0 5uoficial.com
@@ -41948,6 +42604,7 @@
 0.0.0.0 5vip.bet
 0.0.0.0 5voebxl123nz.cdnmore2.top
 0.0.0.0 5vtgxo8l2.wwpmrqxpccb.com
+0.0.0.0 5vuv7ej.xyz
 0.0.0.0 5vuyv3qn4srq.xyz
 0.0.0.0 5vvbet5u.com
 0.0.0.0 5vvbetwin.com
@@ -42171,6 +42828,7 @@
 0.0.0.0 5y5ybc.com.br
 0.0.0.0 5y8rxcjg.com
 0.0.0.0 5y9px.com
+0.0.0.0 5yh9mg.com
 0.0.0.0 5yteae.skin
 0.0.0.0 5yvdcoaev5zc.1cdn2604.online
 0.0.0.0 5yvrg.com
@@ -42220,13 +42878,16 @@
 0.0.0.0 600ak.bet
 0.0.0.0 600ak.org
 0.0.0.0 600b.ai
+0.0.0.0 600b.app
 0.0.0.0 600b.bet
 0.0.0.0 600b.biz
+0.0.0.0 600b.io
 0.0.0.0 600b.me
 0.0.0.0 600b.net
 0.0.0.0 600b.org
 0.0.0.0 600b.vip
 0.0.0.0 600b.xyz
+0.0.0.0 600b3.com
 0.0.0.0 600bet.app
 0.0.0.0 600bet.bet
 0.0.0.0 600bet.co
@@ -42247,6 +42908,7 @@
 0.0.0.0 600betpix.com.br
 0.0.0.0 600betplay.com
 0.0.0.0 600brl.bet
+0.0.0.0 600brl.com
 0.0.0.0 600brl.info
 0.0.0.0 600brl.net
 0.0.0.0 600brlapp.com
@@ -42619,6 +43281,7 @@
 0.0.0.0 616win.bet
 0.0.0.0 617-win.com
 0.0.0.0 61701-vector.cdn-o2.me
+0.0.0.0 6171.top
 0.0.0.0 6171.vip
 0.0.0.0 6171bet.app
 0.0.0.0 6171bet.bet
@@ -43037,6 +43700,7 @@
 0.0.0.0 6310bet.net.br
 0.0.0.0 6315bet.com
 0.0.0.0 6318win.com
+0.0.0.0 631abet.com
 0.0.0.0 631bet.app
 0.0.0.0 631bet.app.br
 0.0.0.0 631bet.bet
@@ -43318,6 +43982,7 @@
 0.0.0.0 640bet.net
 0.0.0.0 640bet.pro
 0.0.0.0 6411b.com
+0.0.0.0 641abet.com
 0.0.0.0 641bet.site
 0.0.0.0 6422b.top
 0.0.0.0 6423b.top
@@ -43650,6 +44315,7 @@
 0.0.0.0 6564bet.com
 0.0.0.0 6565b.top
 0.0.0.0 6565bet.bet
+0.0.0.0 6566.bet
 0.0.0.0 6566.games
 0.0.0.0 6566.info
 0.0.0.0 6566.live
@@ -43938,6 +44604,9 @@
 0.0.0.0 6615g8.com
 0.0.0.0 6615j8.com
 0.0.0.0 6615k1.com
+0.0.0.0 6615m1.com
+0.0.0.0 6615m2.com
+0.0.0.0 6615m3.com
 0.0.0.0 6615ti.com
 0.0.0.0 6615win.com
 0.0.0.0 6615z1.com
@@ -44089,6 +44758,7 @@
 0.0.0.0 664bet.net.br
 0.0.0.0 664betpg.com
 0.0.0.0 664betplay.com
+0.0.0.0 664vzjb.com
 0.0.0.0 6652b.top
 0.0.0.0 6653b.top
 0.0.0.0 6654.bet
@@ -44549,10 +45219,13 @@
 0.0.0.0 668brl.cc
 0.0.0.0 668brl.com
 0.0.0.0 668brl.com.br
+0.0.0.0 668brl.net
 0.0.0.0 668brl.org
+0.0.0.0 668brl.vip
 0.0.0.0 668brl111.com
 0.0.0.0 668brlbet.com
 0.0.0.0 668brlbet.org
+0.0.0.0 668brlbr.com
 0.0.0.0 668e.bet
 0.0.0.0 668e.club
 0.0.0.0 668e.com
@@ -44878,6 +45551,12 @@
 0.0.0.0 66g.club
 0.0.0.0 66g.io
 0.0.0.0 66gbet.bet
+0.0.0.0 66gbet.co
+0.0.0.0 66gbet.net
+0.0.0.0 66gbet.top
+0.0.0.0 66gbet3.com
+0.0.0.0 66gbetbet.com
+0.0.0.0 66gbetvip.com
 0.0.0.0 66gf6.com
 0.0.0.0 66gg0w.com
 0.0.0.0 66gg13.xyz
@@ -45034,7 +45713,12 @@
 0.0.0.0 671win.win
 0.0.0.0 671win3.com
 0.0.0.0 672-win.com
+0.0.0.0 6722bet-vip.com
 0.0.0.0 6722bet.app
+0.0.0.0 6722bet.co
+0.0.0.0 6722bet.net
+0.0.0.0 6722betbet.com
+0.0.0.0 6722betgo.com
 0.0.0.0 6727334.seravixx.cc
 0.0.0.0 672win.bet
 0.0.0.0 672win.com
@@ -45052,6 +45736,7 @@
 0.0.0.0 673310.com
 0.0.0.0 673344.com
 0.0.0.0 6733aa.com
+0.0.0.0 6733aposta.com
 0.0.0.0 6733app5.com
 0.0.0.0 6733betapostas.com
 0.0.0.0 6733betbrazil.com
@@ -45144,6 +45829,8 @@
 0.0.0.0 67777bet.win
 0.0.0.0 6777bad.bet
 0.0.0.0 6777bad.xyz
+0.0.0.0 6777bet-app.com
+0.0.0.0 6777bet-bet.com
 0.0.0.0 6777bet.beer
 0.0.0.0 6777bet.bet
 0.0.0.0 6777bet.bio
@@ -45169,10 +45856,17 @@
 0.0.0.0 6777bet.wiki
 0.0.0.0 6777bet.win
 0.0.0.0 6777bet.wine
+0.0.0.0 6777bet10.com
+0.0.0.0 6777bet2.com
 0.0.0.0 6777bet6777bet.com
 0.0.0.0 6777bet6777bet.net
+0.0.0.0 6777betapp.com
+0.0.0.0 6777betbet.com
 0.0.0.0 6777betbonus.com
+0.0.0.0 6777betbr.com
+0.0.0.0 6777betlogin.com
 0.0.0.0 6777betplay.com
+0.0.0.0 6777betvip.com
 0.0.0.0 6777brl6777bet.com
 0.0.0.0 6777brlbet.com
 0.0.0.0 67789.game
@@ -45599,6 +46293,7 @@
 0.0.0.0 6855.pro
 0.0.0.0 6855.win
 0.0.0.0 6855a5.one
+0.0.0.0 6855aposta.com
 0.0.0.0 6855bbc.com
 0.0.0.0 6855k3.com
 0.0.0.0 6855luck.com
@@ -45967,10 +46662,19 @@
 0.0.0.0 68ddculo.com
 0.0.0.0 68ex88.com
 0.0.0.0 68f.bet
+0.0.0.0 68f.biz
+0.0.0.0 68f.club
+0.0.0.0 68f.io
+0.0.0.0 68f.xyz
 0.0.0.0 68f11.cc
 0.0.0.0 68f66.cc
 0.0.0.0 68f88.cc
 0.0.0.0 68f99.cc
+0.0.0.0 68fapp.com
+0.0.0.0 68fbet.com
+0.0.0.0 68fbr.com
+0.0.0.0 68fgo.com
+0.0.0.0 68fvip.com
 0.0.0.0 68g.com
 0.0.0.0 68gamebaiappbet.com
 0.0.0.0 68gbappbet.com
@@ -46002,30 +46706,54 @@
 0.0.0.0 68m37.com
 0.0.0.0 68maa.com
 0.0.0.0 68mm.vip
+0.0.0.0 68mqmyhvt9.com
 0.0.0.0 68mvip1.com
 0.0.0.0 68mvip3.com
 0.0.0.0 68new.com
+0.0.0.0 68q-1.com
+0.0.0.0 68q-go.com
 0.0.0.0 68q.bet
 0.0.0.0 68q.com
+0.0.0.0 68q.games
+0.0.0.0 68q.net
+0.0.0.0 68q.vip
+0.0.0.0 68q1.com
 0.0.0.0 68q7.com
 0.0.0.0 68q9.com
+0.0.0.0 68qapp.com
+0.0.0.0 68qbr.com
+0.0.0.0 68qlogin.com
+0.0.0.0 68qvip.com
 0.0.0.0 68r.bet
 0.0.0.0 68rr19.com
 0.0.0.0 68s11.com
+0.0.0.0 68saposta.com
 0.0.0.0 68sbrbet.com
 0.0.0.0 68slotoro24.bet
+0.0.0.0 68u-app.com
+0.0.0.0 68u-bet.com
+0.0.0.0 68u-br.com
+0.0.0.0 68u-go.com
+0.0.0.0 68u-vip.com
+0.0.0.0 68u.app
 0.0.0.0 68u.com
+0.0.0.0 68u.online
+0.0.0.0 68u.top
 0.0.0.0 68u00.com
 0.0.0.0 68u1.com
+0.0.0.0 68u10.com
 0.0.0.0 68u11.com
 0.0.0.0 68u2.com
 0.0.0.0 68u2.net
+0.0.0.0 68u3.com
 0.0.0.0 68u44.com
 0.0.0.0 68u55.com
 0.0.0.0 68u61.com
 0.0.0.0 68u9.com
+0.0.0.0 68ulogin.com
 0.0.0.0 68umh.com
 0.0.0.0 68usoapdjia2fsdjki2.vip
+0.0.0.0 68uvip.com
 0.0.0.0 68win-bet1.com
 0.0.0.0 68win.win
 0.0.0.0 68win0.com
@@ -46088,6 +46816,7 @@
 0.0.0.0 690bet4.com
 0.0.0.0 690bet8.com
 0.0.0.0 690bet99.com
+0.0.0.0 691abet.com
 0.0.0.0 6929bet.com
 0.0.0.0 693088.com
 0.0.0.0 695-win.com
@@ -46296,6 +47025,7 @@
 0.0.0.0 6bb532.vip
 0.0.0.0 6bb55.org
 0.0.0.0 6bb928.com
+0.0.0.0 6bbe1.com
 0.0.0.0 6bbnij.com
 0.0.0.0 6bbwop.com
 0.0.0.0 6bet.ad
@@ -46415,6 +47145,7 @@
 0.0.0.0 6ee53.com
 0.0.0.0 6ee58.com
 0.0.0.0 6ee66.com
+0.0.0.0 6ee71.com
 0.0.0.0 6ee81.com
 0.0.0.0 6ee85.com
 0.0.0.0 6ee86.com
@@ -46849,6 +47580,7 @@
 0.0.0.0 6x-winpg.com
 0.0.0.0 6x44my.com
 0.0.0.0 6x666.com.br
+0.0.0.0 6x666aposta.com
 0.0.0.0 6xbet-pg.com
 0.0.0.0 6xc3h8yg7.com
 0.0.0.0 6xgckywomy6x.cdnkopy1.top
@@ -46872,6 +47604,7 @@
 0.0.0.0 6z3k1h9.com
 0.0.0.0 6z6ouy7.com
 0.0.0.0 6z9ocoapqbxk.kst14.click
+0.0.0.0 6zaposta.com
 0.0.0.0 6zbrbet.com
 0.0.0.0 6zgktcb0hi.tidimafelibafe.info
 0.0.0.0 6zpg.app
@@ -46882,6 +47615,7 @@
 0.0.0.0 6zpg.org
 0.0.0.0 7-alegrar777.cc
 0.0.0.0 7-alegrar777.com
+0.0.0.0 7-casas-de-apostas.com
 0.0.0.0 7-lucky-casino.nl
 0.0.0.0 7-xx.vip
 0.0.0.0 7-yrv.com
@@ -46923,9 +47657,11 @@
 0.0.0.0 700bet.vip
 0.0.0.0 700bet.win
 0.0.0.0 700betbonus.com
+0.0.0.0 700bra.app
 0.0.0.0 700bra.bet
 0.0.0.0 700bra.cc
 0.0.0.0 700bra.com
+0.0.0.0 700bra.net
 0.0.0.0 700bra1.vip
 0.0.0.0 700bra111.com
 0.0.0.0 700bra222.com
@@ -46946,6 +47682,7 @@
 0.0.0.0 700v222.com
 0.0.0.0 700v999.com
 0.0.0.0 701-win.com
+0.0.0.0 701abet.com
 0.0.0.0 701bet.com
 0.0.0.0 701bet.fun
 0.0.0.0 701bet.vu
@@ -47007,6 +47744,8 @@
 0.0.0.0 707-win.com
 0.0.0.0 707518.com
 0.0.0.0 707527.com
+0.0.0.0 7075b2.com
+0.0.0.0 7075b3.com
 0.0.0.0 7075bet-pg.com
 0.0.0.0 7075bet.bet
 0.0.0.0 7075betbrazil.com
@@ -47164,6 +47903,10 @@
 0.0.0.0 70name.bet
 0.0.0.0 70name.com.br
 0.0.0.0 70name.org
+0.0.0.0 70nameapp.com
+0.0.0.0 70namebet.com
+0.0.0.0 70namelogin.com
+0.0.0.0 70namevip.com
 0.0.0.0 70ol3dlueqh9.iatech.fun
 0.0.0.0 70pmbet.cc
 0.0.0.0 70pmbet.vip
@@ -47383,6 +48126,7 @@
 0.0.0.0 7203676.com
 0.0.0.0 721-win.com
 0.0.0.0 7211813.com
+0.0.0.0 721abet.com
 0.0.0.0 721win.bet
 0.0.0.0 721win.co
 0.0.0.0 721win.com
@@ -47593,6 +48337,7 @@
 0.0.0.0 7318bet1.vip
 0.0.0.0 7318win.com
 0.0.0.0 7319.pro
+0.0.0.0 731abet.com
 0.0.0.0 731bet.co
 0.0.0.0 731bet.fun
 0.0.0.0 731bet.la
@@ -47796,6 +48541,7 @@
 0.0.0.0 741125.me
 0.0.0.0 7412edf.bet
 0.0.0.0 741520.vip
+0.0.0.0 741abet.com
 0.0.0.0 74262250.com
 0.0.0.0 743-win.com
 0.0.0.0 743-win.vip
@@ -47853,6 +48599,8 @@
 0.0.0.0 746win3.vip
 0.0.0.0 747-win.bet
 0.0.0.0 747-win.vip
+0.0.0.0 747.bet
+0.0.0.0 747.casino
 0.0.0.0 747bet.app
 0.0.0.0 747live.bet
 0.0.0.0 747ph.live
@@ -47967,6 +48715,7 @@
 0.0.0.0 74winvip.com
 0.0.0.0 74yuf400o.com
 0.0.0.0 75-a.com
+0.0.0.0 75-bet.com
 0.0.0.0 75-m.com
 0.0.0.0 75-xx.com
 0.0.0.0 750233.bet
@@ -47974,6 +48723,7 @@
 0.0.0.0 750bet.app
 0.0.0.0 750bet.bet
 0.0.0.0 751-bet.com
+0.0.0.0 751abet.com
 0.0.0.0 751bet.bet
 0.0.0.0 751bet.cc
 0.0.0.0 751bet.co
@@ -47984,6 +48734,8 @@
 0.0.0.0 752-luck.com
 0.0.0.0 7520win.com
 0.0.0.0 75235691.com
+0.0.0.0 752luck.co
+0.0.0.0 752luck.net
 0.0.0.0 753-win.com
 0.0.0.0 753pg.bet
 0.0.0.0 753win.bet
@@ -48164,6 +48916,7 @@
 0.0.0.0 75c009.com
 0.0.0.0 75c01234.com
 0.0.0.0 75c123.com
+0.0.0.0 75c222.com
 0.0.0.0 75c333.com
 0.0.0.0 75cc12345.com
 0.0.0.0 75dy3h.com
@@ -48199,6 +48952,7 @@
 0.0.0.0 760win.org
 0.0.0.0 760win1.com
 0.0.0.0 760win1.vip
+0.0.0.0 761abet.com
 0.0.0.0 761bet.app
 0.0.0.0 761bet.la
 0.0.0.0 761bet.vip
@@ -48212,6 +48966,8 @@
 0.0.0.0 7622c2.com
 0.0.0.0 7622c8.com
 0.0.0.0 7622es.com
+0.0.0.0 7622f.net
+0.0.0.0 7622f1.com
 0.0.0.0 7622f6.com
 0.0.0.0 7622win.com
 0.0.0.0 7622wx.com
@@ -48371,6 +49127,7 @@
 0.0.0.0 76casinopg.com
 0.0.0.0 76d0d.com
 0.0.0.0 76e5ym3w3ncb7ekzzmokjj3svi.sysbld.vip
+0.0.0.0 76hq1wc5t.com
 0.0.0.0 76j.bet
 0.0.0.0 76j99.com
 0.0.0.0 76k002.com
@@ -48461,16 +49218,27 @@
 0.0.0.0 76win67.com
 0.0.0.0 76win76.com
 0.0.0.0 76winappbet.com
+0.0.0.0 76x-app.com
+0.0.0.0 76x-bet.com
+0.0.0.0 76x-vip.com
 0.0.0.0 76x.app
+0.0.0.0 76x.club
 0.0.0.0 76x.co
 0.0.0.0 76x.com
+0.0.0.0 76x.games
 0.0.0.0 76x.net.br
 0.0.0.0 76x.pro
 0.0.0.0 76x.shop
 0.0.0.0 76x.vip
 0.0.0.0 76x03.com
+0.0.0.0 76x10.com
+0.0.0.0 76xapp.com
 0.0.0.0 76xbet.app
+0.0.0.0 76xbet.com
+0.0.0.0 76xbr.com
+0.0.0.0 76xgo.com
 0.0.0.0 76xh9trowbbn.hideaki.online
+0.0.0.0 76xvip.com
 0.0.0.0 76xx.lat
 0.0.0.0 76xx.pro
 0.0.0.0 77-88bet.bet
@@ -48549,6 +49317,7 @@
 0.0.0.0 7713win.com
 0.0.0.0 77182038.com
 0.0.0.0 771b.bet
+0.0.0.0 771bbet.com
 0.0.0.0 771bbet.com.br
 0.0.0.0 771bbeto.com
 0.0.0.0 771bbett.com
@@ -48722,6 +49491,7 @@
 0.0.0.0 777-bd-bet.com
 0.0.0.0 777-bencaos777.vip
 0.0.0.0 777-bet.fun
+0.0.0.0 777-bet.io
 0.0.0.0 777-bet.pro
 0.0.0.0 777-bet.win
 0.0.0.0 777-bet777.com
@@ -48938,6 +49708,7 @@
 0.0.0.0 7777.taxi
 0.0.0.0 7777.today
 0.0.0.0 777711bet.com
+0.0.0.0 77777.games
 0.0.0.0 77777bet.asia
 0.0.0.0 77777bet.bid
 0.0.0.0 77777bet.club
@@ -49121,6 +49892,7 @@
 0.0.0.0 777alfabet.com
 0.0.0.0 777alfavip.com
 0.0.0.0 777alto.bet
+0.0.0.0 777amapa.app
 0.0.0.0 777amapa.co
 0.0.0.0 777amapa.me
 0.0.0.0 777amapa.org
@@ -49263,6 +50035,7 @@
 0.0.0.0 777bet.casa
 0.0.0.0 777bet.cash
 0.0.0.0 777bet.casino
+0.0.0.0 777bet.cfd
 0.0.0.0 777bet.city
 0.0.0.0 777bet.cl
 0.0.0.0 777bet.click
@@ -49279,6 +50052,7 @@
 0.0.0.0 777bet.help
 0.0.0.0 777bet.info
 0.0.0.0 777bet.lat
+0.0.0.0 777bet.love
 0.0.0.0 777bet.ltd
 0.0.0.0 777bet.me
 0.0.0.0 777bet.me.uk
@@ -49373,11 +50147,13 @@
 0.0.0.0 777boibet.com
 0.0.0.0 777boibra.com
 0.0.0.0 777boilogin.com
+0.0.0.0 777bonitinho.app
 0.0.0.0 777bonitinho.cc
 0.0.0.0 777bonitinho.co
 0.0.0.0 777bonitinho.me
 0.0.0.0 777bonitinho.net
 0.0.0.0 777bonitinho.win
+0.0.0.0 777bonitinhobr.com
 0.0.0.0 777books.cc
 0.0.0.0 777books.me
 0.0.0.0 777books.net
@@ -49487,6 +50263,9 @@
 0.0.0.0 777dd.win
 0.0.0.0 777dd777.com
 0.0.0.0 777ddh5.com
+0.0.0.0 777diferente.app
+0.0.0.0 777diferente.co
+0.0.0.0 777diferente.net
 0.0.0.0 777diwa.bet
 0.0.0.0 777dna.cc
 0.0.0.0 777dna.com
@@ -49537,14 +50316,25 @@
 0.0.0.0 777ee.win
 0.0.0.0 777ela777.com
 0.0.0.0 777em777.com
+0.0.0.0 777empresa.app
 0.0.0.0 777empresa.cc
 0.0.0.0 777empresa.co
 0.0.0.0 777empresa.net
 0.0.0.0 777empresa.org
+0.0.0.0 777empresa.vip
 0.0.0.0 777empresa.win
 0.0.0.0 777empresa777.com
+0.0.0.0 777empresabet.com
+0.0.0.0 777empresabr.com
+0.0.0.0 777empresago.com
+0.0.0.0 777empresalogin.com
 0.0.0.0 777eq777.com
 0.0.0.0 777escritor777.com
+0.0.0.0 777especial.win
+0.0.0.0 777especialbet.com
+0.0.0.0 777especialbr.com
+0.0.0.0 777especiallogin.com
+0.0.0.0 777especialvip.com
 0.0.0.0 777esperto.co
 0.0.0.0 777esperto.com.br
 0.0.0.0 777esperto.me
@@ -49681,6 +50471,11 @@
 0.0.0.0 777ggbet.com
 0.0.0.0 777ggbet.net
 0.0.0.0 777gil777.com
+0.0.0.0 777goias.app
+0.0.0.0 777goias.co
+0.0.0.0 777goias.net
+0.0.0.0 777goias.vip
+0.0.0.0 777goias.win
 0.0.0.0 777gold.bet
 0.0.0.0 777gold777.com
 0.0.0.0 777goldvip.com
@@ -50135,6 +50930,7 @@
 0.0.0.0 777lvmh.net
 0.0.0.0 777lvmh.win
 0.0.0.0 777ma777.com
+0.0.0.0 777maioria.app
 0.0.0.0 777maioria.me
 0.0.0.0 777maioria.net
 0.0.0.0 777maioria.org
@@ -51050,6 +51846,7 @@
 0.0.0.0 777vipapostas.com
 0.0.0.0 777vipcomregister.com
 0.0.0.0 777vipha.com
+0.0.0.0 777vipv2.com
 0.0.0.0 777vipv3.com
 0.0.0.0 777vipv4.com
 0.0.0.0 777vipv6.com
@@ -51596,19 +52393,25 @@
 0.0.0.0 77bet.icu
 0.0.0.0 77bet.id
 0.0.0.0 77bet.lc
+0.0.0.0 77bet.life
+0.0.0.0 77bet.love
 0.0.0.0 77bet.lv
+0.0.0.0 77bet.meme
 0.0.0.0 77bet.ml
 0.0.0.0 77bet.mobi
 0.0.0.0 77bet.monster
 0.0.0.0 77bet.net.br
+0.0.0.0 77bet.news
 0.0.0.0 77bet.ng
 0.0.0.0 77bet.one
 0.0.0.0 77bet.ooo
+0.0.0.0 77bet.org
 0.0.0.0 77bet.phd
 0.0.0.0 77bet.plus
 0.0.0.0 77bet.quest
 0.0.0.0 77bet.show
 0.0.0.0 77bet.sx
+0.0.0.0 77bet.tips
 0.0.0.0 77bet.vin
 0.0.0.0 77bet.vu
 0.0.0.0 77bet.website
@@ -51705,15 +52508,27 @@
 0.0.0.0 77fvip.com
 0.0.0.0 77game.com.in
 0.0.0.0 77gbetpg.com
+0.0.0.0 77gg-app.com
+0.0.0.0 77gg-bet.com
+0.0.0.0 77gg-vip.com
+0.0.0.0 77gg.app
+0.0.0.0 77gg.club
 0.0.0.0 77gg.pro
+0.0.0.0 77gg.top
 0.0.0.0 77gg002.com
 0.0.0.0 77gg003.com
 0.0.0.0 77gg005.com
 0.0.0.0 77gg04.com
 0.0.0.0 77gg05.com
+0.0.0.0 77gg1.com
+0.0.0.0 77gg3.com
 0.0.0.0 77gg4.net
 0.0.0.0 77gg6.com
+0.0.0.0 77ggapp.com
+0.0.0.0 77ggbr.com
 0.0.0.0 77ggg.bet
+0.0.0.0 77gglogin.com
+0.0.0.0 77ggvip.com
 0.0.0.0 77i.bet
 0.0.0.0 77in.game
 0.0.0.0 77jgsbauwn.com
@@ -52134,6 +52949,7 @@
 0.0.0.0 782win.com
 0.0.0.0 782win.net
 0.0.0.0 782win.win
+0.0.0.0 7834976.com
 0.0.0.0 783s.com
 0.0.0.0 784688.voxashan.store
 0.0.0.0 784688.xvin.store
@@ -52181,6 +52997,7 @@
 0.0.0.0 788-luck.vip
 0.0.0.0 7882bet.app
 0.0.0.0 7883bet.bet
+0.0.0.0 7887pg.vip
 0.0.0.0 7888bet.app
 0.0.0.0 7888bet.bet
 0.0.0.0 7888betwin.com
@@ -52252,6 +53069,12 @@
 0.0.0.0 7895511.com
 0.0.0.0 78955aposta.com
 0.0.0.0 78955brl.com
+0.0.0.0 78955c1.com
+0.0.0.0 78955d.net
+0.0.0.0 78955d1.com
+0.0.0.0 78955h1.com
+0.0.0.0 78955k1.com
+0.0.0.0 78955k2.com
 0.0.0.0 78955z.com
 0.0.0.0 7897ak8.com
 0.0.0.0 78988pg.app
@@ -52354,6 +53177,7 @@
 0.0.0.0 789g9.pro
 0.0.0.0 789game3.com
 0.0.0.0 789gbet.mom
+0.0.0.0 789gbr.asia
 0.0.0.0 789h.biz
 0.0.0.0 789h.site
 0.0.0.0 789h.xyz
@@ -52591,7 +53415,9 @@
 0.0.0.0 78j.games
 0.0.0.0 78j.org
 0.0.0.0 78j1.com
+0.0.0.0 78j10.com
 0.0.0.0 78j11.com
+0.0.0.0 78jmqw7.cc
 0.0.0.0 78jogo.org
 0.0.0.0 78jogo7.com
 0.0.0.0 78jogobet.com
@@ -52740,6 +53566,7 @@
 0.0.0.0 78u.fun
 0.0.0.0 78vulkan7.bet
 0.0.0.0 78win-bet.com
+0.0.0.0 78win-vip.com
 0.0.0.0 78win-vip.vip
 0.0.0.0 78win.app
 0.0.0.0 78win.com
@@ -52799,8 +53626,12 @@
 0.0.0.0 78win900.com
 0.0.0.0 78win99.com
 0.0.0.0 78winapp.vip
+0.0.0.0 78winbet.com
+0.0.0.0 78winnew.com
+0.0.0.0 78winoficial.com
 0.0.0.0 78winokvip.vip
 0.0.0.0 78winss01.vip
+0.0.0.0 78winvip.com
 0.0.0.0 78winvip.vip
 0.0.0.0 78ww-bet.bet
 0.0.0.0 78x.bet
@@ -53359,6 +54190,8 @@
 0.0.0.0 7bet.ceo
 0.0.0.0 7bet.com.se
 0.0.0.0 7bet.express
+0.0.0.0 7bet.pro
+0.0.0.0 7bet.quest
 0.0.0.0 7bet.wiki
 0.0.0.0 7bet1.vip
 0.0.0.0 7bet100.org
@@ -53456,7 +54289,10 @@
 0.0.0.0 7brincopg.com
 0.0.0.0 7brlbet.com
 0.0.0.0 7brlines.top
+0.0.0.0 7brwin.co
+0.0.0.0 7brwin.com
 0.0.0.0 7brwin.fun
+0.0.0.0 7brwin.net
 0.0.0.0 7bslot.com.br
 0.0.0.0 7bslot.net
 0.0.0.0 7bslot.net.br
@@ -54896,6 +55732,11 @@
 0.0.0.0 813betc.com
 0.0.0.0 813bete.com
 0.0.0.0 813betgame.top
+0.0.0.0 813beth1.com
+0.0.0.0 813beti1.com
+0.0.0.0 813beti2.com
+0.0.0.0 813beti3.com
+0.0.0.0 813betk1.com
 0.0.0.0 813betm.com
 0.0.0.0 813betoficial.com
 0.0.0.0 813betu.com
@@ -55120,6 +55961,7 @@
 0.0.0.0 81c6.com
 0.0.0.0 81cbet.com
 0.0.0.0 81cvip.com
+0.0.0.0 81dbet.com.br
 0.0.0.0 81dbetapp.com
 0.0.0.0 81dbets.com
 0.0.0.0 81df3f4.com
@@ -55265,6 +56107,7 @@
 0.0.0.0 829-luck.com
 0.0.0.0 8290vvi444.com
 0.0.0.0 829luck.com
+0.0.0.0 829v9v3u4.com
 0.0.0.0 829win.bet
 0.0.0.0 829win.net
 0.0.0.0 829win.win
@@ -56627,6 +57470,7 @@
 0.0.0.0 87betbonus.com
 0.0.0.0 87bot.bet
 0.0.0.0 87bot.com.br
+0.0.0.0 87botapp.com
 0.0.0.0 87fmux.com
 0.0.0.0 87kbet-8.com
 0.0.0.0 87kbet-9.com
@@ -56654,6 +57498,7 @@
 0.0.0.0 87kbetjili.com
 0.0.0.0 87kbetmines.com
 0.0.0.0 87m.bet
+0.0.0.0 87n3a.com
 0.0.0.0 87pc.bet
 0.0.0.0 87pc88.com
 0.0.0.0 87pcp.com
@@ -56842,16 +57687,37 @@
 0.0.0.0 8855win.club
 0.0.0.0 8857.bet
 0.0.0.0 88577888.com
+0.0.0.0 8857a.app
+0.0.0.0 8857a.net
+0.0.0.0 8857a.vip
+0.0.0.0 8857a1.com
+0.0.0.0 8857a2.com
+0.0.0.0 8857a3.com
 0.0.0.0 8857b.com
 0.0.0.0 8857brbet.com
+0.0.0.0 8857c1.com
+0.0.0.0 8857d1.com
 0.0.0.0 8857e4.com
 0.0.0.0 8857e8.com
+0.0.0.0 8857f.app
+0.0.0.0 8857f.net
+0.0.0.0 8857f1.com
 0.0.0.0 8857g.net
 0.0.0.0 8857g1.com
 0.0.0.0 8857g2.com
 0.0.0.0 8857g3.com
+0.0.0.0 8857l1.com
+0.0.0.0 8857l2.com
+0.0.0.0 8857l3.com
 0.0.0.0 8857luck.com
+0.0.0.0 8857m2.com
+0.0.0.0 8857m3.com
+0.0.0.0 8857n.app
+0.0.0.0 8857n.net
+0.0.0.0 8857n1.com
 0.0.0.0 8857n2.com
+0.0.0.0 8857n3.com
+0.0.0.0 8857o1.com
 0.0.0.0 8857p1.com
 0.0.0.0 8857p10.com
 0.0.0.0 8857p3.com
@@ -57102,6 +57968,7 @@
 0.0.0.0 888bem.bet
 0.0.0.0 888bet.ac
 0.0.0.0 888bet.ag
+0.0.0.0 888bet.app.br
 0.0.0.0 888bet.asia
 0.0.0.0 888bet.at
 0.0.0.0 888bet.beauty
@@ -57144,6 +58011,7 @@
 0.0.0.0 888bet.mt
 0.0.0.0 888bet.net.br
 0.0.0.0 888bet.network
+0.0.0.0 888bet.news
 0.0.0.0 888bet.ng
 0.0.0.0 888bet.no
 0.0.0.0 888bet.onl
@@ -57161,6 +58029,7 @@
 0.0.0.0 888bet.vg
 0.0.0.0 888bet.vin
 0.0.0.0 888bet.vu
+0.0.0.0 888bet.wine
 0.0.0.0 888bet.world
 0.0.0.0 888bet.ws
 0.0.0.0 888bet.xin
@@ -57698,7 +58567,15 @@
 0.0.0.0 888lago.bet
 0.0.0.0 888lancado.bet
 0.0.0.0 888luck8.vip
+0.0.0.0 888mato.app
+0.0.0.0 888mato.biz
+0.0.0.0 888mato.co
+0.0.0.0 888mato.net
 0.0.0.0 888mato.win
+0.0.0.0 888mato1.com
+0.0.0.0 888matoapp.com
+0.0.0.0 888matobr.com
+0.0.0.0 888matovip.com
 0.0.0.0 888melbet.com
 0.0.0.0 888moda.bet
 0.0.0.0 888moda.biz
@@ -58522,6 +59399,9 @@
 0.0.0.0 888zelo.org
 0.0.0.0 888zelo.vip
 0.0.0.0 888zelo.win
+0.0.0.0 888zeloapp.com
+0.0.0.0 888zelobr.com
+0.0.0.0 888zelovip.com
 0.0.0.0 8890bet.bet
 0.0.0.0 8894227.m02vn.cc
 0.0.0.0 8894227.s01s.cc
@@ -58573,6 +59453,7 @@
 0.0.0.0 88aa88online.live
 0.0.0.0 88abetbonus.com
 0.0.0.0 88an.com
+0.0.0.0 88aposta7.com
 0.0.0.0 88b-app.com
 0.0.0.0 88b-br.com
 0.0.0.0 88b-vip.com
@@ -58613,6 +59494,8 @@
 0.0.0.0 88bet-br.com
 0.0.0.0 88bet-oficial.com
 0.0.0.0 88bet.africa
+0.0.0.0 88bet.baby
+0.0.0.0 88bet.bar
 0.0.0.0 88bet.beer
 0.0.0.0 88bet.biz
 0.0.0.0 88bet.build
@@ -58621,6 +59504,7 @@
 0.0.0.0 88bet.casino
 0.0.0.0 88bet.cfd
 0.0.0.0 88bet.ch
+0.0.0.0 88bet.city
 0.0.0.0 88bet.cl
 0.0.0.0 88bet.com
 0.0.0.0 88bet.com.bz
@@ -58632,6 +59516,7 @@
 0.0.0.0 88bet.gd
 0.0.0.0 88bet.help
 0.0.0.0 88bet.hk
+0.0.0.0 88bet.icu
 0.0.0.0 88bet.id
 0.0.0.0 88bet.lat
 0.0.0.0 88bet.lc
@@ -58646,10 +59531,13 @@
 0.0.0.0 88bet.org.uk
 0.0.0.0 88bet.party
 0.0.0.0 88bet.phd
+0.0.0.0 88bet.plus
 0.0.0.0 88bet.rent
 0.0.0.0 88bet.sbs
+0.0.0.0 88bet.sh
 0.0.0.0 88bet.surf
 0.0.0.0 88bet.trade
+0.0.0.0 88bet.vc
 0.0.0.0 88bet.vg
 0.0.0.0 88bet.vin
 0.0.0.0 88bet.vip
@@ -58657,8 +59545,10 @@
 0.0.0.0 88bet.wang
 0.0.0.0 88bet.work
 0.0.0.0 88bet.world
+0.0.0.0 88bet.ws
 0.0.0.0 88bet.wtf
 0.0.0.0 88bet.yachts
+0.0.0.0 88bet.zip
 0.0.0.0 88bet100.com
 0.0.0.0 88bet111.com
 0.0.0.0 88bet14.com
@@ -58713,6 +59603,7 @@
 0.0.0.0 88cu777.com
 0.0.0.0 88dt8.com
 0.0.0.0 88e.games
+0.0.0.0 88f73hvpp.com
 0.0.0.0 88feli.com
 0.0.0.0 88fp.app
 0.0.0.0 88fp.bet
@@ -59073,7 +59964,19 @@
 0.0.0.0 89brbet.com.br
 0.0.0.0 89bvip.com
 0.0.0.0 89dcom.bet
+0.0.0.0 89e-1.com
+0.0.0.0 89e-3.com
+0.0.0.0 89e-bet.com
+0.0.0.0 89e-go.com
+0.0.0.0 89e-vip.com
+0.0.0.0 89e.club
+0.0.0.0 89e.co
 0.0.0.0 89e.com
+0.0.0.0 89e.io
+0.0.0.0 89e.site
+0.0.0.0 89e.vip
+0.0.0.0 89e.win
+0.0.0.0 89e10.com
 0.0.0.0 89e19.com
 0.0.0.0 89e20.com
 0.0.0.0 89e21.com
@@ -59083,6 +59986,10 @@
 0.0.0.0 89e30.xin
 0.0.0.0 89e31.im
 0.0.0.0 89e83.com
+0.0.0.0 89ebet.com
+0.0.0.0 89elogin.com
+0.0.0.0 89eoficial.com
+0.0.0.0 89evip.com
 0.0.0.0 89ex1.com
 0.0.0.0 89ex88.com
 0.0.0.0 89f.bet
@@ -59134,9 +60041,26 @@
 0.0.0.0 89ok.win
 0.0.0.0 89ok.xyz
 0.0.0.0 89oych.com
+0.0.0.0 89p-1.com
+0.0.0.0 89p-app.com
+0.0.0.0 89p-br.com
+0.0.0.0 89p-go.com
+0.0.0.0 89p-vip.com
+0.0.0.0 89p.app
+0.0.0.0 89p.bet
+0.0.0.0 89p.biz
+0.0.0.0 89p.casino
 0.0.0.0 89p.com
+0.0.0.0 89p.info
+0.0.0.0 89p.net
 0.0.0.0 89p.onl
+0.0.0.0 89p.site
+0.0.0.0 89p.vip
+0.0.0.0 89p1.com
+0.0.0.0 89p10.com
 0.0.0.0 89p11.com
+0.0.0.0 89p2.com
+0.0.0.0 89p3.com
 0.0.0.0 89p3r4.com
 0.0.0.0 89p55.net
 0.0.0.0 89p888.net
@@ -59145,11 +60069,15 @@
 0.0.0.0 89pa09.com
 0.0.0.0 89pa52.com
 0.0.0.0 89pa53.com
+0.0.0.0 89papp.com
 0.0.0.0 89pb07.com
 0.0.0.0 89pb08.com
 0.0.0.0 89pb09.com
+0.0.0.0 89pbet.com
 0.0.0.0 89pbetpg.com
+0.0.0.0 89pbr.com
 0.0.0.0 89pcom.bet
+0.0.0.0 89pvip.com
 0.0.0.0 89q.bet
 0.0.0.0 89q002.com
 0.0.0.0 89q005.com
@@ -59335,19 +60263,23 @@
 0.0.0.0 8b.vocesabia.online
 0.0.0.0 8bec973cb23ad3cce266f571e021211b.cloudflaire.lat
 0.0.0.0 8bet.ad
+0.0.0.0 8bet.app.br
 0.0.0.0 8bet.asia
 0.0.0.0 8bet.bar
+0.0.0.0 8bet.best
 0.0.0.0 8bet.buzz
 0.0.0.0 8bet.bz
 0.0.0.0 8bet.cam
 0.0.0.0 8bet.ceo
 0.0.0.0 8bet.click
 0.0.0.0 8bet.co.sz
+0.0.0.0 8bet.cool
 0.0.0.0 8bet.cx
 0.0.0.0 8bet.date
 0.0.0.0 8bet.express
 0.0.0.0 8bet.help
 0.0.0.0 8bet.io
+0.0.0.0 8bet.land
 0.0.0.0 8bet.lat
 0.0.0.0 8bet.lc
 0.0.0.0 8bet.live
@@ -59357,6 +60289,7 @@
 0.0.0.0 8bet.mom
 0.0.0.0 8bet.ng
 0.0.0.0 8bet.one
+0.0.0.0 8bet.org.pk
 0.0.0.0 8bet.pw
 0.0.0.0 8bet.run
 0.0.0.0 8bet.shop
@@ -59491,9 +60424,20 @@
 0.0.0.0 8cassinobetr.com
 0.0.0.0 8cassinobrasil.bet
 0.0.0.0 8cassinobrasil.com
+0.0.0.0 8cc-vip.com
+0.0.0.0 8cc.app
 0.0.0.0 8cc.bet
+0.0.0.0 8cc.club
+0.0.0.0 8cc.vip
+0.0.0.0 8cc1.com
+0.0.0.0 8cc2.com
 0.0.0.0 8cc55.com
 0.0.0.0 8ccapp.bet
+0.0.0.0 8ccapp.com
+0.0.0.0 8ccbet.com
+0.0.0.0 8ccbr.com
+0.0.0.0 8cclogin.com
+0.0.0.0 8ccvip.com
 0.0.0.0 8cedga.pro
 0.0.0.0 8cht9.com
 0.0.0.0 8cia83wrg3ed.cdnmore2.top
@@ -59540,6 +60484,7 @@
 0.0.0.0 8ebet333.com
 0.0.0.0 8ebet3333.com
 0.0.0.0 8ebets.bet
+0.0.0.0 8ecyhq12.com
 0.0.0.0 8eee46.vip
 0.0.0.0 8eee62.vip
 0.0.0.0 8eee64.vip
@@ -59795,6 +60740,7 @@
 0.0.0.0 8popbis.com
 0.0.0.0 8pq3gwku.f7r25wxk.com
 0.0.0.0 8prnh7jxyx9l.2cdn2604.online
+0.0.0.0 8psya6.com
 0.0.0.0 8pv8vuzq86id.cdncdn3.online
 0.0.0.0 8py3m.com
 0.0.0.0 8q10dhl.com
@@ -59979,6 +60925,7 @@
 0.0.0.0 8ys1m7.buzz
 0.0.0.0 8yt5sp.com
 0.0.0.0 8yua39.bet
+0.0.0.0 8yufy2.com
 0.0.0.0 8ywjriimwdy8.cdnkopy3.top
 0.0.0.0 8yy83x.com
 0.0.0.0 8yz2st6wdd0b.cdnmore1.top
@@ -60027,8 +60974,15 @@
 0.0.0.0 9000betw.com
 0.0.0.0 9000bingo.com
 0.0.0.0 9000bra.com
+0.0.0.0 9000dd.app
+0.0.0.0 9000dd.net
+0.0.0.0 9000ee.app
+0.0.0.0 9000ee.net
 0.0.0.0 9000nnn.com
 0.0.0.0 9000qqq.com
+0.0.0.0 9000rr.net
+0.0.0.0 9000uu.app
+0.0.0.0 9000uu.net
 0.0.0.0 900b.bet
 0.0.0.0 900b.co
 0.0.0.0 900b.game
@@ -60236,6 +61190,7 @@
 0.0.0.0 90me777.com
 0.0.0.0 90miles.ca
 0.0.0.0 90n0bk.com
+0.0.0.0 90ofi4494.com
 0.0.0.0 90ok.app
 0.0.0.0 90ok.bet
 0.0.0.0 90ok.biz
@@ -60248,6 +61203,9 @@
 0.0.0.0 90ok.xyz
 0.0.0.0 90pixbets.com
 0.0.0.0 90pmbet.app
+0.0.0.0 90pmbet.co
+0.0.0.0 90pmbet2.com
+0.0.0.0 90pmbet3.com
 0.0.0.0 90s.bet
 0.0.0.0 90sbetbonus.com
 0.0.0.0 90vov3u4.com
@@ -60690,6 +61648,7 @@
 0.0.0.0 9185betwin.com
 0.0.0.0 9186bet.cc
 0.0.0.0 9187bet.buzz
+0.0.0.0 918ajd.com
 0.0.0.0 918bet.com
 0.0.0.0 918bet.one
 0.0.0.0 918bet.win
@@ -60723,6 +61682,7 @@
 0.0.0.0 91b.com
 0.0.0.0 91b96.com
 0.0.0.0 91baquetapg.com
+0.0.0.0 91bbet.com
 0.0.0.0 91bet.one
 0.0.0.0 91bet16.com
 0.0.0.0 91bet17.com
@@ -61374,6 +62334,9 @@
 0.0.0.0 95b9a.com
 0.0.0.0 95ba05.com
 0.0.0.0 95ba52.com
+0.0.0.0 95bb.app
+0.0.0.0 95bb.net
+0.0.0.0 95bb.win
 0.0.0.0 95bb05.com
 0.0.0.0 95bb1.com
 0.0.0.0 95bet-pix.com
@@ -61473,15 +62436,27 @@
 0.0.0.0 9696bet.bet
 0.0.0.0 969b.app
 0.0.0.0 969b.bet
+0.0.0.0 969b.club
+0.0.0.0 969b.games
+0.0.0.0 969b.net
 0.0.0.0 969b.store
+0.0.0.0 969b.top
+0.0.0.0 969b.vip
+0.0.0.0 969b.win
+0.0.0.0 969b1.com
+0.0.0.0 969b10.com
 0.0.0.0 969b14.com
 0.0.0.0 969b17.com
+0.0.0.0 969b2.com
+0.0.0.0 969b3.com
 0.0.0.0 969b33.com
 0.0.0.0 969b44.com
+0.0.0.0 969bapp.com
 0.0.0.0 969bet.bet
 0.0.0.0 969bet99.com
 0.0.0.0 969beta1.com
 0.0.0.0 969betpaga.com
+0.0.0.0 969bgo.com
 0.0.0.0 969brl.vip
 0.0.0.0 969brlbet.com
 0.0.0.0 969bt3.com
@@ -62030,8 +63005,10 @@
 0.0.0.0 98abet.bet
 0.0.0.0 98ad6.app
 0.0.0.0 98ada.com
+0.0.0.0 98adbet.com
 0.0.0.0 98ala.com
 0.0.0.0 98apg.com.br
+0.0.0.0 98apostas.com
 0.0.0.0 98aqs.com
 0.0.0.0 98aslots.bet
 0.0.0.0 98aw9.com
@@ -62449,6 +63426,7 @@
 0.0.0.0 9991bet.xyz
 0.0.0.0 9992-bet.com
 0.0.0.0 9992.gg
+0.0.0.0 99923.top
 0.0.0.0 9992bet.biz
 0.0.0.0 9992bet.club
 0.0.0.0 9992bet.me
@@ -62701,6 +63679,14 @@
 0.0.0.0 999bethomebet.com
 0.0.0.0 999betlinkbet.com
 0.0.0.0 999betpaga.com
+0.0.0.0 999bets.app
+0.0.0.0 999bets.casino
+0.0.0.0 999bets.club
+0.0.0.0 999bets.co
+0.0.0.0 999bets.games
+0.0.0.0 999bets.vip
+0.0.0.0 999bets.win
+0.0.0.0 999bets.xyz
 0.0.0.0 999betv.online
 0.0.0.0 999betv1.com
 0.0.0.0 999cc.net
@@ -62740,6 +63726,7 @@
 0.0.0.0 999gg.app
 0.0.0.0 999gg.win
 0.0.0.0 999gib.com
+0.0.0.0 999gp6.com
 0.0.0.0 999grb.app
 0.0.0.0 999grb.top
 0.0.0.0 999grd.app
@@ -62928,6 +63915,7 @@
 0.0.0.0 99aa5gbet.com
 0.0.0.0 99aaa7.com
 0.0.0.0 99aabet.com
+0.0.0.0 99app.games
 0.0.0.0 99app.win
 0.0.0.0 99asetlogin.xyz
 0.0.0.0 99b.bet
@@ -63034,6 +64022,7 @@
 0.0.0.0 99bk777.com
 0.0.0.0 99bossbet.com
 0.0.0.0 99br.com
+0.0.0.0 99br.games
 0.0.0.0 99br8.com
 0.0.0.0 99br9.com
 0.0.0.0 99br99.com
@@ -63193,6 +64182,7 @@
 0.0.0.0 99e99.bet
 0.0.0.0 99f83uvv23.com
 0.0.0.0 99fgames.site
+0.0.0.0 99go.games
 0.0.0.0 99goku.bet
 0.0.0.0 99goplaygame23.com
 0.0.0.0 99gopro.org
@@ -63285,6 +64275,7 @@
 0.0.0.0 99uuu.bet
 0.0.0.0 99v.game
 0.0.0.0 99v2rxj6.com
+0.0.0.0 99vip.games
 0.0.0.0 99vip.win
 0.0.0.0 99vvbet.com
 0.0.0.0 99vvbet.com.br
@@ -63373,6 +64364,7 @@
 0.0.0.0 9b.vocesabia.online
 0.0.0.0 9b4ox.com
 0.0.0.0 9b7orcqf.com
+0.0.0.0 9b999aposta.com
 0.0.0.0 9ballbet.me
 0.0.0.0 9bc0ej.bet
 0.0.0.0 9bet-app.com
@@ -63747,6 +64739,7 @@
 0.0.0.0 9betz.net
 0.0.0.0 9betz.vip
 0.0.0.0 9bm.asia
+0.0.0.0 9bm.com
 0.0.0.0 9bm.fun
 0.0.0.0 9bm.info
 0.0.0.0 9bm.mx
@@ -63757,6 +64750,7 @@
 0.0.0.0 9bm52.com
 0.0.0.0 9bm5a.com
 0.0.0.0 9bm5b.com
+0.0.0.0 9bmkv.com
 0.0.0.0 9bmle.com
 0.0.0.0 9bn0pay4uhdg.cdnkopy4.top
 0.0.0.0 9boohyyf.top
@@ -63902,8 +64896,13 @@
 0.0.0.0 9fgame.bet
 0.0.0.0 9fhygc.bet
 0.0.0.0 9fow51n.top
+0.0.0.0 9fpg.net
+0.0.0.0 9fpg.vip
+0.0.0.0 9fpg1.com
+0.0.0.0 9fpgvip.com
 0.0.0.0 9fs9-fskio29sf-fmsio30-sflm2.vip
 0.0.0.0 9fslots777.com
+0.0.0.0 9ftz43e.xyz
 0.0.0.0 9fun1.vip
 0.0.0.0 9funb.cc
 0.0.0.0 9fyf5y5.com
@@ -63914,6 +64913,7 @@
 0.0.0.0 9g.vip
 0.0.0.0 9g0.vip
 0.0.0.0 9g1.bet
+0.0.0.0 9g1.club
 0.0.0.0 9g1.vip
 0.0.0.0 9g1tycq60rf8.cdncdn4.online
 0.0.0.0 9g2.vip
@@ -64067,6 +65067,7 @@
 0.0.0.0 9l30hbkeix1x.vivita.fun
 0.0.0.0 9l51545o.com
 0.0.0.0 9l6q9wzd6x.com
+0.0.0.0 9ld5as.com
 0.0.0.0 9ldeway8lkf8.novacdn2.online
 0.0.0.0 9lll.bet
 0.0.0.0 9lll.com
@@ -64136,6 +65137,7 @@
 0.0.0.0 9nbetoficial.com
 0.0.0.0 9nbets.app
 0.0.0.0 9nbetvip.com
+0.0.0.0 9nd7xj.com
 0.0.0.0 9nn567.com
 0.0.0.0 9nn666.com
 0.0.0.0 9nnn.com.br
@@ -64422,6 +65424,7 @@
 0.0.0.0 9x99.vip
 0.0.0.0 9x999111.com
 0.0.0.0 9x9999.bet
+0.0.0.0 9x999aposta.com
 0.0.0.0 9x999bet.bet
 0.0.0.0 9x999betaposta.com
 0.0.0.0 9x999betbonus.com
@@ -64500,6 +65503,8 @@
 0.0.0.0 a14.kora-plus.li
 0.0.0.0 a15.kora-plus.li
 0.0.0.0 a16.kora-plus.li
+0.0.0.0 a166bra.top
+0.0.0.0 a166bra.vip
 0.0.0.0 a16gaknama.com
 0.0.0.0 a1777bet.com
 0.0.0.0 a1777bet.net
@@ -64587,6 +65592,7 @@
 0.0.0.0 a2j2j9.com
 0.0.0.0 a2k4y9.com
 0.0.0.0 a2lja3m.fubo18.com
+0.0.0.0 a2m7.l3m7t4.com
 0.0.0.0 a2p2.n1a8r7n7.com
 0.0.0.0 a2q8mn.com
 0.0.0.0 a2q9rk.com
@@ -64908,6 +65914,7 @@
 0.0.0.0 a9977.vip
 0.0.0.0 a99betbonus.com
 0.0.0.0 a9avip12.com
+0.0.0.0 a9c8a3.com
 0.0.0.0 a9f3f7.com
 0.0.0.0 a9k5mr2.com
 0.0.0.0 a9k8p0x3i0.pfuzyrkxg.com
@@ -64921,26 +65928,37 @@
 0.0.0.0 a9v5mk.com
 0.0.0.0 a9wk2.com
 0.0.0.0 a9x1k7.com
+0.0.0.0 a9x5qw.com
 0.0.0.0 a9y6b1o1.f3k4gcv4e.com
 0.0.0.0 a9z34k7hgyd1.longt.shop
 0.0.0.0 aa-2026.cc
 0.0.0.0 aa-887.bet
+0.0.0.0 aa-app.vip
+0.0.0.0 aa-benz.vip
 0.0.0.0 aa-bmw.bet
 0.0.0.0 aa-brasil.bet
+0.0.0.0 aa-cafe.vip
+0.0.0.0 aa-cartier.vip
+0.0.0.0 aa-cartier1.com
+0.0.0.0 aa-cartier2.com
+0.0.0.0 aa-cartier3.com
 0.0.0.0 aa-cavalo.bet
 0.0.0.0 aa-cavalo.cc
 0.0.0.0 aa-champanhe.bet
 0.0.0.0 aa-cigarro.bet
 0.0.0.0 aa-cobra.bet
+0.0.0.0 aa-dr.vip
 0.0.0.0 aa-eiffel.bet
 0.0.0.0 aa-gaivota.bet
 0.0.0.0 aa-geleia.bet
 0.0.0.0 aa-go.org
+0.0.0.0 aa-grupo.vip
 0.0.0.0 aa-jerry.bet
 0.0.0.0 aa-leao.bet
 0.0.0.0 aa-leite.bet
 0.0.0.0 aa-lua.cc
 0.0.0.0 aa-lua.vip
+0.0.0.0 aa-mclaren.vip
 0.0.0.0 aa-museu.bet
 0.0.0.0 aa-museu.vip
 0.0.0.0 aa-museu5.com
@@ -64949,8 +65967,10 @@
 0.0.0.0 aa-tom.bet
 0.0.0.0 aa-tom6.com
 0.0.0.0 aa-tubarao.bet
+0.0.0.0 aa-tubarao.vip
 0.0.0.0 aa-urso.cc
 0.0.0.0 aa-urso.vip
+0.0.0.0 aa-vip.vip
 0.0.0.0 aa-voga.bet
 0.0.0.0 aa-voga.com
 0.0.0.0 aa.bananaplay.fun
@@ -64962,6 +65982,7 @@
 0.0.0.0 aa.uddsuper.shop
 0.0.0.0 aa.vip
 0.0.0.0 aa.visionprime.store
+0.0.0.0 aa1.com
 0.0.0.0 aa10.org
 0.0.0.0 aa10win.com
 0.0.0.0 aa123.bet
@@ -65200,6 +66221,7 @@
 0.0.0.0 aaa777.com.br
 0.0.0.0 aaa777.fun
 0.0.0.0 aaa777bet.com
+0.0.0.0 aaaa1117.com
 0.0.0.0 aaaa1131.com
 0.0.0.0 aaaa1998.bet
 0.0.0.0 aaaa1998.com
@@ -65235,6 +66257,7 @@
 0.0.0.0 aaabra.bet
 0.0.0.0 aaabra.com
 0.0.0.0 aaaf.win
+0.0.0.0 aaago.vip
 0.0.0.0 aaajogopg.com
 0.0.0.0 aaakiu.com
 0.0.0.0 aaaleao-bet.com
@@ -65258,6 +66281,7 @@
 0.0.0.0 aaariook.com
 0.0.0.0 aaasepg.net
 0.0.0.0 aaasepg.win
+0.0.0.0 aaavip.vip
 0.0.0.0 aaavk.com
 0.0.0.0 aaavk.vip
 0.0.0.0 aaavk.xyz
@@ -65287,6 +66311,7 @@
 0.0.0.0 aabr.bet
 0.0.0.0 aabr.casa
 0.0.0.0 aabr.co
+0.0.0.0 aabr.com
 0.0.0.0 aabr.vip
 0.0.0.0 aabr04.com
 0.0.0.0 aabr10.com
@@ -65321,6 +66346,7 @@
 0.0.0.0 aadxhm.com
 0.0.0.0 aae.cn.com
 0.0.0.0 aagaivota.bet
+0.0.0.0 aago.vip
 0.0.0.0 aagpg.com
 0.0.0.0 aagpg.net
 0.0.0.0 aagpg.org
@@ -65389,6 +66415,7 @@
 0.0.0.0 aatpg.win
 0.0.0.0 aatpgapp.com
 0.0.0.0 aatubarao.bet
+0.0.0.0 aavip.vip
 0.0.0.0 aavoga.bet
 0.0.0.0 aaw777bet.com
 0.0.0.0 aaw9phgbg6kt.iatech.fun
@@ -65700,6 +66727,7 @@
 0.0.0.0 abigcandycasino.bet
 0.0.0.0 abjogo.com
 0.0.0.0 abjogobet.com
+0.0.0.0 abobora.online
 0.0.0.0 abobora777.app
 0.0.0.0 abobora777.cc
 0.0.0.0 abobora777.co
@@ -66774,6 +67802,14 @@
 0.0.0.0 ajwin.vip
 0.0.0.0 ajwin.win
 0.0.0.0 ajwin.world
+0.0.0.0 ajwin1.com
+0.0.0.0 ajwin10.com
+0.0.0.0 ajwin3.com
+0.0.0.0 ajwinapp.com
+0.0.0.0 ajwinbet.com
+0.0.0.0 ajwinbr.com
+0.0.0.0 ajwingo.com
+0.0.0.0 ajwinvip.com
 0.0.0.0 ajxm7wdj.com
 0.0.0.0 ak-kiss.bet
 0.0.0.0 ak-kiss.com
@@ -67405,6 +68441,10 @@
 0.0.0.0 amg-61br.com
 0.0.0.0 amg-95gg.com
 0.0.0.0 amgbra.bet
+0.0.0.0 amgbra.win
+0.0.0.0 amgbra1.com
+0.0.0.0 amgbra2.com
+0.0.0.0 amgbra3.com
 0.0.0.0 amgbrabet.com
 0.0.0.0 amgo.bet
 0.0.0.0 amgood.vip
@@ -67631,6 +68671,7 @@
 0.0.0.0 androidneko.sbs
 0.0.0.0 andromedaa.org
 0.0.0.0 andromedaclubs.vip
+0.0.0.0 androsl0t.biz
 0.0.0.0 andsamerica.site
 0.0.0.0 andsbras.click
 0.0.0.0 andtoy.tel
@@ -67909,6 +68950,7 @@
 0.0.0.0 api.vyyodapdaa.cyou
 0.0.0.0 api.yetwtggfsadvs.cyou
 0.0.0.0 api.yruwqpepqdsgada.cyou
+0.0.0.0 api2.ycyd123.com
 0.0.0.0 api22-milik-ane.pages.dev
 0.0.0.0 api33jogos.com
 0.0.0.0 apicepg.com
@@ -67999,6 +69041,7 @@
 0.0.0.0 aposta766.com
 0.0.0.0 aposta778.com
 0.0.0.0 aposta866.com
+0.0.0.0 apostabet.app
 0.0.0.0 apostabet.net
 0.0.0.0 apostabet.vip
 0.0.0.0 apostabet10bet.com
@@ -68015,6 +69058,7 @@
 0.0.0.0 apostadez.site
 0.0.0.0 apostadores.net
 0.0.0.0 apostadores.win
+0.0.0.0 apostadorliberado.com
 0.0.0.0 apostaestrangeira.com
 0.0.0.0 apostafeliz.bet
 0.0.0.0 apostafut.app
@@ -68997,6 +70041,7 @@
 0.0.0.0 aus2u.xyz
 0.0.0.0 aus55casino-au.bet
 0.0.0.0 ausclub-casino.com
+0.0.0.0 ausl0twin.click
 0.0.0.0 aussieplay-online.click
 0.0.0.0 australianfreeslots.com
 0.0.0.0 auswin.io
@@ -69412,6 +70457,7 @@
 0.0.0.0 b4w9fp.com
 0.0.0.0 b4wd0rt45ssf.cdndream2.online
 0.0.0.0 b4win.bet
+0.0.0.0 b4x8r1.com
 0.0.0.0 b4xs2.bet
 0.0.0.0 b4y9.o8i6j4j3.com
 0.0.0.0 b5.escuadronx.com
@@ -69427,6 +70473,7 @@
 0.0.0.0 b577.top
 0.0.0.0 b58h.top
 0.0.0.0 b59.bet
+0.0.0.0 b5a9.r5n5b4n.com
 0.0.0.0 b5ae.mlub01kf.com
 0.0.0.0 b5b9.com
 0.0.0.0 b5cezn.com
@@ -69503,6 +70550,7 @@
 0.0.0.0 b79.bet
 0.0.0.0 b7c9.b4h5z3d.com
 0.0.0.0 b7d2g8.com
+0.0.0.0 b7fjuqup.com
 0.0.0.0 b7game.bet
 0.0.0.0 b7games.app
 0.0.0.0 b7games.bet
@@ -69524,6 +70572,7 @@
 0.0.0.0 b7u4d9g2n5.pukawakopoli.info
 0.0.0.0 b7u4d9g2n5.revumopesahuri.info
 0.0.0.0 b7u4d9g2n5.verepatibuliwova.info
+0.0.0.0 b7w3p9f.com
 0.0.0.0 b7x8bx.com
 0.0.0.0 b8531luck.com
 0.0.0.0 b8535win.com
@@ -69567,6 +70616,7 @@
 0.0.0.0 b9ap6xxcvp8g.cdnkopy2.top
 0.0.0.0 b9b5s4g7.com
 0.0.0.0 b9c8.n4b2j4o1.com
+0.0.0.0 b9c8ngklr7.com
 0.0.0.0 b9clmzqa9t5d.cdnaabb2.top
 0.0.0.0 b9f8us5y.com
 0.0.0.0 b9h4hzz.com
@@ -70875,6 +71925,7 @@
 0.0.0.0 bcm43pmbuz.com
 0.0.0.0 bcnaruto.bet
 0.0.0.0 bcpais.com
+0.0.0.0 bcplay.win
 0.0.0.0 bcqs1tv.com
 0.0.0.0 bcr55.bet
 0.0.0.0 bcrn719.top
@@ -71435,12 +72486,16 @@
 0.0.0.0 bet107.love
 0.0.0.0 bet10a.cc
 0.0.0.0 bet10a.com
+0.0.0.0 bet10apostas.com
 0.0.0.0 bet10b.com
 0.0.0.0 bet10bb.com
 0.0.0.0 bet10brazil.bet
 0.0.0.0 bet10brazil.com
 0.0.0.0 bet10c.cc
 0.0.0.0 bet10d.cc
+0.0.0.0 bet10l1.com
+0.0.0.0 bet10l2.com
+0.0.0.0 bet10l3.com
 0.0.0.0 bet10login.com
 0.0.0.0 bet10m.com
 0.0.0.0 bet10o.com
@@ -71547,6 +72602,7 @@
 0.0.0.0 bet25.dk
 0.0.0.0 bet250.bet
 0.0.0.0 bet252.net
+0.0.0.0 bet252aposta.com
 0.0.0.0 bet253.bet
 0.0.0.0 bet254.com.br
 0.0.0.0 bet257.com.br
@@ -71598,6 +72654,8 @@
 0.0.0.0 bet3333.xin
 0.0.0.0 bet333331.com
 0.0.0.0 bet333363.com
+0.0.0.0 bet3333a2.com
+0.0.0.0 bet3333a3.com
 0.0.0.0 bet3333app.org
 0.0.0.0 bet3333bra.com
 0.0.0.0 bet3333d.com
@@ -71661,6 +72719,8 @@
 0.0.0.0 bet365.org.ua
 0.0.0.0 bet365.qpon
 0.0.0.0 bet365.sy
+0.0.0.0 bet365apostas.club
+0.0.0.0 bet365apostas.win
 0.0.0.0 bet365brapp.com
 0.0.0.0 bet365live.xyz
 0.0.0.0 bet365login.net
@@ -72132,10 +73192,20 @@
 0.0.0.0 bet81.site
 0.0.0.0 bet811.com.br
 0.0.0.0 bet811bet.com.br
+0.0.0.0 bet813-vip.com
 0.0.0.0 bet813.app.br
 0.0.0.0 bet813.bet
+0.0.0.0 bet813.co
 0.0.0.0 bet813.com.co
+0.0.0.0 bet813.net
+0.0.0.0 bet813.top
+0.0.0.0 bet813.vip
+0.0.0.0 bet813.win
 0.0.0.0 bet813.xyz
+0.0.0.0 bet8131.com
+0.0.0.0 bet8132.com
+0.0.0.0 bet8133.com
+0.0.0.0 bet813app.com
 0.0.0.0 bet83.io
 0.0.0.0 bet83.top
 0.0.0.0 bet850.com.br
@@ -73036,9 +74106,14 @@
 0.0.0.0 betfred.win
 0.0.0.0 betfredbet.com
 0.0.0.0 betfury.ceo
+0.0.0.0 betfury.club
+0.0.0.0 betfury.co
 0.0.0.0 betfury.com
+0.0.0.0 betfury.gg
+0.0.0.0 betfury.io
 0.0.0.0 betfury.is
 0.0.0.0 betfury.la
+0.0.0.0 betfury.win
 0.0.0.0 betfurycasino-us.com
 0.0.0.0 betfusion-brasil.com
 0.0.0.0 betfusion.bet
@@ -73068,6 +74143,7 @@
 0.0.0.0 betgold.app
 0.0.0.0 betgoll.club
 0.0.0.0 betgolls.bet
+0.0.0.0 betgorilas.app
 0.0.0.0 betgorillas-app.com
 0.0.0.0 betgorillas-bet.com
 0.0.0.0 betgorillas.app
@@ -73151,6 +74227,7 @@
 0.0.0.0 betja.app
 0.0.0.0 betjam-21333.pro
 0.0.0.0 betjam-87594.pro
+0.0.0.0 betjjj.cc
 0.0.0.0 betjjj678.com
 0.0.0.0 betjl.bet
 0.0.0.0 betjogo.org
@@ -73287,6 +74364,8 @@
 0.0.0.0 betnacional-apostas.bet
 0.0.0.0 betnacional-apostas.com
 0.0.0.0 betnacional-app-br.top
+0.0.0.0 betnacional-bet.com
+0.0.0.0 betnacional-br.com
 0.0.0.0 betnacional-brasil-br.com
 0.0.0.0 betnacional-brasil.com
 0.0.0.0 betnacional-chinesa.online
@@ -73505,6 +74584,7 @@
 0.0.0.0 betproa.com
 0.0.0.0 betpuas.com
 0.0.0.0 betpuma.com
+0.0.0.0 betq9aposta.com
 0.0.0.0 betqq3.com
 0.0.0.0 betqq6.com
 0.0.0.0 betr-bet.com
@@ -73645,6 +74725,7 @@
 0.0.0.0 betsul-app.org
 0.0.0.0 betsul-bet.com
 0.0.0.0 betsul-br.com
+0.0.0.0 betsul-go.com
 0.0.0.0 betsul-oficial.net
 0.0.0.0 betsul-vip.com
 0.0.0.0 betsul-win.com
@@ -73665,12 +74746,15 @@
 0.0.0.0 betsul2a.com
 0.0.0.0 betsul2k.com
 0.0.0.0 betsul724.com
+0.0.0.0 betsulapp.com.br
 0.0.0.0 betsulapp.site
+0.0.0.0 betsulbet.com
 0.0.0.0 betsulbet.net
 0.0.0.0 betsulbrasil.com
 0.0.0.0 betsulcassino.com
 0.0.0.0 betsuljogos.com
 0.0.0.0 betsullogin.com
+0.0.0.0 betsulvip.com
 0.0.0.0 betsuper.club
 0.0.0.0 betsur.bet
 0.0.0.0 bett.games
@@ -73746,6 +74830,8 @@
 0.0.0.0 betugk0vsrq7.cdnkopy3.top
 0.0.0.0 betultima.com
 0.0.0.0 betuni.vip
+0.0.0.0 betunlim.app
+0.0.0.0 betunlim.win
 0.0.0.0 betus.com.pa
 0.0.0.0 betuu000.com
 0.0.0.0 betuu111.com
@@ -75121,6 +76207,10 @@
 0.0.0.0 bk8casino.help
 0.0.0.0 bk8idmng1.com
 0.0.0.0 bk8idmng3.com
+0.0.0.0 bk8jos1.com
+0.0.0.0 bk8jos10.com
+0.0.0.0 bk8jos2.com
+0.0.0.0 bk8jos3.com
 0.0.0.0 bk8login.id
 0.0.0.0 bk8o84uvl17h.hideaki.online
 0.0.0.0 bk8philippines.com
@@ -75603,6 +76693,7 @@
 0.0.0.0 blblpg1.com
 0.0.0.0 blblpgbet.com
 0.0.0.0 blcknew.com
+0.0.0.0 blcmahu1.com
 0.0.0.0 bld777.fun
 0.0.0.0 ble5y1f2g6dw.vivita.fun
 0.0.0.0 blendedstore.live
@@ -75746,7 +76837,10 @@
 0.0.0.0 bmw777.mx
 0.0.0.0 bmw777login.net
 0.0.0.0 bmw777login.xyz
+0.0.0.0 bmwbra-app.com
 0.0.0.0 bmwbra.bet
+0.0.0.0 bmwbra.win
+0.0.0.0 bmwbra2.com
 0.0.0.0 bmxnan.top
 0.0.0.0 bmxti.wduvczyxm.com
 0.0.0.0 bn1k5x.com
@@ -75788,7 +76882,9 @@
 0.0.0.0 bo.betobet.partners
 0.0.0.0 bo0i9x.com
 0.0.0.0 bo0ljtkp7v57.cdndream1.online
+0.0.0.0 bo1.app
 0.0.0.0 bo1c5px.com
+0.0.0.0 bo2.app
 0.0.0.0 bo47ajtiahj9.cdnmore2.top
 0.0.0.0 bo5j0tx.com
 0.0.0.0 bo5zu3npkl.ciwawenojusokaki.info
@@ -75802,18 +76898,21 @@
 0.0.0.0 bo8e0x.com
 0.0.0.0 bo9i9x.com
 0.0.0.0 bo9rvu4y.com
+0.0.0.0 boa-bet.com
 0.0.0.0 boa34.com
 0.0.0.0 boa777.co
 0.0.0.0 boa777.net.br
 0.0.0.0 boa777.shop
 0.0.0.0 boa855.vip
 0.0.0.0 boabet-887-eu.com
+0.0.0.0 boabr.com
 0.0.0.0 boarpg.com
 0.0.0.0 boas88.com
 0.0.0.0 boasorte777.club
 0.0.0.0 boasortebet.vip
 0.0.0.0 bobardi.com.br
 0.0.0.0 bobcasinopg.com
+0.0.0.0 bobet.app
 0.0.0.0 bobet777.com
 0.0.0.0 bobimport.top
 0.0.0.0 bobmax.net
@@ -75840,6 +76939,7 @@
 0.0.0.0 bodspfr022.com
 0.0.0.0 boe-boe-ttct-admin.pages.dev
 0.0.0.0 bof003.bet
+0.0.0.0 bofirepg.net
 0.0.0.0 bofplk.vk7.games
 0.0.0.0 bogpg.com
 0.0.0.0 bogwoodpg.com
@@ -76518,6 +77618,7 @@
 0.0.0.0 br3333.com.br
 0.0.0.0 br3333.vip
 0.0.0.0 br3333.win
+0.0.0.0 br333b3.com
 0.0.0.0 br333g.com
 0.0.0.0 br333h.com
 0.0.0.0 br333k.com
@@ -76728,6 +77829,7 @@
 0.0.0.0 br6782.com
 0.0.0.0 br678b.com
 0.0.0.0 br678jogoapp.com
+0.0.0.0 br67aposta.com
 0.0.0.0 br67login.com
 0.0.0.0 br68.bet
 0.0.0.0 br688.cc
@@ -76802,6 +77904,7 @@
 0.0.0.0 br788.shop
 0.0.0.0 br788.top
 0.0.0.0 br788.vip
+0.0.0.0 br788a1.com
 0.0.0.0 br788link.com
 0.0.0.0 br797.com
 0.0.0.0 br797bet.bet
@@ -76840,6 +77943,7 @@
 0.0.0.0 br7oficial.bet
 0.0.0.0 br7rbet.com
 0.0.0.0 br8.cash
+0.0.0.0 br8.casino
 0.0.0.0 br8.club
 0.0.0.0 br8.cool
 0.0.0.0 br8.games
@@ -76872,6 +77976,7 @@
 0.0.0.0 br888.net.br
 0.0.0.0 br888.org
 0.0.0.0 br888.website
+0.0.0.0 br888aposta.com
 0.0.0.0 br888b.com
 0.0.0.0 br888bet.bet
 0.0.0.0 br888betwin.com
@@ -76882,13 +77987,16 @@
 0.0.0.0 br898b.com
 0.0.0.0 br898br.com
 0.0.0.0 br898juzhen2.com
+0.0.0.0 br8app.com
 0.0.0.0 br8b00.com
 0.0.0.0 br8b22.com
 0.0.0.0 br8b44.com
 0.0.0.0 br8betwin.com
 0.0.0.0 br8cassinobet.com
+0.0.0.0 br8go.com
 0.0.0.0 br8ll.bet
 0.0.0.0 br8ll.com
+0.0.0.0 br8login.com
 0.0.0.0 br8navi.com
 0.0.0.0 br9.com.br
 0.0.0.0 br9.net.br
@@ -76900,6 +78008,7 @@
 0.0.0.0 br97.bet
 0.0.0.0 br973bet.com
 0.0.0.0 br987.bet
+0.0.0.0 br987a2.com
 0.0.0.0 br987n.com
 0.0.0.0 br987plataforma.com
 0.0.0.0 br987z.com
@@ -76992,7 +78101,9 @@
 0.0.0.0 bra88abet.com
 0.0.0.0 bra88bet.bet
 0.0.0.0 bra88betwin.com
+0.0.0.0 bra88c1.com
 0.0.0.0 bra88d.net
+0.0.0.0 bra88d1.com
 0.0.0.0 bra9rbet.com
 0.0.0.0 braa222.com
 0.0.0.0 braaa.bet
@@ -77348,8 +78459,23 @@
 0.0.0.0 bragabacana.com
 0.0.0.0 bragabet.net
 0.0.0.0 bragame.net
+0.0.0.0 bragbg-1.com
+0.0.0.0 bragbg-go.com
+0.0.0.0 bragbg-vip.com
 0.0.0.0 bragbg.bet
+0.0.0.0 bragbg.biz
+0.0.0.0 bragbg.club
+0.0.0.0 bragbg.co
+0.0.0.0 bragbg.net
+0.0.0.0 bragbg.site
+0.0.0.0 bragbg.vip
+0.0.0.0 bragbg1.com
+0.0.0.0 bragbg2.com
 0.0.0.0 bragbg21.com
+0.0.0.0 bragbg3.com
+0.0.0.0 bragbgapp.com
+0.0.0.0 bragbgbet.com
+0.0.0.0 bragbgvip.com
 0.0.0.0 bragrupo1.com
 0.0.0.0 bragrupo2.com
 0.0.0.0 bragrupo4.com
@@ -77489,6 +78615,7 @@
 0.0.0.0 brasapix.co
 0.0.0.0 brasapix.net
 0.0.0.0 brasawin.com
+0.0.0.0 brasil-1win.com.br
 0.0.0.0 brasil-afunbet.com
 0.0.0.0 brasil-brlbet.com
 0.0.0.0 brasil-leaobet.com
@@ -77696,6 +78823,7 @@
 0.0.0.0 brazzino.bet
 0.0.0.0 brb7.com
 0.0.0.0 brb88.bet
+0.0.0.0 brb8zu4.vip
 0.0.0.0 brbantia.com
 0.0.0.0 brbb.bet
 0.0.0.0 brbet-bet.com
@@ -78003,6 +79131,7 @@
 0.0.0.0 brl666.fun
 0.0.0.0 brl666.my
 0.0.0.0 brl666.one
+0.0.0.0 brl666.org
 0.0.0.0 brl77.games
 0.0.0.0 brl777.fun
 0.0.0.0 brl77jogo.com
@@ -78959,6 +80088,7 @@
 0.0.0.0 bub777.net.br
 0.0.0.0 bub777.org
 0.0.0.0 bub777.win
+0.0.0.0 bub777aposta.com
 0.0.0.0 bubble-halloween.vip
 0.0.0.0 bubblepg.bet
 0.0.0.0 bubblespg.com
@@ -79643,10 +80773,13 @@
 0.0.0.0 c18spin.com
 0.0.0.0 c18v1.com
 0.0.0.0 c1cbet.com.br
+0.0.0.0 c1cbet.net.br
+0.0.0.0 c1cbet.org
 0.0.0.0 c1d5.k7b7v7u.com
 0.0.0.0 c1e5zz.com
 0.0.0.0 c1eh.67f2kfcb.com
 0.0.0.0 c1f8kh86l.cc
+0.0.0.0 c1g8.t1u5z2j5.com
 0.0.0.0 c1h0.k0m6j5e.com
 0.0.0.0 c1iuybezjfxq.iatech.fun
 0.0.0.0 c1m8t3.com
@@ -79847,6 +80980,7 @@
 0.0.0.0 c3g8e2.com
 0.0.0.0 c3gmwzyar1na.cdnmore2.top
 0.0.0.0 c3iy0b95xosu.iatech.fun
+0.0.0.0 c3k6z5n4.com
 0.0.0.0 c3ks6rq24g1u.aberlado.shop
 0.0.0.0 c3ltk0hurydt.cdnkopy4.top
 0.0.0.0 c3m9.shopdekhlo.com
@@ -79858,6 +80992,7 @@
 0.0.0.0 c3n3.vip
 0.0.0.0 c3p2.tt7pj.com
 0.0.0.0 c3r123sl0t.fit
+0.0.0.0 c3w0h5.com
 0.0.0.0 c3x1m7.com
 0.0.0.0 c3x2v7.com
 0.0.0.0 c3x9by9g.com
@@ -79919,6 +81054,7 @@
 0.0.0.0 c6igisng5fcl.vivita.fun
 0.0.0.0 c6l5p16p.com
 0.0.0.0 c6m2qw.com
+0.0.0.0 c6o2m7m3.com
 0.0.0.0 c6p8.d9p5j3n.com
 0.0.0.0 c6pu.bph2u49m.com
 0.0.0.0 c6q8m8.com
@@ -79984,6 +81120,7 @@
 0.0.0.0 c8betwin.com
 0.0.0.0 c8f0h5.com
 0.0.0.0 c8k3m1.com
+0.0.0.0 c8m2vp.com
 0.0.0.0 c8n5c7au.com
 0.0.0.0 c8o5h5.com
 0.0.0.0 c8q6.c2d0h6j.com
@@ -80023,6 +81160,7 @@
 0.0.0.0 c9m1u3l4.com
 0.0.0.0 c9mpj6r.bet
 0.0.0.0 c9n.bet
+0.0.0.0 c9q8tx.com
 0.0.0.0 c9s5u1w4.bpehuvcgs.com
 0.0.0.0 c9t4.h2x5k8.com
 0.0.0.0 c9u9u.com
@@ -80280,6 +81418,7 @@
 0.0.0.0 camillepg.com
 0.0.0.0 caminhopg.net
 0.0.0.0 caminhopg.vip
+0.0.0.0 camisa10apostas.com.br
 0.0.0.0 camisa777.bet
 0.0.0.0 camisa777.vip
 0.0.0.0 camisapg.net
@@ -80679,6 +81818,7 @@
 0.0.0.0 casadoslot.online
 0.0.0.0 casadoslot.site
 0.0.0.0 casadoslot.xyz
+0.0.0.0 casadoslotlogin.com
 0.0.0.0 casadoslots.com
 0.0.0.0 casahomes.casa
 0.0.0.0 casajous.com
@@ -81978,6 +83118,7 @@
 0.0.0.0 ch125g.2m2h.im
 0.0.0.0 ch2fu3h77.com
 0.0.0.0 ch3fpombudo1.xyz
+0.0.0.0 ch3g020.com
 0.0.0.0 ch4rli31984.top
 0.0.0.0 ch777.fun
 0.0.0.0 chagee88.co
@@ -82410,6 +83551,7 @@
 0.0.0.0 cj0fh4r.com
 0.0.0.0 cj29fjgf.com
 0.0.0.0 cj2r615fht4z.cdndream2.online
+0.0.0.0 cj39fh30o.com
 0.0.0.0 cj3v9vj3o9.com
 0.0.0.0 cj444.bet
 0.0.0.0 cj9246yxds1p.cdnmore2.top
@@ -82598,6 +83740,7 @@
 0.0.0.0 ckkbet.bet
 0.0.0.0 ckkka.com
 0.0.0.0 ckkmk.com
+0.0.0.0 ckkwin.com
 0.0.0.0 cklogin.app
 0.0.0.0 ckmarcelo.lat
 0.0.0.0 cknt422.top
@@ -83183,6 +84326,7 @@
 0.0.0.0 coins-game-br.com
 0.0.0.0 coinsgame-br2.com
 0.0.0.0 coinzus.net
+0.0.0.0 coisapg.app
 0.0.0.0 coisapouca27.online
 0.0.0.0 coite75.top
 0.0.0.0 coki88login.xyz
@@ -83199,6 +84343,7 @@
 0.0.0.0 colherpg.vip
 0.0.0.0 colina777.fun
 0.0.0.0 colina777.vip
+0.0.0.0 colinabet.com
 0.0.0.0 colinas.click
 0.0.0.0 colinas.top
 0.0.0.0 colinaspg.com.br
@@ -83470,6 +84615,7 @@
 0.0.0.0 coralpgbet.com
 0.0.0.0 coralspg.com
 0.0.0.0 corapg.net
+0.0.0.0 corapgbet.com
 0.0.0.0 corbeille.nl
 0.0.0.0 corcelbranco.com
 0.0.0.0 corcri.online
@@ -83529,6 +84675,7 @@
 0.0.0.0 coroagempg.com
 0.0.0.0 coroagempg.net
 0.0.0.0 coroagempg.org
+0.0.0.0 coroarari.vip
 0.0.0.0 coroataupg.net
 0.0.0.0 coroavirpg.bet
 0.0.0.0 coroawin.com
@@ -83939,6 +85086,7 @@
 0.0.0.0 cs8md.com
 0.0.0.0 cs8rj.com
 0.0.0.0 cs8rs.com
+0.0.0.0 cs8vip.net
 0.0.0.0 cs8vip0.com
 0.0.0.0 cs8vip2.org
 0.0.0.0 cs8vip3.org
@@ -84225,6 +85373,7 @@
 0.0.0.0 cunbetpg.com
 0.0.0.0 cunbetvip.com
 0.0.0.0 cunjp.club
+0.0.0.0 cupcakepg.net
 0.0.0.0 cupcakes777.com
 0.0.0.0 cupido777.club
 0.0.0.0 cupido777.co
@@ -84309,6 +85458,7 @@
 0.0.0.0 cvchpt.lat
 0.0.0.0 cvcsaq.nhhgdcj7.com
 0.0.0.0 cveuwz.56jivs20.com
+0.0.0.0 cvfhnd.com
 0.0.0.0 cvh6p4coz2b5.vivita.fun
 0.0.0.0 cvk444.win
 0.0.0.0 cvor4p8hop.leredagojeropube.info
@@ -84336,6 +85486,14 @@
 0.0.0.0 cwc777.win
 0.0.0.0 cwcllp.in
 0.0.0.0 cwh52.bet
+0.0.0.0 cwin.biz
+0.0.0.0 cwin.info
+0.0.0.0 cwin.online
+0.0.0.0 cwin1.com
+0.0.0.0 cwin10.com
+0.0.0.0 cwin2.com
+0.0.0.0 cwin3.com
+0.0.0.0 cwinlogin.com
 0.0.0.0 cwm.uk.com
 0.0.0.0 cwplay.shop
 0.0.0.0 cwtop.top
@@ -84451,6 +85609,7 @@
 0.0.0.0 d0s1u36p.com
 0.0.0.0 d0w83iarhd.lemofibajekakor.info
 0.0.0.0 d1-sempx.dgddgdg.sbs
+0.0.0.0 d11.com
 0.0.0.0 d111111abcdef8.xtrfour.ovh
 0.0.0.0 d1183bet.com
 0.0.0.0 d11r3s.com
@@ -84657,6 +85816,8 @@
 0.0.0.0 d7xaum1ctiy3.kst14.click
 0.0.0.0 d7y3.yw-product.com
 0.0.0.0 d801.gqw1eaue.com
+0.0.0.0 d8154.top
+0.0.0.0 d8154.xyz
 0.0.0.0 d81m.mtrpro.top
 0.0.0.0 d829dhasda155d.vip
 0.0.0.0 d82s.svrapps.online
@@ -85044,6 +86205,8 @@
 0.0.0.0 dd777.com.br
 0.0.0.0 dd777.games
 0.0.0.0 dd777tiger.com
+0.0.0.0 dd789.co
+0.0.0.0 dd7893.com
 0.0.0.0 dd7e7155d1afef048ef73ab1b0168341.superdinamico.com
 0.0.0.0 dd8.games
 0.0.0.0 dd888.bet
@@ -85067,6 +86230,7 @@
 0.0.0.0 ddd888.com.br
 0.0.0.0 dddalfa.app
 0.0.0.0 dddbet.bet
+0.0.0.0 dddbr.com
 0.0.0.0 dddd1998.bet
 0.0.0.0 ddddgame.bet
 0.0.0.0 ddddgame.org
@@ -85594,6 +86758,7 @@
 0.0.0.0 dfs.dna9a02-sadnj2.org
 0.0.0.0 dfsd.douljgaqn.com
 0.0.0.0 dfsgoo.com
+0.0.0.0 dft36q3lti.com
 0.0.0.0 dft514.bet
 0.0.0.0 dftv.online
 0.0.0.0 dfvbebeb.aless.fun
@@ -86072,6 +87237,7 @@
 0.0.0.0 dl6l2b2.com
 0.0.0.0 dl6q5r4.com
 0.0.0.0 dl6qqx0r0rvz.cdnkopy1.top
+0.0.0.0 dl6r5l5.com
 0.0.0.0 dl6t1k.com
 0.0.0.0 dl6u3t5.com
 0.0.0.0 dl7a3g9.com
@@ -86452,6 +87618,7 @@
 0.0.0.0 doppione.teamgrb.team
 0.0.0.0 dorabet221.com
 0.0.0.0 dorabet222.com
+0.0.0.0 doraemon777.net
 0.0.0.0 doramapg.com.br
 0.0.0.0 doramasonline.net
 0.0.0.0 doramasonline.org
@@ -87146,8 +88313,16 @@
 0.0.0.0 dwd777.net
 0.0.0.0 dwd777.win
 0.0.0.0 dwi9hb81523b.cdnzzz1.online
+0.0.0.0 dwin-bet.com
+0.0.0.0 dwin-br.com
 0.0.0.0 dwin.casino
+0.0.0.0 dwin.club
+0.0.0.0 dwin.info
+0.0.0.0 dwin.online
+0.0.0.0 dwin68club.com
+0.0.0.0 dwinapp.com
 0.0.0.0 dwingame.net
+0.0.0.0 dwinlogin.com
 0.0.0.0 dwlwa6ido6gs.jmsplay.top
 0.0.0.0 dwmtzaqwpszj.cdnzzz2.online
 0.0.0.0 dwp0er9i2lcx.cdnkopy4.top
@@ -87234,6 +88409,7 @@
 0.0.0.0 dy-seguirpg.vip
 0.0.0.0 dy-sorteiopg.com
 0.0.0.0 dy-sorteiopg.net
+0.0.0.0 dy-sorteiopg.vip
 0.0.0.0 dy-subirpg.vip
 0.0.0.0 dy-tabelapg.vip
 0.0.0.0 dy-talaopg.co
@@ -87285,6 +88461,7 @@
 0.0.0.0 dyseguirpg.com
 0.0.0.0 dyu891hd891e2d.vip
 0.0.0.0 dyvagempg.com
+0.0.0.0 dyvip.com.br
 0.0.0.0 dyvs966.top
 0.0.0.0 dywan543.com
 0.0.0.0 dyxbfg.com
@@ -87362,6 +88539,7 @@
 0.0.0.0 e1998.bet
 0.0.0.0 e19app.bet
 0.0.0.0 e19th.top
+0.0.0.0 e19win.app
 0.0.0.0 e1b677bavsg7c8st.ojwppq.lat
 0.0.0.0 e1e7.com
 0.0.0.0 e1g4.sayestore.com
@@ -87405,11 +88583,13 @@
 0.0.0.0 e3m7r2.com
 0.0.0.0 e3mfmgfv.com
 0.0.0.0 e3n3.vip
+0.0.0.0 e3p8x2k.com
 0.0.0.0 e3q4x8.com
 0.0.0.0 e3q5c.com
 0.0.0.0 e3qvi.com
 0.0.0.0 e3r6t1.com
 0.0.0.0 e3r7pk.com
+0.0.0.0 e3u4z6r6.com
 0.0.0.0 e3v5d6.com
 0.0.0.0 e3y1.r0u0u6i.com
 0.0.0.0 e3z6x8.com
@@ -87490,6 +88670,7 @@
 0.0.0.0 e66bet-pg.com
 0.0.0.0 e66game1.com
 0.0.0.0 e66w1.com
+0.0.0.0 e66win.net
 0.0.0.0 e67.media
 0.0.0.0 e6789.app
 0.0.0.0 e67a11.com
@@ -87565,6 +88746,8 @@
 0.0.0.0 e90zd44.com
 0.0.0.0 e9861n48.com
 0.0.0.0 e9866win.com
+0.0.0.0 e98win.app
+0.0.0.0 e98win.net
 0.0.0.0 e9czfmbt8fuu.cdnkopy2.top
 0.0.0.0 e9d2o7y9.com
 0.0.0.0 e9e9e.com
@@ -87843,9 +89026,11 @@
 0.0.0.0 ee-88.bet
 0.0.0.0 ee-app.co.uk
 0.0.0.0 ee.clubinfinityy.shop
+0.0.0.0 ee.vip
 0.0.0.0 ee007game.com
 0.0.0.0 ee0r2mp.cc
 0.0.0.0 ee1.pro
+0.0.0.0 ee11741v8.com
 0.0.0.0 ee11d3.com
 0.0.0.0 ee11dk.com
 0.0.0.0 ee11dy.com
@@ -87921,8 +89106,12 @@
 0.0.0.0 ee9a7718c17fb74335a338aa10e79a91.dyntiptoe.net
 0.0.0.0 eeapg.app.br
 0.0.0.0 eeapg.com
+0.0.0.0 eeapg.net
+0.0.0.0 eeapg.vip
+0.0.0.0 eeapg3.com
 0.0.0.0 eebbkf.bet
 0.0.0.0 eebees.nl
+0.0.0.0 eebet.com
 0.0.0.0 eebetpg.com
 0.0.0.0 eeboke.com
 0.0.0.0 eebpg.com
@@ -88312,11 +89501,13 @@
 0.0.0.0 ek-otimopg.vip
 0.0.0.0 ek-sala.com
 0.0.0.0 ek-topo.com
+0.0.0.0 ek.bet
 0.0.0.0 ek4k15.com
 0.0.0.0 ek51i48vt09k.cdnkopy3.top
 0.0.0.0 ek777.app.br
 0.0.0.0 ek777.net.br
 0.0.0.0 ek9pgk.bet
+0.0.0.0 ekbet.co
 0.0.0.0 ekbet43.com
 0.0.0.0 eke777.app
 0.0.0.0 eke777.cc
@@ -88347,6 +89538,7 @@
 0.0.0.0 ekq992pv.hcvatbqsn.com
 0.0.0.0 ektemperopg.com
 0.0.0.0 ekvizinhopg.com
+0.0.0.0 el25ogo.com
 0.0.0.0 el3b68pfj86m.cdnkopy4.top
 0.0.0.0 el4rmmw8iuhw.cdnaabb2.top
 0.0.0.0 ela777.app
@@ -88421,6 +89613,7 @@
 0.0.0.0 elenticdn.online
 0.0.0.0 elepg.vip
 0.0.0.0 elephantbet.co.ao
+0.0.0.0 elephantpg-bet.com
 0.0.0.0 elephantsanctuary.pages.dev
 0.0.0.0 elespg.app
 0.0.0.0 elespg.vip
@@ -88907,6 +90100,7 @@
 0.0.0.0 escritosdepoliticaspublicas.org
 0.0.0.0 escuadronx.com
 0.0.0.0 escultor777.bet
+0.0.0.0 esei56.com
 0.0.0.0 esesogo.online
 0.0.0.0 esfelak.com
 0.0.0.0 esforcopg.vip
@@ -89549,6 +90743,7 @@
 0.0.0.0 f1ricecooker.com
 0.0.0.0 f1rider.bet
 0.0.0.0 f1seven-dwarfs.com
+0.0.0.0 f1shingsl0t-uklw.website
 0.0.0.0 f1szaiwzb.mst614xgc.com
 0.0.0.0 f1tv.online
 0.0.0.0 f1w-4620.com
@@ -90051,6 +91246,7 @@
 0.0.0.0 falconturbox.top
 0.0.0.0 falcoonpro.sbs
 0.0.0.0 fall68.com
+0.0.0.0 fama.bet
 0.0.0.0 fama777.app
 0.0.0.0 fama777.asia
 0.0.0.0 fama777.cc
@@ -90219,6 +91415,7 @@
 0.0.0.0 faxineirapg.com
 0.0.0.0 faxineirapg.top
 0.0.0.0 fay3gg.pro
+0.0.0.0 faz-bet.com
 0.0.0.0 faz1.net
 0.0.0.0 faz1bet.app
 0.0.0.0 faz1bet.com
@@ -90235,6 +91432,10 @@
 0.0.0.0 fazendadf.site
 0.0.0.0 fazerpg.app
 0.0.0.0 fazerpg.vip
+0.0.0.0 fazobetai.app
+0.0.0.0 fazobetai.casino
+0.0.0.0 fazobetai.net
+0.0.0.0 fazobetai1.com
 0.0.0.0 fazol.top
 0.0.0.0 fazopix.bet
 0.0.0.0 fb-buziospg.bet
@@ -90558,6 +91759,7 @@
 0.0.0.0 ff345.bet
 0.0.0.0 ff345.com
 0.0.0.0 ff3451.com
+0.0.0.0 ff345aposta.com
 0.0.0.0 ff345br.com
 0.0.0.0 ff345bra.com
 0.0.0.0 ff345brl.com
@@ -90615,6 +91817,7 @@
 0.0.0.0 ff56777.com
 0.0.0.0 ff5678.vip
 0.0.0.0 ff56788.com
+0.0.0.0 ff567aposta.com
 0.0.0.0 ff5757.com
 0.0.0.0 ff5853.com
 0.0.0.0 ff5933.com
@@ -90914,6 +92117,7 @@
 0.0.0.0 ficha777.pro
 0.0.0.0 ficha777.website
 0.0.0.0 ficha777.win
+0.0.0.0 fichabr.com
 0.0.0.0 ficharica.bet
 0.0.0.0 fidfoxpremium.top
 0.0.0.0 fie9ir.com
@@ -91153,6 +92357,8 @@
 0.0.0.0 fja27eofhuewhijdsf.vip
 0.0.0.0 fjbraz.site
 0.0.0.0 fjbzxacostae.me
+0.0.0.0 fjd-sl0ts.store
+0.0.0.0 fjeo28.com
 0.0.0.0 fjg5dcr.xyz
 0.0.0.0 fjhsbf9g.com
 0.0.0.0 fjsp18.top
@@ -91208,6 +92414,7 @@
 0.0.0.0 flashxdz.site
 0.0.0.0 flashxunyzvip.top
 0.0.0.0 flashzone.cc
+0.0.0.0 flauta.top
 0.0.0.0 flauta777.me
 0.0.0.0 flauta777.net
 0.0.0.0 flauta777.org
@@ -91497,6 +92704,7 @@
 0.0.0.0 fnui892jf782r3rrra.top
 0.0.0.0 fnun514.top
 0.0.0.0 fnx2tv.online
+0.0.0.0 fo66jx.com
 0.0.0.0 fo7af07.com
 0.0.0.0 fo7bf07.com
 0.0.0.0 fo8p60w5o443.nfjnvsn1444631.xyz
@@ -92117,6 +93325,7 @@
 0.0.0.0 frenchiwold.ostgrb.com
 0.0.0.0 frenzino.bet
 0.0.0.0 frenzy777.com
+0.0.0.0 frenzysl0t-ukkwp.site
 0.0.0.0 freqdns.com
 0.0.0.0 fres182.top
 0.0.0.0 fresca888.com
@@ -92130,6 +93339,9 @@
 0.0.0.0 fretepg.bet
 0.0.0.0 fretepg.co
 0.0.0.0 fretepg.net
+0.0.0.0 frevopg.app
+0.0.0.0 frevopgbet.com
+0.0.0.0 frevopglogin.com
 0.0.0.0 frhese0t9on6mric.com
 0.0.0.0 fridcdn.online
 0.0.0.0 friendpg.com
@@ -92209,6 +93421,7 @@
 0.0.0.0 frzi937.lat
 0.0.0.0 fs-29-fsd92u8fs-2jif0s2kfs-2mofwe.vi
 0.0.0.0 fs.casino
+0.0.0.0 fs1rk.com
 0.0.0.0 fs2210.casino
 0.0.0.0 fs5.bet
 0.0.0.0 fs777.fun
@@ -92284,6 +93497,7 @@
 0.0.0.0 ftplay.top
 0.0.0.0 ftplaytv.fun
 0.0.0.0 ftrsol.me
+0.0.0.0 fts10.com
 0.0.0.0 ftslots.com
 0.0.0.0 fttmyhrhad.tel
 0.0.0.0 fttvmyh.sbs
@@ -92484,6 +93698,7 @@
 0.0.0.0 fun5566.win
 0.0.0.0 fun567br.com
 0.0.0.0 fun5g5g.com
+0.0.0.0 fun747aposta.com
 0.0.0.0 fun777bet.co
 0.0.0.0 fun88-brasil.com
 0.0.0.0 fun88.ag
@@ -92893,6 +94108,7 @@
 0.0.0.0 futplayhd.co
 0.0.0.0 futsal777.fun
 0.0.0.0 futsal777.one
+0.0.0.0 futsalbr.com
 0.0.0.0 futsorte.bet
 0.0.0.0 futsport.vip
 0.0.0.0 futtodos.bet
@@ -92990,6 +94206,7 @@
 0.0.0.0 fwf777.win
 0.0.0.0 fwfvrh.com
 0.0.0.0 fwfwgg.com
+0.0.0.0 fwin.io
 0.0.0.0 fwin444.com
 0.0.0.0 fwjhte.vksuke6v.com
 0.0.0.0 fwjt5q.com
@@ -93047,6 +94264,7 @@
 0.0.0.0 fxshwz.com
 0.0.0.0 fxt.t53cme.com
 0.0.0.0 fxt.zrrf0k.com
+0.0.0.0 fxtbod.com
 0.0.0.0 fxtvm.top
 0.0.0.0 fxvby5a0mlb1.nerihorizon.online
 0.0.0.0 fxx1.cc
@@ -93270,6 +94488,7 @@
 0.0.0.0 g4pqdjc.com
 0.0.0.0 g4r1u2c7.com
 0.0.0.0 g4v8b2.com
+0.0.0.0 g4v8mk.com
 0.0.0.0 g4w8r7.com
 0.0.0.0 g5.techall.cc
 0.0.0.0 g5.teckial.cc
@@ -93293,6 +94512,7 @@
 0.0.0.0 g5bsw4cb.g32sru.xyz
 0.0.0.0 g5e9.n3m4n6b2.com
 0.0.0.0 g5fc3gf.com
+0.0.0.0 g5g.app
 0.0.0.0 g5g.com
 0.0.0.0 g5g5g5g5g.com
 0.0.0.0 g5gvip1.com
@@ -93312,6 +94532,7 @@
 0.0.0.0 g5w9.x4m6x8n.com
 0.0.0.0 g5x3h961tc0p.vivita.fun
 0.0.0.0 g5x3m7.com
+0.0.0.0 g5zmcl32.com
 0.0.0.0 g5zn8.com
 0.0.0.0 g6.techall.cc
 0.0.0.0 g6.teckiall.cc
@@ -93362,6 +94583,7 @@
 0.0.0.0 g7dxtn.xyz
 0.0.0.0 g7h3.lamscurtain.com
 0.0.0.0 g7h7y9.com
+0.0.0.0 g7i7p2.com
 0.0.0.0 g7k26x.com
 0.0.0.0 g7k5f2.com
 0.0.0.0 g7m1t6r.com
@@ -93407,6 +94629,12 @@
 0.0.0.0 g93oea.com
 0.0.0.0 g93plk.com
 0.0.0.0 g95g.com
+0.0.0.0 g989.chatcustomerservice.cyou
+0.0.0.0 g989.com
+0.0.0.0 g989app.com
+0.0.0.0 g989bet.com
+0.0.0.0 g989org.com
+0.0.0.0 g989vip.com
 0.0.0.0 g98y4t.com
 0.0.0.0 g999b1.top
 0.0.0.0 g9bet.bet
@@ -93456,6 +94684,7 @@
 0.0.0.0 gacor77-login.pages.dev
 0.0.0.0 gacoragentotoplay.com
 0.0.0.0 gacorbet88k.vip
+0.0.0.0 gacorsl0tkokototo.space
 0.0.0.0 gacotv.online
 0.0.0.0 gad6zbb68mld.cdnkopy2.top
 0.0.0.0 gadelhaturbo.pro
@@ -93754,6 +94983,9 @@
 0.0.0.0 gamehhhh.win
 0.0.0.0 gameiate.bet
 0.0.0.0 gameiate.win
+0.0.0.0 gameiate1.com
+0.0.0.0 gameiate2.com
+0.0.0.0 gameiate3.com
 0.0.0.0 gameiiii.bet
 0.0.0.0 gameiiii.win
 0.0.0.0 gameiiii1.com
@@ -94009,6 +95241,7 @@
 0.0.0.0 gb876.bet
 0.0.0.0 gb8q7sm.club
 0.0.0.0 gb95.homes
+0.0.0.0 gbcx1c.com
 0.0.0.0 gbet.biz
 0.0.0.0 gbet1.win
 0.0.0.0 gbet10.com
@@ -94031,6 +95264,7 @@
 0.0.0.0 gbg.top
 0.0.0.0 gbg.win
 0.0.0.0 gbg1.bet
+0.0.0.0 gbg1.vip
 0.0.0.0 gbg2.bet
 0.0.0.0 gbg2.club
 0.0.0.0 gbg2.fun
@@ -94038,6 +95272,8 @@
 0.0.0.0 gbg2.vip
 0.0.0.0 gbg2.win
 0.0.0.0 gbg3.bet
+0.0.0.0 gbg3.top
+0.0.0.0 gbg3.vip
 0.0.0.0 gbg4.bet
 0.0.0.0 gbg5.bet
 0.0.0.0 gbg5.top
@@ -94050,6 +95286,7 @@
 0.0.0.0 gbg8.buzz
 0.0.0.0 gbgbet-pix.com
 0.0.0.0 gbgbet.com
+0.0.0.0 gbgbet.vip
 0.0.0.0 gbgbetshow.com
 0.0.0.0 gbgvip.me
 0.0.0.0 gbgwinpg.com
@@ -94383,6 +95620,7 @@
 0.0.0.0 gg567br5.com
 0.0.0.0 gg567br88com.com
 0.0.0.0 gg567up.com
+0.0.0.0 gg5aposta.com
 0.0.0.0 gg66.vin
 0.0.0.0 gg660011.com
 0.0.0.0 gg660022.com
@@ -94450,6 +95688,10 @@
 0.0.0.0 ggg666.com.br
 0.0.0.0 ggg888.com.br
 0.0.0.0 ggg888pg.com
+0.0.0.0 gggalfa.app
+0.0.0.0 gggalfa.com
+0.0.0.0 gggalfa.net
+0.0.0.0 gggalfa.vip
 0.0.0.0 gggb551.com
 0.0.0.0 gggb555.com
 0.0.0.0 ggggame.bet
@@ -94525,6 +95767,7 @@
 0.0.0.0 gh258.org
 0.0.0.0 gh3offuco.com
 0.0.0.0 gh49gu3.com
+0.0.0.0 gh78g73vl.com
 0.0.0.0 gh8r962.bet
 0.0.0.0 gh8t2.com
 0.0.0.0 ghb3g9.b.322ss2.cyou
@@ -94634,6 +95877,7 @@
 0.0.0.0 gip26.sbs
 0.0.0.0 girafapg.bet
 0.0.0.0 girafas777.com
+0.0.0.0 giraffapgbet.com
 0.0.0.0 girarbet.com
 0.0.0.0 girarrosto.com.br
 0.0.0.0 gireserva.top
@@ -94830,6 +96074,9 @@
 0.0.0.0 glzae1k3q1db.cdnkopy3.top
 0.0.0.0 gm356.bet
 0.0.0.0 gm7.bet
+0.0.0.0 gm7.games
+0.0.0.0 gm7.io
+0.0.0.0 gm73.com
 0.0.0.0 gm777.bet
 0.0.0.0 gm777.fun
 0.0.0.0 gma5zt.cloud
@@ -94862,6 +96109,7 @@
 0.0.0.0 gmsunip.online
 0.0.0.0 gmtv.site
 0.0.0.0 gn21--glorion.com
+0.0.0.0 gn2f61.com
 0.0.0.0 gn2n8vmj.com
 0.0.0.0 gn5f6x4ltfrt.kst14.click
 0.0.0.0 gn64mwjeuupr.hideaki.online
@@ -95036,6 +96284,17 @@
 0.0.0.0 goingbetvip.com
 0.0.0.0 goiptv.co
 0.0.0.0 goiptvbrasil.com
+0.0.0.0 gojackpot.app
+0.0.0.0 gojackpot.casino
+0.0.0.0 gojackpot.net
+0.0.0.0 gojackpot.top
+0.0.0.0 gojackpot.vip
+0.0.0.0 gojackpot.xyz
+0.0.0.0 gojackpot1.com
+0.0.0.0 gojackpot10.com
+0.0.0.0 gojackpot2.com
+0.0.0.0 gojackpotnow.com
+0.0.0.0 gojk8.com
 0.0.0.0 gojosatorupg.com
 0.0.0.0 gokartpg.bet
 0.0.0.0 gokkenroyaleslotplay-mobile1.com
@@ -95347,6 +96606,7 @@
 0.0.0.0 gowon29.top
 0.0.0.0 goz3eyy.com
 0.0.0.0 gozo777.com
+0.0.0.0 gp1.app
 0.0.0.0 gp15.top
 0.0.0.0 gp26rf.p.33ssmm2.cyou
 0.0.0.0 gp4s4rmt.vip
@@ -95605,6 +96865,7 @@
 0.0.0.0 gt5192.bet
 0.0.0.0 gt5s.bet
 0.0.0.0 gt777.fun
+0.0.0.0 gt778aposta.com
 0.0.0.0 gt77win.com
 0.0.0.0 gt810.bet
 0.0.0.0 gtapg.cam
@@ -95751,6 +97012,8 @@
 0.0.0.0 guiadenovibetcolumbia.com
 0.0.0.0 guiadepixbetbrasil.com
 0.0.0.0 guial96.site
+0.0.0.0 guiapg.app
+0.0.0.0 guiapgbet.com
 0.0.0.0 guiboratto.com.br
 0.0.0.0 guiguiraj.net
 0.0.0.0 guinapassos.top
@@ -95860,6 +97123,7 @@
 0.0.0.0 gwmwdukn.astrozentv.com
 0.0.0.0 gwp6868.bet
 0.0.0.0 gwp7k2k7mq1c.kst14.click
+0.0.0.0 gws71por.com
 0.0.0.0 gwtv.site
 0.0.0.0 gwxa16yf0zu2.iatech.fun
 0.0.0.0 gx-4.com
@@ -96030,6 +97294,7 @@
 0.0.0.0 h2fun.bet
 0.0.0.0 h2gsh.com
 0.0.0.0 h2j9k4.com
+0.0.0.0 h2k8z5r.com
 0.0.0.0 h2n3u7.com
 0.0.0.0 h2njcmvamn.covulusunarekide.info
 0.0.0.0 h2p3c8.com
@@ -96044,11 +97309,13 @@
 0.0.0.0 h2uuubet.com
 0.0.0.0 h2w888.bet
 0.0.0.0 h2w8888.bet
+0.0.0.0 h2x7b4.vip
 0.0.0.0 h2z7p9y9.com
 0.0.0.0 h313ugbg.com
 0.0.0.0 h33.club
 0.0.0.0 h33.games
 0.0.0.0 h380vad2vtkf.aberlado.shop
+0.0.0.0 h38v3uu7.com
 0.0.0.0 h3a5.l5v9q7m7.com
 0.0.0.0 h3f8q1v6k9.bejerivufigoc.info
 0.0.0.0 h3f8q1v6k9.borugevaludohivo.info
@@ -96156,6 +97423,7 @@
 0.0.0.0 h5ta3r.com
 0.0.0.0 h5v2rw.com
 0.0.0.0 h5v8q.com
+0.0.0.0 h5v9z4w7.com
 0.0.0.0 h5x1.z6y2e4m.com
 0.0.0.0 h5y6h5.com
 0.0.0.0 h5z6w1d.com
@@ -96241,6 +97509,7 @@
 0.0.0.0 h8c6m2.com
 0.0.0.0 h8g2ghi.com
 0.0.0.0 h8gc34jtb51l.iatech.fun
+0.0.0.0 h8h2.com
 0.0.0.0 h8h8uz4n0a.com
 0.0.0.0 h8k3m4.com
 0.0.0.0 h8k6mp.com
@@ -96285,6 +97554,7 @@
 0.0.0.0 h9m3x2.com
 0.0.0.0 h9p2d5.com
 0.0.0.0 h9q4xn.com
+0.0.0.0 h9q5r6.com
 0.0.0.0 h9r2k4m.com
 0.0.0.0 h9r4w7.com
 0.0.0.0 h9r5.q6m5r8.com
@@ -96577,6 +97847,7 @@
 0.0.0.0 hdboxuni.top
 0.0.0.0 hdbr.store
 0.0.0.0 hdbtkksbrjf.online
+0.0.0.0 hdcb8aqz.com
 0.0.0.0 hddugde4r7me.cdnkopy2.top
 0.0.0.0 hddum.online
 0.0.0.0 hdfilme-tv.cc
@@ -96719,6 +97990,15 @@
 0.0.0.0 hello88.live
 0.0.0.0 hello88betwin.com
 0.0.0.0 hello88slotbet.com
+0.0.0.0 hellobra-bet.com
+0.0.0.0 hellobra-vip.com
+0.0.0.0 hellobra.co
+0.0.0.0 hellobra.net
+0.0.0.0 hellobra.vip
+0.0.0.0 hellobra.win
+0.0.0.0 hellobra10.com
+0.0.0.0 hellobrabet.com
+0.0.0.0 hellobrabr.com
 0.0.0.0 hellomillions.app
 0.0.0.0 hellopg.app
 0.0.0.0 hellopg.cc
@@ -96878,6 +98158,7 @@
 0.0.0.0 hh.oo1win.com
 0.0.0.0 hh.vip
 0.0.0.0 hh178.vip
+0.0.0.0 hh4hbx.com
 0.0.0.0 hh51.bet
 0.0.0.0 hh55.biz
 0.0.0.0 hh55.game
@@ -97059,6 +98340,10 @@
 0.0.0.0 hhh5x33.com
 0.0.0.0 hhh666.com.br
 0.0.0.0 hhh6ddfgahtr.com
+0.0.0.0 hhhalfa.app
+0.0.0.0 hhhalfa.com
+0.0.0.0 hhhalfa.net
+0.0.0.0 hhhalfa.vip
 0.0.0.0 hhhboi.com
 0.0.0.0 hhhh1998.bet
 0.0.0.0 hhhh1998.win
@@ -97278,6 +98563,7 @@
 0.0.0.0 hium754.top
 0.0.0.0 hiv777.com
 0.0.0.0 hivip.game
+0.0.0.0 hivip.win
 0.0.0.0 hivipyh1.com
 0.0.0.0 hiwin777bet.com
 0.0.0.0 hiy127.bet
@@ -97295,6 +98581,7 @@
 0.0.0.0 hjqw25.com
 0.0.0.0 hjs39w.fun
 0.0.0.0 hk02rc59.com
+0.0.0.0 hk25qy85.com
 0.0.0.0 hk5q4428xm.com
 0.0.0.0 hk6r0s5.cc
 0.0.0.0 hk77.bet
@@ -97635,8 +98922,10 @@
 0.0.0.0 hoqn722.top
 0.0.0.0 hoqueipg.vip
 0.0.0.0 hoqueisobregrama-com-br.pages.dev
+0.0.0.0 hora777.app
 0.0.0.0 hora777.fun
 0.0.0.0 hora777.one
+0.0.0.0 hora777.top
 0.0.0.0 horadabet.io
 0.0.0.0 horadabet1.com
 0.0.0.0 horadarecarga.com
@@ -97687,10 +98976,28 @@
 0.0.0.0 hot51login.club
 0.0.0.0 hot5555.com
 0.0.0.0 hot567br.com
+0.0.0.0 hot777-1.com
+0.0.0.0 hot777-bet.com
+0.0.0.0 hot777-login.com
+0.0.0.0 hot777.app
+0.0.0.0 hot777.biz
 0.0.0.0 hot777.com
 0.0.0.0 hot777.fun
+0.0.0.0 hot777.games
+0.0.0.0 hot777.info
+0.0.0.0 hot777.online
+0.0.0.0 hot777.site
+0.0.0.0 hot777.top
+0.0.0.0 hot777.vip
+0.0.0.0 hot7771.com
+0.0.0.0 hot7772.com
+0.0.0.0 hot7773.com
+0.0.0.0 hot777app.com
+0.0.0.0 hot777game.com
+0.0.0.0 hot777login.com
 0.0.0.0 hot777v8.com
 0.0.0.0 hot777v9.com
+0.0.0.0 hot777vip.com
 0.0.0.0 hotbet.vip
 0.0.0.0 hotdepo-datastreamwepphotostudio.pages.dev
 0.0.0.0 hotel-dynasty.pages.dev
@@ -98032,6 +99339,7 @@
 0.0.0.0 hy5.bet
 0.0.0.0 hy6rpdd.com
 0.0.0.0 hy998.tv
+0.0.0.0 hy9fu49r.com
 0.0.0.0 hyawy68.234khsy-uk234.com
 0.0.0.0 hyb7.top
 0.0.0.0 hybr7.site
@@ -98150,6 +99458,7 @@
 0.0.0.0 i1kybi.bet
 0.0.0.0 i1m1.k7o3e5u9.com
 0.0.0.0 i1mgf0f0le5q.bustean.fun
+0.0.0.0 i1o6.f8q8n9i.com
 0.0.0.0 i1q3p9x2.com
 0.0.0.0 i1q6.v5g3p5i3.com
 0.0.0.0 i1qcnw5c3na7.venusia.fun
@@ -98239,6 +99548,7 @@
 0.0.0.0 i6c4nyju5r8x.kst14.click
 0.0.0.0 i6da5.com
 0.0.0.0 i6k0h5.com
+0.0.0.0 i6k2u4h2.com
 0.0.0.0 i6k5zp.com
 0.0.0.0 i6k6.h1m5v4k.com
 0.0.0.0 i6m2x7.com
@@ -98492,6 +99802,7 @@
 0.0.0.0 idnslotbet.net
 0.0.0.0 idnslotbet88.com
 0.0.0.0 idnz7yy37pht.cdnmore2.top
+0.0.0.0 idobet.bet
 0.0.0.0 idola777.com
 0.0.0.0 idolaslotplay.com
 0.0.0.0 idolatoto-portal-akses-modern.pages.dev
@@ -99719,10 +101030,13 @@
 0.0.0.0 iwild-play.bet
 0.0.0.0 iwildcasino2.io
 0.0.0.0 iwildcasinopg.com
+0.0.0.0 iwin-app.com
+0.0.0.0 iwin-app.net
 0.0.0.0 iwin.page
 0.0.0.0 iwin15.cam
 0.0.0.0 iwin15.lat
 0.0.0.0 iwin3.bar
+0.0.0.0 iwin3.net
 0.0.0.0 iwin3.vip
 0.0.0.0 iwin33.net
 0.0.0.0 iwin333.org
@@ -99745,13 +101059,17 @@
 0.0.0.0 iwin88.tel
 0.0.0.0 iwin88.xyz
 0.0.0.0 iwin888.bet
+0.0.0.0 iwinapp.net
 0.0.0.0 iwinbr.app
 0.0.0.0 iwinbr.bet
 0.0.0.0 iwinbr.com
 0.0.0.0 iwinbr.com.br
+0.0.0.0 iwinbr.net
 0.0.0.0 iwinbr.win
 0.0.0.0 iwinclub.bh
 0.0.0.0 iwinclub.photos
+0.0.0.0 iwinnew.com
+0.0.0.0 iwinvip.net
 0.0.0.0 ix35.shop
 0.0.0.0 ix7kdfl52ije.hideaki.online
 0.0.0.0 ixc49h.com
@@ -99908,12 +101226,14 @@
 0.0.0.0 j5e7.g5d9w9f4.com
 0.0.0.0 j5g.games
 0.0.0.0 j5h7gzl3.com
+0.0.0.0 j5h8c3.vip
 0.0.0.0 j5j5c4c3.com
 0.0.0.0 j5j7w6d2.com
 0.0.0.0 j5k5pw18.com
 0.0.0.0 j5n.top
 0.0.0.0 j5o0.d3c0a8u.com
 0.0.0.0 j5q7xn.com
+0.0.0.0 j5q8mw.com
 0.0.0.0 j5v6q2.com
 0.0.0.0 j5x8k9.com
 0.0.0.0 j5y1.g1e2s4e.com
@@ -99927,6 +101247,7 @@
 0.0.0.0 j6h5.o4h7q4l.com
 0.0.0.0 j6i9.m6t9p9c2.com
 0.0.0.0 j6j5.com
+0.0.0.0 j6p3.b3m2m7y.com
 0.0.0.0 j6pwtt17.com
 0.0.0.0 j6q4c.bet
 0.0.0.0 j6r3k8.com
@@ -99936,6 +101257,7 @@
 0.0.0.0 j720dsuj82jdaidaji82.vip
 0.0.0.0 j73.com
 0.0.0.0 j733cis7ai.com
+0.0.0.0 j78fu3r5.com
 0.0.0.0 j78hs2.vip
 0.0.0.0 j78jogos.com
 0.0.0.0 j7b2w9k.com
@@ -100680,6 +102002,8 @@
 0.0.0.0 jjjbet60.com
 0.0.0.0 jjjbet66.com
 0.0.0.0 jjjbet88.com
+0.0.0.0 jjjd.app
+0.0.0.0 jjjd.net
 0.0.0.0 jjjgame.top
 0.0.0.0 jjjj1998.bet
 0.0.0.0 jjjj789.com
@@ -100723,6 +102047,7 @@
 0.0.0.0 jk46512.com
 0.0.0.0 jk6123.com
 0.0.0.0 jk667.club
+0.0.0.0 jk6aposta.com
 0.0.0.0 jk6dloi1.com
 0.0.0.0 jk6dloi2.com
 0.0.0.0 jk6dloi3.com
@@ -100841,6 +102166,7 @@
 0.0.0.0 jngd6u13om0j.longt.shop
 0.0.0.0 jnlq4g.com
 0.0.0.0 jnoldzv8k3hx.iatech.fun
+0.0.0.0 jnoy227ytf.com
 0.0.0.0 jnrge.ned-mor.com
 0.0.0.0 jnridht.com
 0.0.0.0 jnstleorf.com
@@ -101108,6 +102434,8 @@
 0.0.0.0 jogo9989.com
 0.0.0.0 jogo9990.com
 0.0.0.0 jogo9998.com
+0.0.0.0 jogo99a2.com
+0.0.0.0 jogo99a3.com
 0.0.0.0 jogo99agent1.com
 0.0.0.0 jogo99agent2.com
 0.0.0.0 jogo99vip.com
@@ -101383,6 +102711,10 @@
 0.0.0.0 jokerip.com
 0.0.0.0 jokerpg.net
 0.0.0.0 jokerse.top
+0.0.0.0 jokersjewels.club
+0.0.0.0 jokersjewels.co
+0.0.0.0 jokersjewels.net
+0.0.0.0 jokersjewels.vip
 0.0.0.0 jokertipp57.com
 0.0.0.0 jokk.bet
 0.0.0.0 jokonline.com.br
@@ -101516,7 +102848,9 @@
 0.0.0.0 jqk.bet
 0.0.0.0 jqk.casino
 0.0.0.0 jqk111.bet
+0.0.0.0 jqk2.vip
 0.0.0.0 jqk222.bet
+0.0.0.0 jqk3.vip
 0.0.0.0 jqk333.bet
 0.0.0.0 jqk444.bet
 0.0.0.0 jqk5.vip
@@ -101544,6 +102878,7 @@
 0.0.0.0 jqkvip.bet
 0.0.0.0 jqkweb.bet
 0.0.0.0 jqkwin.app
+0.0.0.0 jqkwin.vip
 0.0.0.0 jqoijt.com
 0.0.0.0 jqtzxc.com
 0.0.0.0 jr1986.net
@@ -101833,8 +103168,12 @@
 0.0.0.0 jwclub.cc
 0.0.0.0 jwdma.com
 0.0.0.0 jwgcqfpy.novatrix.cc
+0.0.0.0 jwin.casino
+0.0.0.0 jwin.club
+0.0.0.0 jwin.online
 0.0.0.0 jwin444.com
 0.0.0.0 jwinpg.com
+0.0.0.0 jwinvip.com
 0.0.0.0 jwlquh7q.com
 0.0.0.0 jwmkbez2a9ee.cdnmore2.top
 0.0.0.0 jwogokj.com
@@ -101920,6 +103259,7 @@
 0.0.0.0 k0t28.com
 0.0.0.0 k0trpmggt.cc
 0.0.0.0 k0uy1.com
+0.0.0.0 k0v7.u4c5v5h.com
 0.0.0.0 k0w0i5w.com
 0.0.0.0 k0woc.com
 0.0.0.0 k0ykm.com
@@ -101927,6 +103267,7 @@
 0.0.0.0 k1032.com
 0.0.0.0 k1072.com
 0.0.0.0 k1073.com
+0.0.0.0 k10re5ks.com
 0.0.0.0 k1112.com
 0.0.0.0 k1144.com
 0.0.0.0 k1177.com
@@ -103278,6 +104619,7 @@
 0.0.0.0 kbkbet.site
 0.0.0.0 kbkp.bet
 0.0.0.0 kbkslot.club
+0.0.0.0 kbl.games
 0.0.0.0 kbpcoes-syalalalain.pages.dev
 0.0.0.0 kbtabppcivre.novacdn2.online
 0.0.0.0 kbtbf4x25.com
@@ -103620,6 +104962,10 @@
 0.0.0.0 kfxw6g06in2h.longt.shop
 0.0.0.0 kfxxx.net
 0.0.0.0 kfxxx.vip
+0.0.0.0 kfyy.co
+0.0.0.0 kfyy2.com
+0.0.0.0 kfyy3.com
+0.0.0.0 kfyybet.com
 0.0.0.0 kg-1win.com
 0.0.0.0 kg.app
 0.0.0.0 kg3yrli3b8so.novacdn1.online
@@ -103950,6 +105296,7 @@
 0.0.0.0 kk-balao777.bet
 0.0.0.0 kk-birds777.vip
 0.0.0.0 kk-br.com
+0.0.0.0 kk-br.vip
 0.0.0.0 kk-cacau777.com
 0.0.0.0 kk-coentro777.com
 0.0.0.0 kk-coentro777.shop
@@ -104017,6 +105364,7 @@
 0.0.0.0 kk1971.com
 0.0.0.0 kk199.com
 0.0.0.0 kk1993.com
+0.0.0.0 kk2.games
 0.0.0.0 kk2023.com
 0.0.0.0 kk2029.com
 0.0.0.0 kk2066.com
@@ -104033,6 +105381,7 @@
 0.0.0.0 kk294.com
 0.0.0.0 kk2985.com
 0.0.0.0 kk2zr4.club
+0.0.0.0 kk3.games
 0.0.0.0 kk301.com
 0.0.0.0 kk304.com
 0.0.0.0 kk306.com
@@ -104209,9 +105558,11 @@
 0.0.0.0 kk584.com
 0.0.0.0 kk587.com
 0.0.0.0 kk5877.com
+0.0.0.0 kk58bvgye.com
 0.0.0.0 kk58dhne.com
 0.0.0.0 kk58dl112.com
 0.0.0.0 kk58ghty1.com
+0.0.0.0 kk58huen1.com
 0.0.0.0 kk58k02.com
 0.0.0.0 kk58k03.com
 0.0.0.0 kk58k04.com
@@ -104221,6 +105572,7 @@
 0.0.0.0 kk58k58.com
 0.0.0.0 kk58oleiw.com
 0.0.0.0 kk58pddm88.com
+0.0.0.0 kk58pl7.com
 0.0.0.0 kk58poei2.com
 0.0.0.0 kk58tywhe.com
 0.0.0.0 kk58ur3.com
@@ -104447,6 +105799,7 @@
 0.0.0.0 kkbr.bet
 0.0.0.0 kkbr.com
 0.0.0.0 kkbr.org
+0.0.0.0 kkbr.vip
 0.0.0.0 kkcrsc.com
 0.0.0.0 kkdchg.com
 0.0.0.0 kkdoll777.com
@@ -104650,6 +106003,7 @@
 0.0.0.0 kkzs512.top
 0.0.0.0 kkzzpg.com
 0.0.0.0 kkzzpg.net
+0.0.0.0 kl-bet.com
 0.0.0.0 kl6kul.com
 0.0.0.0 kl7.games
 0.0.0.0 kl7.org
@@ -104706,6 +106060,7 @@
 0.0.0.0 kml305.store
 0.0.0.0 kmpc700.cc
 0.0.0.0 kmpress.com.br
+0.0.0.0 kmspxr3j.com
 0.0.0.0 kmvb242.lat
 0.0.0.0 kmyh66b.com
 0.0.0.0 kmzoobxqaczf.cdnaabb2.top
@@ -104933,6 +106288,7 @@
 0.0.0.0 ksubet.com
 0.0.0.0 ksuhywssada.com
 0.0.0.0 ksuoh5fkgg8k.2cdn2604.online
+0.0.0.0 kt-10.com
 0.0.0.0 kt5551.com
 0.0.0.0 kt5xueudm648.iatech.fun
 0.0.0.0 kt777.fun
@@ -105079,6 +106435,9 @@
 0.0.0.0 kwfj659.bid
 0.0.0.0 kwick.cc
 0.0.0.0 kwikbet.co.ke
+0.0.0.0 kwin-app.com
+0.0.0.0 kwin.gg
+0.0.0.0 kwinlogin.com
 0.0.0.0 kwmegawheelpastinaikkanya.pages.dev
 0.0.0.0 kwmhwo.com
 0.0.0.0 kwn.us.com
@@ -105211,6 +106570,7 @@
 0.0.0.0 l4zrzik0qm10.cdnaabb2.top
 0.0.0.0 l51nm.bet
 0.0.0.0 l55.bet
+0.0.0.0 l55aposta.com
 0.0.0.0 l55pp.com
 0.0.0.0 l55z.com
 0.0.0.0 l567.bet
@@ -105402,6 +106762,7 @@
 0.0.0.0 lagihokibangetbro.pages.dev
 0.0.0.0 lago-m9.net
 0.0.0.0 lago-mk.net
+0.0.0.0 lagoapgbet.com
 0.0.0.0 lagointerterimentos.site
 0.0.0.0 lagomk.bet
 0.0.0.0 lagomk.co
@@ -107981,6 +109342,7 @@
 0.0.0.0 le1twed.com
 0.0.0.0 le1vl61r.com
 0.0.0.0 le6o6z2d5wh0.cdnaabb2.top
+0.0.0.0 le6uwbsc5q.com
 0.0.0.0 leagplay.net
 0.0.0.0 league201070.shop
 0.0.0.0 leal777.cc
@@ -108853,6 +110215,8 @@
 0.0.0.0 lg777.fun
 0.0.0.0 lg777.game
 0.0.0.0 lg777.me
+0.0.0.0 lg97s-br.com
+0.0.0.0 lg97s.net
 0.0.0.0 lgandsm.online
 0.0.0.0 lgbtplus.top
 0.0.0.0 lggamer.shop
@@ -108965,9 +110329,11 @@
 0.0.0.0 lijnbgfsop.com
 0.0.0.0 like777.bet
 0.0.0.0 likes-739.bet
+0.0.0.0 likes-bet.com
 0.0.0.0 likes18.bet
 0.0.0.0 likes519.bet
 0.0.0.0 likes888.bet
+0.0.0.0 likesbet.com
 0.0.0.0 likestarsat.online
 0.0.0.0 liketv.pro
 0.0.0.0 likotv.online
@@ -109383,7 +110749,12 @@
 0.0.0.0 lll66.vip
 0.0.0.0 lll666.com.br
 0.0.0.0 lll888.com.br
+0.0.0.0 lllalfa.app
 0.0.0.0 lllalfa.bet
+0.0.0.0 lllalfa.casino
+0.0.0.0 lllalfa.com
+0.0.0.0 lllalfa.vip
+0.0.0.0 lllalfa.win
 0.0.0.0 lllapp.bet
 0.0.0.0 lllbar.com
 0.0.0.0 lllbet.cc
@@ -109417,6 +110788,7 @@
 0.0.0.0 llnew88.com
 0.0.0.0 llojr12ka2qq.cdnkopy4.top
 0.0.0.0 llr6fstvyfpo.vivita.fun
+0.0.0.0 llrbwzeq.com
 0.0.0.0 lltvsystem.com
 0.0.0.0 llve777.net
 0.0.0.0 llvip.bet
@@ -110441,6 +111813,7 @@
 0.0.0.0 lusso777pg.com
 0.0.0.0 lussurio.com
 0.0.0.0 lustremk.com
+0.0.0.0 lutp0701.com
 0.0.0.0 luubet.app
 0.0.0.0 luubet.cam
 0.0.0.0 luubet.com.ph
@@ -110777,7 +112150,9 @@
 0.0.0.0 m1fh9ljwyo2t.vivita.fun
 0.0.0.0 m1g6m7.com
 0.0.0.0 m1i72d.com
+0.0.0.0 m1jdz9ntkb.com
 0.0.0.0 m1k3.s6k5t1.com
+0.0.0.0 m1km8rx7.com
 0.0.0.0 m1q8ak.com
 0.0.0.0 m1s8m5.com
 0.0.0.0 m1t4h5.com
@@ -110883,6 +112258,7 @@
 0.0.0.0 m55x.vip
 0.0.0.0 m567f.com
 0.0.0.0 m577bet.com
+0.0.0.0 m58x.com
 0.0.0.0 m59fgseajk.nenunurerunada.info
 0.0.0.0 m5abc.com
 0.0.0.0 m5abc.vip
@@ -110919,6 +112295,7 @@
 0.0.0.0 m6c8r.com
 0.0.0.0 m6gp.nn8aurmq.com
 0.0.0.0 m6if.vby31t3w.com
+0.0.0.0 m6kk678n.com
 0.0.0.0 m6lfwu.com
 0.0.0.0 m6m5r4c3.com
 0.0.0.0 m6n0r.com
@@ -110968,6 +112345,8 @@
 0.0.0.0 m7r4x9.com
 0.0.0.0 m7ty2i4hkh.latinotvplus.online
 0.0.0.0 m8-bydpg.top
+0.0.0.0 m8-maseratipg.top
+0.0.0.0 m8-porschepg.top
 0.0.0.0 m8.ptbrasil.shop
 0.0.0.0 m851q.com
 0.0.0.0 m888.com.br
@@ -110989,6 +112368,7 @@
 0.0.0.0 m8m5f6.com
 0.0.0.0 m8n4xwr.com
 0.0.0.0 m8q4n2.com
+0.0.0.0 m8q4z7k.com
 0.0.0.0 m8q6vr.com
 0.0.0.0 m8qvn3z2hi.lowavedokajuli.info
 0.0.0.0 m8r2x5.com
@@ -111041,6 +112421,8 @@
 0.0.0.0 m9betgo.com
 0.0.0.0 m9betlogin.com
 0.0.0.0 m9betm.com
+0.0.0.0 m9br.biz
+0.0.0.0 m9br2.com
 0.0.0.0 m9c2b.com
 0.0.0.0 m9g4zrv.com
 0.0.0.0 m9grupo.com
@@ -112635,6 +114017,7 @@
 0.0.0.0 mh75p.com
 0.0.0.0 mh77u.com
 0.0.0.0 mh88bet.com
+0.0.0.0 mh9t7t9n6a.com
 0.0.0.0 mha777.vip
 0.0.0.0 mhapi2025.xyz
 0.0.0.0 mhapke.com
@@ -112946,6 +114329,7 @@
 0.0.0.0 mj2ypnujziu8.cdncdn3.online
 0.0.0.0 mj6rijl.com
 0.0.0.0 mj70cfb.com
+0.0.0.0 mj8.wgjbb8w.com
 0.0.0.0 mj8.xq8vkzc.com
 0.0.0.0 mj88.ltd
 0.0.0.0 mjbet.bet
@@ -113616,11 +115000,13 @@
 0.0.0.0 movixtransportadora.com
 0.0.0.0 movpqd77.click
 0.0.0.0 movw226.vip
+0.0.0.0 mowerpgbet.com
 0.0.0.0 mown777.com
 0.0.0.0 moyl671.click
 0.0.0.0 mozaky.top
 0.0.0.0 mozzart-casino.bet
 0.0.0.0 mozzartbet.co
+0.0.0.0 mozzartbet.com
 0.0.0.0 mp-mulai288-x-cybersecurity-uap-bd-edu.pages.dev
 0.0.0.0 mp0wf1pq10kg.venusia.fun
 0.0.0.0 mp3.casa
@@ -113743,6 +115129,7 @@
 0.0.0.0 mrusdt88.net
 0.0.0.0 mrvegas-canada.com
 0.0.0.0 mrvegascasinopg.com
+0.0.0.0 mrvo2f.com
 0.0.0.0 mrw.gb.net
 0.0.0.0 mrwin77combodia.net
 0.0.0.0 mrwin77kh.net
@@ -113772,6 +115159,7 @@
 0.0.0.0 msgckc.bet
 0.0.0.0 msgs835.top
 0.0.0.0 msh3gonn05zq.cdnkopy4.top
+0.0.0.0 msi80f.com
 0.0.0.0 msidns.top
 0.0.0.0 msiptv.top
 0.0.0.0 msislotlogin.xyz
@@ -113803,6 +115191,7 @@
 0.0.0.0 mt777.fun
 0.0.0.0 mt8.bet
 0.0.0.0 mt9287rpxzqc.iatech.fun
+0.0.0.0 mta8390.com
 0.0.0.0 mtbet16888.com
 0.0.0.0 mtbplus.com
 0.0.0.0 mtch192.top
@@ -114114,6 +115503,11 @@
 0.0.0.0 mw7scss3gl.fereriluviwe.info
 0.0.0.0 mw7scss3gl.sifuhedorofimo.info
 0.0.0.0 mwij899.bid
+0.0.0.0 mwin-1.com
+0.0.0.0 mwin.games
+0.0.0.0 mwin.info
+0.0.0.0 mwin.online
+0.0.0.0 mwinbr.com
 0.0.0.0 mwinfinitywz.lat
 0.0.0.0 mwinifnityfv.xyz
 0.0.0.0 mwrkypljhobc.iatech.fun
@@ -114370,6 +115764,7 @@
 0.0.0.0 n2hrn97daut-000296com.000399sho.com
 0.0.0.0 n2hrn97daut-000296com.000399sho.com.br
 0.0.0.0 n2p8yqr.com
+0.0.0.0 n2q4.b3m8j6c2.com
 0.0.0.0 n2q7yf.com
 0.0.0.0 n2qh837rpq.tufanubikafiriwe.info
 0.0.0.0 n2t9rk.com
@@ -114549,9 +115944,11 @@
 0.0.0.0 n9m5y6.com
 0.0.0.0 n9q6b7p7.com
 0.0.0.0 n9r4k6m7.com
+0.0.0.0 n9r4wn.com
 0.0.0.0 n9t2z5.com
 0.0.0.0 n9t7k9.com
 0.0.0.0 n9v2q6.com
+0.0.0.0 n9vj93hj.com
 0.0.0.0 n9win.ai
 0.0.0.0 n9win.app
 0.0.0.0 n9win.bet
@@ -114576,6 +115973,7 @@
 0.0.0.0 na55.com
 0.0.0.0 na55.net
 0.0.0.0 na55.win
+0.0.0.0 na55aposta.com
 0.0.0.0 na5b1.com
 0.0.0.0 na5b2.com
 0.0.0.0 na5b3.com
@@ -114610,6 +116008,8 @@
 0.0.0.0 nacionalpg.com
 0.0.0.0 nadapg.vip
 0.0.0.0 nadar-777.com
+0.0.0.0 nadarpg.app
+0.0.0.0 nadarpgbr.com
 0.0.0.0 nadia01eo.tn76degree12ec3out.cfd
 0.0.0.0 nadia21bc.mp77g69ainei3gx2voxygen.ru
 0.0.0.0 nadifor.xyz
@@ -114922,6 +116322,7 @@
 0.0.0.0 ncnbet.co
 0.0.0.0 ncnbet.net
 0.0.0.0 ncnc-m.com
+0.0.0.0 ncp9ddt0.com
 0.0.0.0 ncplay.space
 0.0.0.0 ncplay.store
 0.0.0.0 ncq.uk.com
@@ -115110,6 +116511,7 @@
 0.0.0.0 neverfull777.com
 0.0.0.0 neverita.space
 0.0.0.0 nevoeirolaranja.xyz
+0.0.0.0 new-1win.com
 0.0.0.0 new-ak.com
 0.0.0.0 new-link.shop
 0.0.0.0 new-ondagovgh.pages.dev
@@ -115693,7 +117095,9 @@
 0.0.0.0 nnnjogopg.com
 0.0.0.0 nnnm9.com
 0.0.0.0 nnnm91.com
+0.0.0.0 nnnm93.com
 0.0.0.0 nnnm99.com
+0.0.0.0 nnnm9login.com
 0.0.0.0 nnnmk.net
 0.0.0.0 nnnmkbet.com
 0.0.0.0 nnnn-bet.com
@@ -116263,6 +117667,8 @@
 0.0.0.0 numwinerbr.com
 0.0.0.0 numwinerlottery.com
 0.0.0.0 numwinershow.com
+0.0.0.0 nun-bet.com
+0.0.0.0 nunbr.com
 0.0.0.0 nunca.live
 0.0.0.0 nunca.top
 0.0.0.0 nuncapg.com
@@ -116395,6 +117801,7 @@
 0.0.0.0 o2jhaa3ym5.com
 0.0.0.0 o2k7x4.com
 0.0.0.0 o2n3.shengceguan54.com
+0.0.0.0 o2n5.q5c9g7f1.com
 0.0.0.0 o2o.bet
 0.0.0.0 o2s8o8.com
 0.0.0.0 o2t6.k6m2x9.com
@@ -116513,6 +117920,7 @@
 0.0.0.0 oavtud.5x5x.games
 0.0.0.0 oawl6cmm.com
 0.0.0.0 oaxl558.top
+0.0.0.0 ob.vip
 0.0.0.0 ob3x4e151aqs.kst14.click
 0.0.0.0 ob8ebx.com
 0.0.0.0 obabet.cc
@@ -116703,6 +118111,7 @@
 0.0.0.0 ogz777.com
 0.0.0.0 ogzf098.top
 0.0.0.0 oh2y5t40.com
+0.0.0.0 ohdfzh.com
 0.0.0.0 ohiosadrbmmn.cdnmore2.top
 0.0.0.0 ohjongsung.io
 0.0.0.0 ohkqbq.com
@@ -116713,6 +118122,8 @@
 0.0.0.0 ohtu534.top
 0.0.0.0 ohvvkb6y.com
 0.0.0.0 ohyysv.r72i6b8o.com
+0.0.0.0 oi-bet.net
+0.0.0.0 oi.bet
 0.0.0.0 oi1.sobreosmontes.shop
 0.0.0.0 oi10.sobreosmontes.shop
 0.0.0.0 oi1k9v.bet
@@ -116723,6 +118134,7 @@
 0.0.0.0 oi377.com
 0.0.0.0 oi4.bet
 0.0.0.0 oi4.sobreosmontes.shop
+0.0.0.0 oi5.app
 0.0.0.0 oi55.com
 0.0.0.0 oi55.top
 0.0.0.0 oi5500.com
@@ -116871,12 +118283,16 @@
 0.0.0.0 ojwinvip.com
 0.0.0.0 ojwrhlmb.com
 0.0.0.0 ojypr4nb3zqn.vivita.fun
+0.0.0.0 ok-bet.one
 0.0.0.0 ok-bet.org
 0.0.0.0 ok-new.com
 0.0.0.0 ok-ok2026.com
 0.0.0.0 ok-slots.com
+0.0.0.0 ok-vip.one
 0.0.0.0 ok-vip.org
 0.0.0.0 ok.win
+0.0.0.0 ok1.one
+0.0.0.0 ok10.one
 0.0.0.0 ok100.biz
 0.0.0.0 ok100.buzz
 0.0.0.0 ok100.cam
@@ -116889,6 +118305,7 @@
 0.0.0.0 ok179.vip
 0.0.0.0 ok199.vip
 0.0.0.0 ok1mm.com
+0.0.0.0 ok2.one
 0.0.0.0 ok2.org
 0.0.0.0 ok22dl.pages.dev
 0.0.0.0 ok25.vip
@@ -116896,6 +118313,7 @@
 0.0.0.0 ok28.vip
 0.0.0.0 ok298.vip
 0.0.0.0 ok299.vip
+0.0.0.0 ok3.one
 0.0.0.0 ok3.vip
 0.0.0.0 ok339.vip
 0.0.0.0 ok354.vip
@@ -116937,16 +118355,19 @@
 0.0.0.0 ok8u.com
 0.0.0.0 ok8v.com
 0.0.0.0 ok8w.com
+0.0.0.0 ok8z.net
 0.0.0.0 ok9.com
 0.0.0.0 ok9.love
 0.0.0.0 ok9.vip
 0.0.0.0 ok909.vip
 0.0.0.0 ok915.vip
 0.0.0.0 ok9222.com
+0.0.0.0 ok9a2.com
 0.0.0.0 ok9a6.com
 0.0.0.0 ok9a8.com
 0.0.0.0 ok9zw.com
 0.0.0.0 okbet.bet
+0.0.0.0 okbet.cyou
 0.0.0.0 okbet.la
 0.0.0.0 okbetsorte.com
 0.0.0.0 okbrl.co
@@ -116983,6 +118404,7 @@
 0.0.0.0 okgo3.com
 0.0.0.0 okgo7aa.com
 0.0.0.0 okgrupo777.com.br
+0.0.0.0 okhhe.com
 0.0.0.0 okibet.vip
 0.0.0.0 okjogopg.com
 0.0.0.0 okk1.bet
@@ -116997,6 +118419,7 @@
 0.0.0.0 okk8.com.br
 0.0.0.0 okkbet.bet
 0.0.0.0 okkbet.me
+0.0.0.0 okkbet.win
 0.0.0.0 okkbetpaga.com
 0.0.0.0 okkbett.com
 0.0.0.0 okkk.bet
@@ -117139,6 +118562,15 @@
 0.0.0.0 okokbonusbet.com
 0.0.0.0 okokbot.bet
 0.0.0.0 okokbro.bet
+0.0.0.0 okokbtc-app.com
+0.0.0.0 okokbtc.win
+0.0.0.0 okokbtc1.com
+0.0.0.0 okokbtc2.com
+0.0.0.0 okokbtc3.com
+0.0.0.0 okokbtcapp.com
+0.0.0.0 okokbtcbet.com
+0.0.0.0 okokbtcbr.com
+0.0.0.0 okokbtcvip.com
 0.0.0.0 okokcafe.com
 0.0.0.0 okokcafe.net
 0.0.0.0 okokcafe.vip
@@ -117190,6 +118622,7 @@
 0.0.0.0 okokcru.win
 0.0.0.0 okokcuba.com
 0.0.0.0 okokdan.com
+0.0.0.0 okokdan.win
 0.0.0.0 okokdance.com
 0.0.0.0 okokdance1.com
 0.0.0.0 okokdance3.com
@@ -117248,8 +118681,15 @@
 0.0.0.0 okokgg.one
 0.0.0.0 okokgg.org
 0.0.0.0 okokgg.win
+0.0.0.0 okokgin-app.com
 0.0.0.0 okokgin.bet
 0.0.0.0 okokgin.win
+0.0.0.0 okokgin1.com
+0.0.0.0 okokgin2.com
+0.0.0.0 okokgin3.com
+0.0.0.0 okokginapp.com
+0.0.0.0 okokginbr.com
+0.0.0.0 okokginvip.com
 0.0.0.0 okokgoku.bet
 0.0.0.0 okokgoku.org
 0.0.0.0 okokgoku.win
@@ -117500,6 +118940,12 @@
 0.0.0.0 oksdhrn.hq2s66gd.com
 0.0.0.0 okslot888.vip
 0.0.0.0 okslots.bet
+0.0.0.0 okslots.biz
+0.0.0.0 okslots.club
+0.0.0.0 okslots.games
+0.0.0.0 okslots.site
+0.0.0.0 okslots.vip
+0.0.0.0 okslots.win
 0.0.0.0 oksme-1.com
 0.0.0.0 oksme-bet.com
 0.0.0.0 oksme.bet
@@ -118049,6 +119495,7 @@
 0.0.0.0 onyxcine.site
 0.0.0.0 onyxcine.top
 0.0.0.0 oo0094ivur.com
+0.0.0.0 oo0o2v783.com
 0.0.0.0 oo1998.bet
 0.0.0.0 oo1998f.com
 0.0.0.0 oo1juu0whk.com
@@ -118200,6 +119647,9 @@
 0.0.0.0 oppojogo.xyz
 0.0.0.0 oppojogopg.com
 0.0.0.0 opposervice.website
+0.0.0.0 oppp.app
+0.0.0.0 oppp.com
+0.0.0.0 oppp.net
 0.0.0.0 oppp.win
 0.0.0.0 oppppppppppp.ouyslla.shop
 0.0.0.0 opqi28.com
@@ -118620,6 +120070,7 @@
 0.0.0.0 own777b1.com
 0.0.0.0 own777dd.biz
 0.0.0.0 own777ee.com
+0.0.0.0 own777ff.com
 0.0.0.0 own777plataforma.com
 0.0.0.0 ownerpwtt.click
 0.0.0.0 ownload5555gift7777kfhg.payluckypg
@@ -118788,6 +120239,7 @@
 0.0.0.0 p2playon.sbs
 0.0.0.0 p2plyy.online
 0.0.0.0 p2premium.club
+0.0.0.0 p2q9mz.com
 0.0.0.0 p2r7.y4s2n5j4.com
 0.0.0.0 p2ro7h.bet
 0.0.0.0 p2service.lat
@@ -119088,6 +120540,8 @@
 0.0.0.0 padehumosedowu.info
 0.0.0.0 padeiro777.bet
 0.0.0.0 padeiro777.com
+0.0.0.0 padeiro777app.com
+0.0.0.0 padeiro777vip.com
 0.0.0.0 padraoblitz.online
 0.0.0.0 padraofull.vip
 0.0.0.0 padrehi.dnlixus.com
@@ -119129,6 +120583,7 @@
 0.0.0.0 pagodepg.com
 0.0.0.0 pagol-1.com
 0.0.0.0 pagol-bet.com
+0.0.0.0 pagol-bet.org
 0.0.0.0 pagol-br.com
 0.0.0.0 pagol.app
 0.0.0.0 pagol.bet
@@ -119610,6 +121065,9 @@
 0.0.0.0 passaspg.com.br
 0.0.0.0 passeio777.app
 0.0.0.0 passeiopatinete.cf
+0.0.0.0 passeiopg.app
+0.0.0.0 passeiopgbet.com
+0.0.0.0 passeiopgvip.com
 0.0.0.0 passeios777.bet
 0.0.0.0 passid2f.com
 0.0.0.0 passionateyouthvoluntarygh-testimonial.pages.dev
@@ -119760,6 +121218,7 @@
 0.0.0.0 pbhomeplay.sigma.vin
 0.0.0.0 pbkblack.site
 0.0.0.0 pbpbv.vip
+0.0.0.0 pbqahs.com
 0.0.0.0 pbur4jw0gpz1.longt.shop
 0.0.0.0 pbuu3pmkvuoj.cdnkopy4.top
 0.0.0.0 pbuuzm.com
@@ -119847,6 +121306,7 @@
 0.0.0.0 pdd.pd6r2o7.com
 0.0.0.0 pdd.pd6r6f6.com
 0.0.0.0 pdd.pd9r7b5.com
+0.0.0.0 pdd.pd9z6i4.com
 0.0.0.0 pdd1x6j9.com
 0.0.0.0 pdd8b1f1.com
 0.0.0.0 pddvy3f.com
@@ -120181,6 +121641,8 @@
 0.0.0.0 persian777.com
 0.0.0.0 pertaslotplay.com
 0.0.0.0 pertaslotroyal.com
+0.0.0.0 pertopg.app
+0.0.0.0 pertopgvip.com
 0.0.0.0 peru777.org
 0.0.0.0 pesa77.com
 0.0.0.0 pesadopg.vip
@@ -120262,6 +121724,7 @@
 0.0.0.0 pfwiur.com
 0.0.0.0 pfz6qn8g.com
 0.0.0.0 pg-01.cc
+0.0.0.0 pg-1.ink
 0.0.0.0 pg-7m.vip
 0.0.0.0 pg-879win1.com
 0.0.0.0 pg-888pg.com
@@ -120956,6 +122419,7 @@
 0.0.0.0 pgzbet.app
 0.0.0.0 pgzbet.net
 0.0.0.0 pgzbet.vip
+0.0.0.0 pgzbr.bet
 0.0.0.0 pgzbsf.vip
 0.0.0.0 pgzc.bet
 0.0.0.0 pgzg.bet
@@ -121524,7 +122988,9 @@
 0.0.0.0 pjv62sed0d.com
 0.0.0.0 pjxslot.co
 0.0.0.0 pk-batompg.bet
+0.0.0.0 pk-bet.com
 0.0.0.0 pk-bolsapg.vip
+0.0.0.0 pk-br.vip
 0.0.0.0 pk-buquepg.vip
 0.0.0.0 pk-dianapg.top
 0.0.0.0 pk-macarraopg.com
@@ -121536,7 +123002,9 @@
 0.0.0.0 pk-sombrapg.bet
 0.0.0.0 pk-stitch-pg.com
 0.0.0.0 pk-tricopg.vip
+0.0.0.0 pk-vip.com
 0.0.0.0 pk-wolverinepg.cc
+0.0.0.0 pk.club
 0.0.0.0 pk0as8.com
 0.0.0.0 pk1947.tech
 0.0.0.0 pk277bet.com
@@ -121598,6 +123066,7 @@
 0.0.0.0 pk55.space
 0.0.0.0 pk55.vip
 0.0.0.0 pk55.win
+0.0.0.0 pk55aposta.com
 0.0.0.0 pk55bet.bet
 0.0.0.0 pk55bet.net
 0.0.0.0 pk55bet.vip
@@ -121929,9 +123398,12 @@
 0.0.0.0 pk888.net.br
 0.0.0.0 pk888pg.com
 0.0.0.0 pk888pk888.com.br
+0.0.0.0 pk8pg.app
 0.0.0.0 pk8pg.app.br
+0.0.0.0 pk8pg.com
 0.0.0.0 pk8pg.com.br
 0.0.0.0 pk8pg.info
+0.0.0.0 pk8pg.win
 0.0.0.0 pk8vkar6y8bp.cdnkopy2.top
 0.0.0.0 pk95.bet
 0.0.0.0 pk9f45e.com
@@ -121956,6 +123428,7 @@
 0.0.0.0 pkl560.bet
 0.0.0.0 pkmgjogo.com
 0.0.0.0 pkmorangopg.com
+0.0.0.0 pknew.vip
 0.0.0.0 pkp.bet
 0.0.0.0 pkp1.bet
 0.0.0.0 pkp5.com
@@ -121974,6 +123447,7 @@
 0.0.0.0 pku-gsb.com
 0.0.0.0 pku.uk.com
 0.0.0.0 pkveu2u635ce.cdncdn4.online
+0.0.0.0 pkvip.com
 0.0.0.0 pkx.goglen.site
 0.0.0.0 pkxd26.top
 0.0.0.0 pl-betclic.pl
@@ -122681,6 +124155,7 @@
 0.0.0.0 polarbearty.com
 0.0.0.0 polarbearty.net
 0.0.0.0 polariscdn.online
+0.0.0.0 polarispgbet.com
 0.0.0.0 polarpg-bet.com
 0.0.0.0 polaslotpg.com
 0.0.0.0 polaslotpgsoft.com
@@ -123660,6 +125135,7 @@
 0.0.0.0 promo-m9.com
 0.0.0.0 promo-m9.net
 0.0.0.0 promo-m99.net
+0.0.0.0 promo-slot-link.com
 0.0.0.0 promo567br2.com
 0.0.0.0 promo567br3.com
 0.0.0.0 promo567br4.com
@@ -123977,6 +125453,7 @@
 0.0.0.0 pwf8q414.com
 0.0.0.0 pwfv717.top
 0.0.0.0 pwgbru6vjh.com
+0.0.0.0 pwin.club
 0.0.0.0 pwl1z98.com
 0.0.0.0 pwl7spvihrq5.iatech.fun
 0.0.0.0 pwo8vjd52z.com
@@ -124158,6 +125635,7 @@
 0.0.0.0 q52q.com
 0.0.0.0 q5392hea69oh.longt.shop
 0.0.0.0 q5d8p2.com
+0.0.0.0 q5d8x3.com
 0.0.0.0 q5h0v9.com
 0.0.0.0 q5h0zr.s29h8.com
 0.0.0.0 q5k7.y6t2k8.com
@@ -124197,6 +125675,7 @@
 0.0.0.0 q6w2m9.com
 0.0.0.0 q6x2k8.com
 0.0.0.0 q6x3v9.com
+0.0.0.0 q6y4u8a8.com
 0.0.0.0 q6yyk4572wr9.cdncdn3.online
 0.0.0.0 q76.bet
 0.0.0.0 q76.biz
@@ -124217,6 +125696,7 @@
 0.0.0.0 q7k5x1m.com
 0.0.0.0 q7m4r2k.com
 0.0.0.0 q7m4r2k8.com
+0.0.0.0 q7m4zk.com
 0.0.0.0 q7mk.bet
 0.0.0.0 q7mz.com
 0.0.0.0 q7n3nj6.com
@@ -124465,6 +125945,7 @@
 0.0.0.0 qk5h62ccbw.com
 0.0.0.0 qkghrsmq.tvclub.xyz
 0.0.0.0 qkh9mk.com
+0.0.0.0 qkk.app
 0.0.0.0 qkkbet.vip
 0.0.0.0 qkkxz.com
 0.0.0.0 qkly5r.com
@@ -124532,6 +126013,7 @@
 0.0.0.0 qpuyured.g31feb.xyz
 0.0.0.0 qpygio5.run
 0.0.0.0 qpyz3ia7zjtp.cdnkopy2.top
+0.0.0.0 qq-br.com
 0.0.0.0 qq.590843.qpon
 0.0.0.0 qq11111.com
 0.0.0.0 qq177.bet
@@ -124539,6 +126021,7 @@
 0.0.0.0 qq1998.com
 0.0.0.0 qq1998.com.br
 0.0.0.0 qq1998.win
+0.0.0.0 qq2.fun
 0.0.0.0 qq2889login.xyz
 0.0.0.0 qq288betwin.com
 0.0.0.0 qq4fpdd.com
@@ -124590,6 +126073,8 @@
 0.0.0.0 qqbr-bet.com
 0.0.0.0 qqbr-vip.com
 0.0.0.0 qqbr.club
+0.0.0.0 qqbr.com
+0.0.0.0 qqbr.fun
 0.0.0.0 qqbr.org
 0.0.0.0 qqbr.top
 0.0.0.0 qqbr1.vip
@@ -124631,6 +126116,8 @@
 0.0.0.0 qqpg3.com
 0.0.0.0 qqpg4.com
 0.0.0.0 qqpg5.com
+0.0.0.0 qqq-1.com
+0.0.0.0 qqq-bet.com
 0.0.0.0 qqq1998.bet
 0.0.0.0 qqq666.com.br
 0.0.0.0 qqqalfa.app
@@ -124642,6 +126129,7 @@
 0.0.0.0 qqqbet.bet
 0.0.0.0 qqqbetsorte.com
 0.0.0.0 qqqboi.com
+0.0.0.0 qqqbr.com
 0.0.0.0 qqqjogopg.com
 0.0.0.0 qqqjogot.com
 0.0.0.0 qqqm9.bet
@@ -124670,6 +126158,8 @@
 0.0.0.0 qquubet595.com
 0.0.0.0 qquubetbet.com
 0.0.0.0 qquubetvip.com
+0.0.0.0 qqvip.bet
+0.0.0.0 qqvip.win
 0.0.0.0 qqwwpg.com
 0.0.0.0 qqwwpg.org
 0.0.0.0 qr16x9p.com
@@ -124961,6 +126451,7 @@
 0.0.0.0 qvambok5.v48ld9vsr.com
 0.0.0.0 qvamf.com
 0.0.0.0 qvhu8fgk.com
+0.0.0.0 qvip.com
 0.0.0.0 qvupszs.com
 0.0.0.0 qvv33.vip
 0.0.0.0 qvyzukoew.com
@@ -125043,6 +126534,7 @@
 0.0.0.0 r0pvi6u9st.gomukosawivat.info
 0.0.0.0 r0wxh.com
 0.0.0.0 r1.game
+0.0.0.0 r10.games
 0.0.0.0 r10.top
 0.0.0.0 r10bruxo.site
 0.0.0.0 r11fp.com
@@ -125052,6 +126544,7 @@
 0.0.0.0 r154o2.bet
 0.0.0.0 r1999.games
 0.0.0.0 r19f9j.com
+0.0.0.0 r1c8h5.com
 0.0.0.0 r1f9gfx.com
 0.0.0.0 r1k6vp015.com
 0.0.0.0 r1m5z7.com
@@ -125084,7 +126577,9 @@
 0.0.0.0 r2t9y5.com
 0.0.0.0 r2u5x8.com
 0.0.0.0 r2v7w5.com
+0.0.0.0 r2w4x1.com
 0.0.0.0 r2x8m4.com
+0.0.0.0 r3.games
 0.0.0.0 r32bqp5cuv.bitogogamasenuk.info
 0.0.0.0 r33.mx
 0.0.0.0 r36bxe.com
@@ -125118,6 +126613,7 @@
 0.0.0.0 r43ss.vip
 0.0.0.0 r44rtb.com
 0.0.0.0 r46jwotpezd9.vivita.fun
+0.0.0.0 r48fh3ui.com
 0.0.0.0 r4diosk.com
 0.0.0.0 r4e2.v5m2t7.com
 0.0.0.0 r4ix.com
@@ -125328,6 +126824,7 @@
 0.0.0.0 rabonabr.com
 0.0.0.0 rabonacasino.bet
 0.0.0.0 rabonanow.com
+0.0.0.0 rabubupg.vip
 0.0.0.0 racelupitusejup.info
 0.0.0.0 racer777.com
 0.0.0.0 racha777.com
@@ -126871,6 +128368,7 @@
 0.0.0.0 rlz5ry8e.com
 0.0.0.0 rm-22.com
 0.0.0.0 rm4yhd2izb.com
+0.0.0.0 rm8odxm.xyz
 0.0.0.0 rm99.run
 0.0.0.0 rma5htsmnb.vip
 0.0.0.0 rmacb.click
@@ -126902,11 +128400,13 @@
 0.0.0.0 rng7mt463shv.vivita.fun
 0.0.0.0 rnm9.com
 0.0.0.0 rnmbdt.qsbvaewxt.com
+0.0.0.0 rno24h1pu.cc
 0.0.0.0 rno3re5f.com
 0.0.0.0 rnplaytv.top
 0.0.0.0 ro-m99.com
 0.0.0.0 ro-sm.top
 0.0.0.0 ro0l1mjz2tm3.nakadai.ink
+0.0.0.0 ro12um.com
 0.0.0.0 ro1bwepkzunn.kst14.click
 0.0.0.0 ro7.bet
 0.0.0.0 ro9.bet
@@ -127312,6 +128812,7 @@
 0.0.0.0 rr1998.com
 0.0.0.0 rr1998.win
 0.0.0.0 rr21rr.com
+0.0.0.0 rr3.com
 0.0.0.0 rr3.vip
 0.0.0.0 rr351.bet
 0.0.0.0 rr37rr.com
@@ -127342,6 +128843,7 @@
 0.0.0.0 rr799.com
 0.0.0.0 rr8.bet
 0.0.0.0 rr88betwin.com
+0.0.0.0 rrapp.com
 0.0.0.0 rrbet.com
 0.0.0.0 rrbets.site
 0.0.0.0 rrc1n3.top
@@ -127541,6 +129043,7 @@
 0.0.0.0 rty411.bet
 0.0.0.0 rty740.bet
 0.0.0.0 rtyuiokjshd.giotech.fun
+0.0.0.0 ru-bet.com
 0.0.0.0 ru2dmxhost.bitogogamasenuk.info
 0.0.0.0 ru55cc.com
 0.0.0.0 ru55gg.com
@@ -127564,6 +129067,7 @@
 0.0.0.0 rub9om26.com
 0.0.0.0 rubberducky604.com
 0.0.0.0 rubelpearl.com.br
+0.0.0.0 rubet.com
 0.0.0.0 rubi777bet.org
 0.0.0.0 rubikslot.in
 0.0.0.0 rubipg.com
@@ -127628,6 +129132,8 @@
 0.0.0.0 rw6cpdd.com
 0.0.0.0 rwd5yzcod5iv.cdncdn4.online
 0.0.0.0 rwdk188.lat
+0.0.0.0 rwin.info
+0.0.0.0 rwin.online
 0.0.0.0 rwin04.com
 0.0.0.0 rwin1.online
 0.0.0.0 rwin2211.org
@@ -127637,6 +129143,7 @@
 0.0.0.0 rwin88.lat
 0.0.0.0 rwin888.info
 0.0.0.0 rwin99.lat
+0.0.0.0 rwinlogin.com
 0.0.0.0 rwm38alm.com
 0.0.0.0 rwo5f0cq89i207q3.twexly.world
 0.0.0.0 rwwwzu.com
@@ -128042,6 +129549,7 @@
 0.0.0.0 ryseplay.club
 0.0.0.0 ryseuni.top
 0.0.0.0 ryu4dlogin.xyz
+0.0.0.0 rywxzakj7.com
 0.0.0.0 ryyn263.top
 0.0.0.0 ryzenbr.sbs
 0.0.0.0 rzaz.site
@@ -128133,6 +129641,7 @@
 0.0.0.0 s29.net.br
 0.0.0.0 s29.shop
 0.0.0.0 s293sy26s2g1.leandroia.fun
+0.0.0.0 s29aposta.com
 0.0.0.0 s29c11.com
 0.0.0.0 s29navi.com
 0.0.0.0 s29ppp.com
@@ -128182,6 +129691,7 @@
 0.0.0.0 s3q7mk.com
 0.0.0.0 s3s3a.cc
 0.0.0.0 s3s3b.cc
+0.0.0.0 s3u7l2c6.com
 0.0.0.0 s3venbet.bet
 0.0.0.0 s3x7zr.com
 0.0.0.0 s3x8k1.com
@@ -128204,6 +129714,10 @@
 0.0.0.0 s4ymxigx7ouv.iatech.fun
 0.0.0.0 s5.cloudflaire.lat
 0.0.0.0 s5.cloudzone55.store
+0.0.0.0 s500.bet
+0.0.0.0 s500.games
+0.0.0.0 s500.online
+0.0.0.0 s500.site
 0.0.0.0 s54xxs.com
 0.0.0.0 s55login.com
 0.0.0.0 s57.bet
@@ -128216,6 +129730,7 @@
 0.0.0.0 s5855.com
 0.0.0.0 s5866.com
 0.0.0.0 s5899.com
+0.0.0.0 s58aposta.com
 0.0.0.0 s58v.com
 0.0.0.0 s5a2i7.com
 0.0.0.0 s5bet.bet
@@ -128478,6 +129993,7 @@
 0.0.0.0 sala777.lat
 0.0.0.0 sala777.net
 0.0.0.0 sala777.vip
+0.0.0.0 salada10.com
 0.0.0.0 salada123.vip
 0.0.0.0 salada777.cc
 0.0.0.0 salada777.net
@@ -129485,6 +131001,7 @@
 0.0.0.0 sidfia.tgdrzukiq.com
 0.0.0.0 sifr.com.br
 0.0.0.0 sig777.vip
+0.0.0.0 sigap.io
 0.0.0.0 sigarayi-birakinca-koah-gecer-mi.pages.dev
 0.0.0.0 sigcambioclimatico-ohiggins.cl
 0.0.0.0 sigeculisupuf.info
@@ -129744,6 +131261,7 @@
 0.0.0.0 skytvdigital.com
 0.0.0.0 skyy-limit.shop
 0.0.0.0 sl.rixy.top
+0.0.0.0 sl0t.vip
 0.0.0.0 sl1msmart.lat
 0.0.0.0 sl3jqowbm0oz.nakadai.xyz
 0.0.0.0 sl777.games
@@ -130035,6 +131553,7 @@
 0.0.0.0 slots13.org
 0.0.0.0 slots13.win
 0.0.0.0 slots13.xyz
+0.0.0.0 slots33.com
 0.0.0.0 slots35.co
 0.0.0.0 slots35.net
 0.0.0.0 slots38.com.br
@@ -130292,6 +131811,7 @@
 0.0.0.0 sofa777.pro
 0.0.0.0 sofa777.win
 0.0.0.0 sofabet.vip
+0.0.0.0 sofapg.app
 0.0.0.0 sofas777.com
 0.0.0.0 sofascore66.com
 0.0.0.0 sofatv.cyou
@@ -130441,6 +131961,7 @@
 0.0.0.0 sorrisopg.fun
 0.0.0.0 sorrisopg.one
 0.0.0.0 sorrisopg.vip
+0.0.0.0 sorrisopglogin.com
 0.0.0.0 sortbet.vip
 0.0.0.0 sorte-esportiva.net
 0.0.0.0 sorte-m9.bet
@@ -131072,6 +132593,7 @@
 0.0.0.0 spotbicho.com.br
 0.0.0.0 spotbicho.net
 0.0.0.0 spotbicho.org
+0.0.0.0 spotbicho.win
 0.0.0.0 spotbichos.com
 0.0.0.0 spotbichovip.com
 0.0.0.0 spotbrindes.com.br
@@ -131576,6 +133098,7 @@
 0.0.0.0 staycoolsavecash.com
 0.0.0.0 stb.bet
 0.0.0.0 stb.iphd.tv
+0.0.0.0 stbet.com
 0.0.0.0 stbn.fun
 0.0.0.0 stbsz.top
 0.0.0.0 stciund.xyz
@@ -131655,6 +133178,7 @@
 0.0.0.0 streamed.buzz
 0.0.0.0 streamed.streamgate.link
 0.0.0.0 streamedge-k6m2q.dcboca.com
+0.0.0.0 streamer-play.mycartpanda.com
 0.0.0.0 streamflix.top
 0.0.0.0 streamflix.website
 0.0.0.0 streamflow.sbs
@@ -131794,6 +133318,8 @@
 0.0.0.0 subnhanhio.net
 0.0.0.0 subway-probrasil.com
 0.0.0.0 succulentaddict.co.uk
+0.0.0.0 sucesspg.app
+0.0.0.0 sucesspglogin.com
 0.0.0.0 suck168.quest
 0.0.0.0 suck168.website
 0.0.0.0 suck168.win
@@ -132120,6 +133646,7 @@
 0.0.0.0 supermidia.top
 0.0.0.0 supermpo888.net
 0.0.0.0 supernew.top
+0.0.0.0 superno9va.vip
 0.0.0.0 supernova.cash
 0.0.0.0 supernova.land
 0.0.0.0 supernova688.com
@@ -132423,6 +133950,7 @@
 0.0.0.0 swemovie.org
 0.0.0.0 swerte63a.com
 0.0.0.0 swimpgbet.com
+0.0.0.0 swin.club
 0.0.0.0 swing777.bet
 0.0.0.0 swing777bet.com
 0.0.0.0 swingpg.org
@@ -132445,6 +133973,7 @@
 0.0.0.0 sxopyo.j733cis7ai.com
 0.0.0.0 sxripl.app
 0.0.0.0 sxunqbr.online
+0.0.0.0 sxyancheng.com
 0.0.0.0 sxzogj.wrtaqgrgv.com
 0.0.0.0 sxzwjlv2rs.katehumilece.info
 0.0.0.0 sxzwjlv2rs.samitegesovo.info
@@ -132656,6 +134185,7 @@
 0.0.0.0 t27c7g.com
 0.0.0.0 t27hdifhuhoru8f32hffs.vip
 0.0.0.0 t27t.com
+0.0.0.0 t2b7q9.com
 0.0.0.0 t2hz.xyz
 0.0.0.0 t2i6.f8a5g1k6.com
 0.0.0.0 t2k4.r5x1m6.com
@@ -132784,6 +134314,7 @@
 0.0.0.0 t6cpo88s0vih.vivita.fun
 0.0.0.0 t6dilonmwdpp.cdnkopy3.top
 0.0.0.0 t6f3.b8u2s9c.com
+0.0.0.0 t6gr7p.com
 0.0.0.0 t6k5zzz.com
 0.0.0.0 t6m9xr.com
 0.0.0.0 t6p3v5.com
@@ -132878,6 +134409,7 @@
 0.0.0.0 t9x47v.com
 0.0.0.0 t9z2.ttdmgs.com
 0.0.0.0 t9z2p6n4.com
+0.0.0.0 ta10.vip
 0.0.0.0 ta7.bet
 0.0.0.0 ta777.fun
 0.0.0.0 ta99.casino
@@ -133840,6 +135372,7 @@
 0.0.0.0 tigrepalace.com
 0.0.0.0 tigrepalace.vip
 0.0.0.0 tigrepg.com
+0.0.0.0 tigrepg.online
 0.0.0.0 tigrinho.app
 0.0.0.0 tigrinho.club
 0.0.0.0 tigrinho.io
@@ -134075,6 +135608,7 @@
 0.0.0.0 tn33.bet
 0.0.0.0 tn3mn5fzp.cc
 0.0.0.0 tn3s5ykavds4.iatech.fun
+0.0.0.0 tnd8ydgrwu.com
 0.0.0.0 tndo876.top
 0.0.0.0 tngbet.bet
 0.0.0.0 tngbet8tc6.com
@@ -134555,6 +136089,7 @@
 0.0.0.0 toypg.vip
 0.0.0.0 toyw56yum178.aberlado.shop
 0.0.0.0 tozaki.com.br
+0.0.0.0 tp10.vip
 0.0.0.0 tp2410.cc
 0.0.0.0 tp6899z.xyz
 0.0.0.0 tp777.fun
@@ -134822,6 +136357,9 @@
 0.0.0.0 tsukue26.fun
 0.0.0.0 tsunamipg.vip
 0.0.0.0 tsww050.lat
+0.0.0.0 tt-app.com
+0.0.0.0 tt-bet.com
+0.0.0.0 tt.app
 0.0.0.0 tt1998.com
 0.0.0.0 tt1998.win
 0.0.0.0 tt22.cloud
@@ -135335,6 +136873,8 @@
 0.0.0.0 twexly.world
 0.0.0.0 twgj77.com
 0.0.0.0 twig777.bet
+0.0.0.0 twin-bet.com
+0.0.0.0 twin-login.com
 0.0.0.0 twin.com
 0.0.0.0 twin178.com
 0.0.0.0 twin181.com
@@ -135353,6 +136893,7 @@
 0.0.0.0 twincasinoapp.net
 0.0.0.0 twincasinobet.net
 0.0.0.0 twincrivel.top
+0.0.0.0 twinnew.com
 0.0.0.0 twinsspin77.xyz
 0.0.0.0 twitpocalypse.com
 0.0.0.0 twm-capoelra.com
@@ -135539,12 +137080,14 @@
 0.0.0.0 u34m.com
 0.0.0.0 u377vv4ur.com
 0.0.0.0 u378ffuvr.com
+0.0.0.0 u378rh3ivee.com
 0.0.0.0 u388vv3uu.com
 0.0.0.0 u389ff30.com
 0.0.0.0 u389vvu43t4.com
 0.0.0.0 u389vvu4gt.com
 0.0.0.0 u389vvu88.com
 0.0.0.0 u38ff38du3.com
+0.0.0.0 u38gh33j.com
 0.0.0.0 u39u3hfjr4.com
 0.0.0.0 u39vvu30.com
 0.0.0.0 u3b0.c2f6i4d.com
@@ -135570,6 +137113,7 @@
 0.0.0.0 u4jco6gukbvm.kst14.click
 0.0.0.0 u4m8xp.com
 0.0.0.0 u4n8z6.com
+0.0.0.0 u4o7.v6y3x2a3.com
 0.0.0.0 u4r9zk.com
 0.0.0.0 u4s2ph5.com
 0.0.0.0 u4x0by4g.com
@@ -135642,6 +137186,7 @@
 0.0.0.0 u6cbaji.com
 0.0.0.0 u6d2c9.com
 0.0.0.0 u6f1w7d2.com
+0.0.0.0 u6f8v2.com
 0.0.0.0 u6g9.gzbettercell.com
 0.0.0.0 u6g9t2k.com
 0.0.0.0 u6kphs.com
@@ -135758,6 +137303,7 @@
 0.0.0.0 u9381.com
 0.0.0.0 u9383.com
 0.0.0.0 u9385.com
+0.0.0.0 u943104l.com
 0.0.0.0 u982hfs892up892.top
 0.0.0.0 u99dy.com
 0.0.0.0 u9e9.v8v6c3f4.com
@@ -135840,6 +137386,7 @@
 0.0.0.0 ubud4dlogin.xyz
 0.0.0.0 uby1yh4.com
 0.0.0.0 ubybet.bet
+0.0.0.0 uc.games
 0.0.0.0 uc5rd.com
 0.0.0.0 uc9.bet
 0.0.0.0 uckbet88.com
@@ -135908,6 +137455,7 @@
 0.0.0.0 ufabetwin77.org
 0.0.0.0 ufabetwin888.online
 0.0.0.0 ufakey777.bet
+0.0.0.0 ufal.io
 0.0.0.0 ufal777.bet
 0.0.0.0 ufal777.cc
 0.0.0.0 ufal777.me
@@ -135917,6 +137465,7 @@
 0.0.0.0 ufal777.pro
 0.0.0.0 ufal777.win
 0.0.0.0 ufal777bet.com
+0.0.0.0 ufalbet.com
 0.0.0.0 ufalpg.com
 0.0.0.0 ufapg.app
 0.0.0.0 ufapg.casino
@@ -136222,6 +137771,7 @@
 0.0.0.0 umaandorinha.sbs
 0.0.0.0 umago.top
 0.0.0.0 umalampadaapagada.top
+0.0.0.0 umavip.com
 0.0.0.0 umbet-3.com
 0.0.0.0 umbet.app
 0.0.0.0 umbet.win
@@ -136864,7 +138414,12 @@
 0.0.0.0 usbet.pw
 0.0.0.0 usbet.top
 0.0.0.0 usbonusbetting.com
+0.0.0.0 usdbra-app.com
 0.0.0.0 usdbra.bet
+0.0.0.0 usdbra.win
+0.0.0.0 usdbra1.com
+0.0.0.0 usdbra2.com
+0.0.0.0 usdbra3.com
 0.0.0.0 usdtgambit.live
 0.0.0.0 useclick01.top
 0.0.0.0 userplay22.store
@@ -136933,6 +138488,7 @@
 0.0.0.0 uti777.com
 0.0.0.0 utjkf808.com
 0.0.0.0 utm.webplayer.one
+0.0.0.0 utm96wa5.com
 0.0.0.0 utmplus.net
 0.0.0.0 utodragreg.lat
 0.0.0.0 utqa6q.bet
@@ -137047,6 +138603,7 @@
 0.0.0.0 uupay.bet
 0.0.0.0 uuq.ai
 0.0.0.0 uuq.club
+0.0.0.0 uuq.com
 0.0.0.0 uuq.fun
 0.0.0.0 uuq.info
 0.0.0.0 uuq.ink
@@ -137107,6 +138664,7 @@
 0.0.0.0 uuuu2233.com
 0.0.0.0 uuuu777.net.br
 0.0.0.0 uuuujogo.bet
+0.0.0.0 uuvip.com
 0.0.0.0 uuvip.vip
 0.0.0.0 uuxcep.ka26v9du.com
 0.0.0.0 uuyy.bet
@@ -137171,6 +138729,11 @@
 0.0.0.0 uwin.club
 0.0.0.0 uwin.games
 0.0.0.0 uwin.top
+0.0.0.0 uwin33myr.co
+0.0.0.0 uwin33myr.info
+0.0.0.0 uwin33myr.net
+0.0.0.0 uwin33myr.online
+0.0.0.0 uwin33myr.site
 0.0.0.0 uwin33myr2.com
 0.0.0.0 uwin33myr3.com
 0.0.0.0 uwin33myr5.com
@@ -137277,6 +138840,7 @@
 0.0.0.0 v2h5s3.com
 0.0.0.0 v2ku7.bet
 0.0.0.0 v2m6x5.com
+0.0.0.0 v2n2h5.com
 0.0.0.0 v2pwa.com
 0.0.0.0 v2rn5.com
 0.0.0.0 v2s9a5.com
@@ -137441,6 +139005,7 @@
 0.0.0.0 v6x3mn.com
 0.0.0.0 v6x3q5.com
 0.0.0.0 v6z3fl.com
+0.0.0.0 v75tjn4.com
 0.0.0.0 v77-bet.com
 0.0.0.0 v77.io
 0.0.0.0 v77.site
@@ -137491,6 +139056,9 @@
 0.0.0.0 v885m1.com
 0.0.0.0 v885org.com
 0.0.0.0 v888login.club
+0.0.0.0 v888win1.com
+0.0.0.0 v888win2.com
+0.0.0.0 v888win3.com
 0.0.0.0 v888winpg.com
 0.0.0.0 v89r.com
 0.0.0.0 v8d6.c2f8q8f5.com
@@ -137509,12 +139077,14 @@
 0.0.0.0 v8x5t3.com
 0.0.0.0 v9-m99.net
 0.0.0.0 v90zg7l.com
+0.0.0.0 v96oju7zxj.com
 0.0.0.0 v99win1.live
 0.0.0.0 v9a2t5.com
 0.0.0.0 v9bmar0ruo5i.cdnkopy1.top
 0.0.0.0 v9c7v2.com
 0.0.0.0 v9c982vp.com
 0.0.0.0 v9cbjwga.com
+0.0.0.0 v9d5.thedyepot.com
 0.0.0.0 v9ec1r6ji0ak.1cdn2604.online
 0.0.0.0 v9f7m7.com
 0.0.0.0 v9ihc.bet
@@ -137976,6 +139546,8 @@
 0.0.0.0 velvetmassage.gr
 0.0.0.0 velvetspin.io
 0.0.0.0 velzeltro437.top
+0.0.0.0 vem-bet.com
+0.0.0.0 vem.bet
 0.0.0.0 vem777.cc
 0.0.0.0 vem777.co
 0.0.0.0 vem777.net
@@ -138067,6 +139639,7 @@
 0.0.0.0 venuspgbr.com
 0.0.0.0 venvanzek.top
 0.0.0.0 vepm960.top
+0.0.0.0 ver-10.com
 0.0.0.0 ver777.cc
 0.0.0.0 ver777.co
 0.0.0.0 ver777.me
@@ -138244,6 +139817,7 @@
 0.0.0.0 vgwy323.lat
 0.0.0.0 vgx7.top
 0.0.0.0 vgyr518.top
+0.0.0.0 vh14ej.com
 0.0.0.0 vh777.cc
 0.0.0.0 vh777.me
 0.0.0.0 vh777.top
@@ -138253,6 +139827,8 @@
 0.0.0.0 vhccaxyx.online
 0.0.0.0 vhdigital.cl
 0.0.0.0 vhdyfs.top
+0.0.0.0 vhe92h2.com
+0.0.0.0 vhe92h3.com
 0.0.0.0 vho572.bet
 0.0.0.0 vhqbjek.com
 0.0.0.0 vhwsg3g0mqae.cdnmore1.top
@@ -138437,6 +140013,7 @@
 0.0.0.0 vip-99.cv
 0.0.0.0 vip-9u-2026-pgsoft.pages.dev
 0.0.0.0 vip-app.app
+0.0.0.0 vip-app.net
 0.0.0.0 vip-basari.bet
 0.0.0.0 vip-bbin888.com
 0.0.0.0 vip-bet.app
@@ -138495,6 +140072,7 @@
 0.0.0.0 vip23.org
 0.0.0.0 vip2345br.com
 0.0.0.0 vip2399.com
+0.0.0.0 vip23aposta.com
 0.0.0.0 vip282.com
 0.0.0.0 vip288.top
 0.0.0.0 vip2cuci.website
@@ -138535,6 +140113,7 @@
 0.0.0.0 vip345777.com
 0.0.0.0 vip34599.com
 0.0.0.0 vip345ac.com
+0.0.0.0 vip345aposta.com
 0.0.0.0 vip345bb.com
 0.0.0.0 vip345br.com
 0.0.0.0 vip345br.com.br
@@ -138598,6 +140177,11 @@
 0.0.0.0 vip777a2.com
 0.0.0.0 vip777a4.com
 0.0.0.0 vip777a8.com
+0.0.0.0 vip777b.app
+0.0.0.0 vip777b.net
+0.0.0.0 vip777b1.com
+0.0.0.0 vip777b2.com
+0.0.0.0 vip777b3.com
 0.0.0.0 vip777b6.com
 0.0.0.0 vip777b8.com
 0.0.0.0 vip777bet.net
@@ -139044,6 +140628,7 @@
 0.0.0.0 vk4s8f.bet
 0.0.0.0 vk5hyj.com
 0.0.0.0 vk70d3.com
+0.0.0.0 vk90i2hfj.com
 0.0.0.0 vk9wx.bet
 0.0.0.0 vkb4g6ph8.com
 0.0.0.0 vkfilmesonline.org
@@ -139616,6 +141201,7 @@
 0.0.0.0 voyprotein.com
 0.0.0.0 voyskater.com
 0.0.0.0 voysmiling.com
+0.0.0.0 voz.bet
 0.0.0.0 voz5scfceedz.vamoquevamo.shop
 0.0.0.0 voz777.cc
 0.0.0.0 voz777.co
@@ -139627,6 +141213,7 @@
 0.0.0.0 voz777.win
 0.0.0.0 vozinhacab.click
 0.0.0.0 vozpg.com
+0.0.0.0 vp211aposta.com
 0.0.0.0 vp793x.com
 0.0.0.0 vp883zdnwz.com
 0.0.0.0 vpbcinco.top
@@ -139797,9 +141384,11 @@
 0.0.0.0 vupraf.cloud
 0.0.0.0 vuyy7jwd79d.com
 0.0.0.0 vuzemedia.xyz
+0.0.0.0 vv-br.com
 0.0.0.0 vv02w32n.com
 0.0.0.0 vv157.bet
 0.0.0.0 vv1998.com
+0.0.0.0 vv2.com
 0.0.0.0 vv33.com
 0.0.0.0 vv345br.com
 0.0.0.0 vv345bra.com
@@ -140380,6 +141969,7 @@
 0.0.0.0 w1.embedtv.cc
 0.0.0.0 w1.embedtv.lat
 0.0.0.0 w1.embedtv.live
+0.0.0.0 w1.games
 0.0.0.0 w1.sportsonlinee.click
 0.0.0.0 w10up6.com
 0.0.0.0 w11.bet
@@ -140434,6 +142024,7 @@
 0.0.0.0 w1o9p5nkays9.cdnaabb1.top
 0.0.0.0 w1offside-pg.com
 0.0.0.0 w1pear-pg.com
+0.0.0.0 w1pg.app
 0.0.0.0 w1poultry.com
 0.0.0.0 w1q6.pfzz120.com
 0.0.0.0 w1ringing.com
@@ -140452,6 +142043,7 @@
 0.0.0.0 w21177.com
 0.0.0.0 w2299.my
 0.0.0.0 w29m2m2eel0n.cdnkopy2.top
+0.0.0.0 w2a6y2g1.com
 0.0.0.0 w2c1.u3g2p2a8.com
 0.0.0.0 w2e4gidulm.pudugitebowici.info
 0.0.0.0 w2j3lhzq.com
@@ -140563,6 +142155,7 @@
 0.0.0.0 w6j555.com
 0.0.0.0 w6k1.k9m3x1.com
 0.0.0.0 w6lx3k9.com
+0.0.0.0 w6m1m3qb.com
 0.0.0.0 w6m2k7.com
 0.0.0.0 w6m2x5.com
 0.0.0.0 w6m2z8.com
@@ -140632,6 +142225,7 @@
 0.0.0.0 w7r4pn.com
 0.0.0.0 w7r9adga.com
 0.0.0.0 w7u4ylh.com
+0.0.0.0 w7v9.d7j5g4e.com
 0.0.0.0 w7vlvu.com
 0.0.0.0 w7y4nzz.com
 0.0.0.0 w7yr3.bet
@@ -140666,6 +142260,7 @@
 0.0.0.0 w8k1x6.com
 0.0.0.0 w8m2k3.com
 0.0.0.0 w8m3k2.com
+0.0.0.0 w8p2by10b.com
 0.0.0.0 w8q2wkjzmrvj.cdnkopy2.top
 0.0.0.0 w8q9m4.com
 0.0.0.0 w8r5f1.com
@@ -141110,6 +142705,7 @@
 0.0.0.0 we-sittingpgg.com
 0.0.0.0 we-stationpg.top
 0.0.0.0 we-stripedpg.com
+0.0.0.0 we-suitspg.top
 0.0.0.0 we-sweater-pg.com
 0.0.0.0 we-sweaterpg.cc
 0.0.0.0 we-sweaterpg.com
@@ -141247,6 +142843,7 @@
 0.0.0.0 wfscssdd21.shop
 0.0.0.0 wfserver.site
 0.0.0.0 wfw4r43tefwefew43565.leandroia.fun
+0.0.0.0 wfwcted1.com
 0.0.0.0 wg-2026.com
 0.0.0.0 wg-555.bet
 0.0.0.0 wg-6.com
@@ -141444,6 +143041,7 @@
 0.0.0.0 wglotsopg.com
 0.0.0.0 wgmcdonalds.com
 0.0.0.0 wgmcdonaldspg.com
+0.0.0.0 wgmedusa-br.com
 0.0.0.0 wgn8m0.com
 0.0.0.0 wgotrofeu.com
 0.0.0.0 wgprofessor.com
@@ -141720,6 +143318,9 @@
 0.0.0.0 win2023.site
 0.0.0.0 win2023.vip
 0.0.0.0 win2023gg.com
+0.0.0.0 win2023h1.com
+0.0.0.0 win2023i1.com
+0.0.0.0 win2023i2.com
 0.0.0.0 win2023j.com
 0.0.0.0 win2023p.com
 0.0.0.0 win2023qq.com
@@ -141866,6 +143467,7 @@
 0.0.0.0 win444web.com
 0.0.0.0 win444web.tv
 0.0.0.0 win44aa.com
+0.0.0.0 win44aposta.com
 0.0.0.0 win44app.com
 0.0.0.0 win44bet-bet.com
 0.0.0.0 win44c1.com
@@ -142062,6 +143664,7 @@
 0.0.0.0 win9999-riches888pg.com
 0.0.0.0 win99a.net
 0.0.0.0 win99a.online
+0.0.0.0 win99aposta.com
 0.0.0.0 win99x.club
 0.0.0.0 win99x.net
 0.0.0.0 wina666.com
@@ -142457,6 +144060,7 @@
 0.0.0.0 wkbet.vip
 0.0.0.0 wkbet32.com
 0.0.0.0 wkdz16.cc
+0.0.0.0 wke9mqi.com
 0.0.0.0 wkfvzc.com
 0.0.0.0 wkhd261.lat
 0.0.0.0 wkks717.top
@@ -142623,6 +144227,9 @@
 0.0.0.0 wp-escolapg.com
 0.0.0.0 wp-escolapg.net
 0.0.0.0 wp-escreverpg.vip
+0.0.0.0 wp-partidapg.app
+0.0.0.0 wp-partidapg.com
+0.0.0.0 wp-partidapg.net
 0.0.0.0 wp-teatropg.vip
 0.0.0.0 wp-trucopg.net
 0.0.0.0 wp-trucopg.vip
@@ -142765,6 +144372,7 @@
 0.0.0.0 wtvpro.top
 0.0.0.0 wu1xs2.bet
 0.0.0.0 wu6xmjdl1.e342d67lpz.com
+0.0.0.0 wu757n2h8v.com
 0.0.0.0 wugivubaguco.info
 0.0.0.0 wukong138-deposit-bank-permata-a2p.pages.dev
 0.0.0.0 wukongbr.org
@@ -142831,6 +144439,11 @@
 0.0.0.0 wwe55.org
 0.0.0.0 wwee.bet
 0.0.0.0 wwee8e.com
+0.0.0.0 wwin-bet.com
+0.0.0.0 wwin.club
+0.0.0.0 wwinbr.com
+0.0.0.0 wwinlogin.com
+0.0.0.0 wwinvip.com
 0.0.0.0 wwma.net
 0.0.0.0 wwnext.top
 0.0.0.0 wwnt588.top
@@ -142889,7 +144502,9 @@
 0.0.0.0 www.0033betlogin.com
 0.0.0.0 www.0066bet.com
 0.0.0.0 www.0066bet2026.com
+0.0.0.0 www.007game01.com
 0.0.0.0 www.007game02.win
+0.0.0.0 www.007game03.com
 0.0.0.0 www.007game03.win
 0.0.0.0 www.007game13.com
 0.0.0.0 www.007winng.com
@@ -143095,6 +144710,7 @@
 0.0.0.0 www.68u88.com
 0.0.0.0 www.69qjogo.com
 0.0.0.0 www.6bet.plus
+0.0.0.0 www.6g6gpg.com
 0.0.0.0 www.6gbet0.com
 0.0.0.0 www.6gbet1.com
 0.0.0.0 www.6gbet10.com
@@ -143309,6 +144925,7 @@
 0.0.0.0 www.9999win.win
 0.0.0.0 www.99jogo22.com
 0.0.0.0 www.99jogo88.com
+0.0.0.0 www.9duw7.com
 0.0.0.0 www.9gbet10.com
 0.0.0.0 www.9gbet11.com
 0.0.0.0 www.9gbet12.com
@@ -143337,6 +144954,7 @@
 0.0.0.0 www.9ppg55.com
 0.0.0.0 www.a234k.com
 0.0.0.0 www.a8-lizardpg.com
+0.0.0.0 www.a8x2kp.com
 0.0.0.0 www.aa887f.vip
 0.0.0.0 www.aaariob.vip
 0.0.0.0 www.aabr.app
@@ -143382,6 +145000,7 @@
 0.0.0.0 www.atacadosbr.com
 0.0.0.0 www.ativarunitv.com
 0.0.0.0 www.azeitona777.com
+0.0.0.0 www.b55xxx.com
 0.0.0.0 www.b8r5sv.com
 0.0.0.0 www.ba6.bet
 0.0.0.0 www.ba777bet.org
@@ -143564,6 +145183,7 @@
 0.0.0.0 www.breakingjogo.com
 0.0.0.0 www.brfilme.org
 0.0.0.0 www.brfilmes.org
+0.0.0.0 www.brl666.one
 0.0.0.0 www.brlbet.online
 0.0.0.0 www.brlbet0.com
 0.0.0.0 www.brlbet1.com
@@ -144711,6 +146331,7 @@
 0.0.0.0 wy53.vip
 0.0.0.0 wy636.bet
 0.0.0.0 wy65f.bet
+0.0.0.0 wy6ynp.com
 0.0.0.0 wy8sg.work
 0.0.0.0 wydyoe.com
 0.0.0.0 wyjaji.521klgkg3.com
@@ -144724,6 +146345,7 @@
 0.0.0.0 wyuny.com
 0.0.0.0 wyveep.com
 0.0.0.0 wz777.net
+0.0.0.0 wzb5fmsqyb.cc
 0.0.0.0 wzc.uk.com
 0.0.0.0 wzhksolar.com
 0.0.0.0 wzhrdiu7.iyb4xul5ztj.com
@@ -144739,6 +146361,7 @@
 0.0.0.0 x.cliente.tech
 0.0.0.0 x00a41.com
 0.0.0.0 x06a10.com
+0.0.0.0 x06a7.com
 0.0.0.0 x06a9.com
 0.0.0.0 x06b1.com
 0.0.0.0 x06b10.com
@@ -144762,6 +146385,7 @@
 0.0.0.0 x0t1h5.com
 0.0.0.0 x0tezjcj.com
 0.0.0.0 x0uz47732.cc
+0.0.0.0 x10.bet
 0.0.0.0 x101.casino
 0.0.0.0 x1111x.com
 0.0.0.0 x16casino.bet
@@ -144821,6 +146445,7 @@
 0.0.0.0 x389b.com
 0.0.0.0 x389f8f3u.com
 0.0.0.0 x389ffu4.com
+0.0.0.0 x389vvu4ol.com
 0.0.0.0 x38ur48vv0.com
 0.0.0.0 x38vvj498.com
 0.0.0.0 x39ffu40.com
@@ -144872,9 +146497,11 @@
 0.0.0.0 x4z8e1q1.com
 0.0.0.0 x555.bet
 0.0.0.0 x57.bet
+0.0.0.0 x57swdx.vip
 0.0.0.0 x5g1y7p8b.jpwidgvur.com
 0.0.0.0 x5i5p6u9.com
 0.0.0.0 x5m3kkfmek.com
+0.0.0.0 x5mo8bwb.com
 0.0.0.0 x5p1.p5r2l9u.com
 0.0.0.0 x5q3d8.com
 0.0.0.0 x5q9e8.com
@@ -144899,6 +146526,7 @@
 0.0.0.0 x67862.com
 0.0.0.0 x678jogo.com
 0.0.0.0 x69br.com
+0.0.0.0 x6c3j8h.com
 0.0.0.0 x6d4.jinyuanzhongye.com
 0.0.0.0 x6d4.jinyuanzhongyecom
 0.0.0.0 x6d4d8f5.com
@@ -144942,6 +146570,7 @@
 0.0.0.0 x7k2r5.com
 0.0.0.0 x7m2qa.com
 0.0.0.0 x7m4k2.com
+0.0.0.0 x7m4q9.vip
 0.0.0.0 x7m4q9k.com
 0.0.0.0 x7m4r1.com
 0.0.0.0 x7m5.h5m3r2.com
@@ -144950,6 +146579,7 @@
 0.0.0.0 x7n121wnf4z9.69r50tk07rbm.shop
 0.0.0.0 x7o1h5.com
 0.0.0.0 x7p5.o1n8y0f.com
+0.0.0.0 x7q2mr.com
 0.0.0.0 x7r2pk.com
 0.0.0.0 x7t4k9.com
 0.0.0.0 x7x1h5.com
@@ -145003,6 +146633,7 @@
 0.0.0.0 x9-skate.com
 0.0.0.0 x90c0iwe3.com
 0.0.0.0 x90nb0ss.com
+0.0.0.0 x920viv3l.com
 0.0.0.0 x929viv5.com
 0.0.0.0 x92vip1.bet
 0.0.0.0 x96.us
@@ -145230,6 +146861,7 @@
 0.0.0.0 xhp.gogil.site
 0.0.0.0 xhq9kcsa867t.cdndream2.online
 0.0.0.0 xhupi7.com
+0.0.0.0 xi2487gu4.com
 0.0.0.0 xi288v7v4.com
 0.0.0.0 xi380v3jv4.com
 0.0.0.0 xi389vj4.com
@@ -145369,6 +147001,7 @@
 0.0.0.0 xkuuvchv.tx27nro1jxc.com
 0.0.0.0 xkzcy3.com
 0.0.0.0 xl2jr.com
+0.0.0.0 xl3w9m6.com
 0.0.0.0 xl4q7z.com
 0.0.0.0 xl4z6w3.com
 0.0.0.0 xl5mr05ugpuq.aberlado.shop
@@ -145397,6 +147030,7 @@
 0.0.0.0 xlxwindfg.com
 0.0.0.0 xlxwinraise.com
 0.0.0.0 xlxwinxfi6.com
+0.0.0.0 xlzpdajb.com
 0.0.0.0 xm3w0d8.com
 0.0.0.0 xm4y3ju99g2v.vivita.fun
 0.0.0.0 xm81gp26aq.pimucegejumof.info
@@ -145797,6 +147431,7 @@
 0.0.0.0 xviatorrent.com
 0.0.0.0 xvidshz.top
 0.0.0.0 xviet88.cam
+0.0.0.0 xvip.bet
 0.0.0.0 xvip.casino
 0.0.0.0 xvlitf46.com
 0.0.0.0 xvmj6qxd3ezk.cdncdn3.online
@@ -145904,6 +147539,7 @@
 0.0.0.0 xx11xx11.vip
 0.0.0.0 xx1998.com
 0.0.0.0 xx2020wqq.com
+0.0.0.0 xx3.com
 0.0.0.0 xx345.bet
 0.0.0.0 xx345.com
 0.0.0.0 xx345.org
@@ -145916,6 +147552,7 @@
 0.0.0.0 xx666222.com
 0.0.0.0 xx66670.com
 0.0.0.0 xx666aaa.com
+0.0.0.0 xx666aposta.com
 0.0.0.0 xx666e.com
 0.0.0.0 xx666ww.com
 0.0.0.0 xx777.app
@@ -145948,6 +147585,7 @@
 0.0.0.0 xxbbet.bet
 0.0.0.0 xxbetpg.com
 0.0.0.0 xxbr.bet
+0.0.0.0 xxbr.com
 0.0.0.0 xxc47e6.net
 0.0.0.0 xxdbet.bet
 0.0.0.0 xxfedpsv.top
@@ -145966,11 +147604,15 @@
 0.0.0.0 xxtt1177.com
 0.0.0.0 xxvip.bet
 0.0.0.0 xxvip.click
+0.0.0.0 xxvip.com
 0.0.0.0 xxvip.me
 0.0.0.0 xxvip3333.com
 0.0.0.0 xxvip77.com
 0.0.0.0 xxvip88.com
 0.0.0.0 xxvvxxvv.com
+0.0.0.0 xxwin.casino
+0.0.0.0 xxwin.win
+0.0.0.0 xxwinapp.com
 0.0.0.0 xxx5.bet
 0.0.0.0 xxx703.com
 0.0.0.0 xxx704.com
@@ -146072,6 +147714,7 @@
 0.0.0.0 y2cec6a27psu.cdnmore2.top
 0.0.0.0 y2down.to
 0.0.0.0 y2downloots.com
+0.0.0.0 y2f9k5.com
 0.0.0.0 y2fzdgxl.fubo18.com
 0.0.0.0 y2h5s5d2.com
 0.0.0.0 y2hwduy28uakd2sd.top
@@ -146268,6 +147911,7 @@
 0.0.0.0 yac.news
 0.0.0.0 yacht777.bet
 0.0.0.0 yaf4h3n1p5no.vivita.fun
+0.0.0.0 yafgyy0j.com
 0.0.0.0 yahhj4m.xyz
 0.0.0.0 yajd.67giwm9n.com
 0.0.0.0 yakin777.bet
@@ -146288,6 +147932,7 @@
 0.0.0.0 yate.club
 0.0.0.0 yaya.nexon.pro
 0.0.0.0 yayooo.click
+0.0.0.0 yb4aw9.com
 0.0.0.0 yb5d3n.bet
 0.0.0.0 yb7ar.com
 0.0.0.0 ybet.asia
@@ -146352,6 +147997,7 @@
 0.0.0.0 yefl3.djss-2387hda-3uhjda.vip
 0.0.0.0 yehdu2fejjf.com
 0.0.0.0 yehvtq.bcllk6x1p.com
+0.0.0.0 yei3.nyyiksve.com
 0.0.0.0 yeod64dsa-eqy278dasd48.vip
 0.0.0.0 yep-casino3.bet
 0.0.0.0 yep-casino5.bet
@@ -146382,6 +148028,7 @@
 0.0.0.0 yfnqv5pbrdvi.iatech.fun
 0.0.0.0 yfvrnqco.com
 0.0.0.0 yfwqfy.com
+0.0.0.0 yfwrwswo2j.com
 0.0.0.0 yg4o77jk.com
 0.0.0.0 yg777pg.com
 0.0.0.0 ygbet555.click
@@ -146424,8 +148071,12 @@
 0.0.0.0 yh.yy1d1e1.com
 0.0.0.0 yh.yy3u8h4.com
 0.0.0.0 yh.yy3y3x3.com
+0.0.0.0 yh.yy4b9u4.com
 0.0.0.0 yh.yy4x9g6.com
+0.0.0.0 yh.yy6x3h6.com
 0.0.0.0 yh.yy6y5n2.com
+0.0.0.0 yh.yy6z9q9.com
+0.0.0.0 yh.yy8k7c2.com
 0.0.0.0 yh.yy9m5f4.com
 0.0.0.0 yh1g6v9.com
 0.0.0.0 yh55g88krd20.cdnkopy2.top
@@ -146471,6 +148122,7 @@
 0.0.0.0 yjiy.zyfcwqmtj.com
 0.0.0.0 yjk2r.bet
 0.0.0.0 yjodtm.br1.games
+0.0.0.0 yjt.0600bet53.com
 0.0.0.0 yjt.0600bet71.com
 0.0.0.0 yjt.4m4mmak.com
 0.0.0.0 yjt.5247bb.com
@@ -147012,6 +148664,7 @@
 0.0.0.0 yvujkz55f7.com
 0.0.0.0 yvyv.bet
 0.0.0.0 ywcp51gxc.com
+0.0.0.0 ywin.club
 0.0.0.0 ywklfj.com
 0.0.0.0 ywppjexvlyulasvmgzjdftfjikth0909oq80soveui6lkbi2iza2al.cdn10embed.xyz
 0.0.0.0 ywppjexvlyulasvmgzjdftfjikth0909oq80soveui6lkbi2iza2al.cdn12embed.xyz
@@ -147232,6 +148885,7 @@
 0.0.0.0 z278vvuh22.com
 0.0.0.0 z28947ug48.com
 0.0.0.0 z289cuvutt5.com
+0.0.0.0 z289v6u40.com
 0.0.0.0 z289v73jv1.com
 0.0.0.0 z289v9v4tt.com
 0.0.0.0 z289vvu40.com
@@ -147260,6 +148914,7 @@
 0.0.0.0 z2uuv893vln.com
 0.0.0.0 z2v8pk.com
 0.0.0.0 z2vfha.com
+0.0.0.0 z2vvj400ol.com
 0.0.0.0 z2vvu49i8.com
 0.0.0.0 z2vye.com
 0.0.0.0 z2w7d.com
@@ -147267,6 +148922,7 @@
 0.0.0.0 z2x9c7.com
 0.0.0.0 z2x9r4.com
 0.0.0.0 z2x9rk.com
+0.0.0.0 z2y678rr2.com
 0.0.0.0 z2y8p5ko.com
 0.0.0.0 z2zp07.com
 0.0.0.0 z31hnpm91.vip
@@ -147304,6 +148960,7 @@
 0.0.0.0 z3elwsh.com
 0.0.0.0 z3f3fh5.com
 0.0.0.0 z3f7k8.com
+0.0.0.0 z3i93k64.com
 0.0.0.0 z3iu489v4.com
 0.0.0.0 z3j5zz.com
 0.0.0.0 z3kz.top
@@ -147375,6 +149032,7 @@
 0.0.0.0 z6p8.i0x4s9s.com
 0.0.0.0 z6q5xr.com
 0.0.0.0 z6t1m8.com
+0.0.0.0 z6v2xn.com
 0.0.0.0 z6v8szs3.com
 0.0.0.0 z7.bet
 0.0.0.0 z7277tl1zeph.cdnaabb2.top
@@ -147385,6 +149043,7 @@
 0.0.0.0 z7d3g.bet
 0.0.0.0 z7f7.e8g3v6f5.com
 0.0.0.0 z7f9nj.com
+0.0.0.0 z7g2gp016.com
 0.0.0.0 z7h9.watch-youzhibo.com
 0.0.0.0 z7hfld4w.com
 0.0.0.0 z7k2m5.com
@@ -147392,6 +149051,8 @@
 0.0.0.0 z7k9.s2c1g5y.com
 0.0.0.0 z7m3qw.com
 0.0.0.0 z7m3vp.com
+0.0.0.0 z7m4xp.com
+0.0.0.0 z7q24x.com
 0.0.0.0 z7r6.haixing-zhcns.com
 0.0.0.0 z7s1s6k.yntuhgpma.com
 0.0.0.0 z7spgcw7se.cupetipiheten.info
@@ -147462,6 +149123,8 @@
 0.0.0.0 z9n5mp007.com
 0.0.0.0 z9nbvcwe.com
 0.0.0.0 z9o4fx.com
+0.0.0.0 z9p5t2.vip
+0.0.0.0 z9q2xp.com
 0.0.0.0 z9q31m.com
 0.0.0.0 z9q5k8.com
 0.0.0.0 z9t1.com
@@ -147656,6 +149319,7 @@
 0.0.0.0 zd3x.in
 0.0.0.0 zd478mwqmhtg.cdndream2.online
 0.0.0.0 zdnx497.top
+0.0.0.0 zdz.app
 0.0.0.0 zdz.bet
 0.0.0.0 ze01gz4y.56713mmrtm5.com
 0.0.0.0 ze777.fun
@@ -147682,6 +149346,7 @@
 0.0.0.0 zeedbetx24.net
 0.0.0.0 zeegamevip.bet
 0.0.0.0 zefogzcqposv.leandroia.fun
+0.0.0.0 zegwuiky.com
 0.0.0.0 zeiramulti.biz
 0.0.0.0 zeiramulti.top
 0.0.0.0 zelo777.bet
@@ -147761,6 +149426,7 @@
 0.0.0.0 zezaopresentes.online
 0.0.0.0 zeze.top
 0.0.0.0 zezesb711.top
+0.0.0.0 zf3jmlc2u5.com
 0.0.0.0 zf7ar.com
 0.0.0.0 zfcpf.com
 0.0.0.0 zff777.com
@@ -147797,6 +149463,7 @@
 0.0.0.0 zguf731cqdha.cdncdn4.online
 0.0.0.0 zguu9y.com
 0.0.0.0 zguvho7rz.cc
+0.0.0.0 zgw8qa.com
 0.0.0.0 zh-bonusbet.com
 0.0.0.0 zh39vv94j.com
 0.0.0.0 zh7nhgve0yi3.iatech.fun
@@ -147811,6 +149478,7 @@
 0.0.0.0 zi288f7333.com
 0.0.0.0 zi289v0vi3.com
 0.0.0.0 zi289vvu4j.com
+0.0.0.0 zi28vvu43.com
 0.0.0.0 zi28vvur3.com
 0.0.0.0 zi29v0v4k3.com
 0.0.0.0 zi29v8vr43.com
@@ -147852,7 +149520,9 @@
 0.0.0.0 ziv777.vip
 0.0.0.0 ziv777a.com
 0.0.0.0 zizimens24241.top
+0.0.0.0 zj20gk56.com
 0.0.0.0 zj289u3hf.com
+0.0.0.0 zj29f296.com
 0.0.0.0 zj29fj33.com
 0.0.0.0 zj29gj2.com
 0.0.0.0 zj29vv3rr.com
@@ -147918,6 +149588,7 @@
 0.0.0.0 znhu309.lat
 0.0.0.0 znja9l.com
 0.0.0.0 znkq458.top
+0.0.0.0 znl9iqf.xyz
 0.0.0.0 znn777.com
 0.0.0.0 znnpg.app
 0.0.0.0 znnpg.cc
@@ -147990,8 +149661,10 @@
 0.0.0.0 zortiuni.pro
 0.0.0.0 zou378vo.com
 0.0.0.0 zoukpg.com
+0.0.0.0 zov2s4y.com
 0.0.0.0 zox88.io
 0.0.0.0 zox88.org
+0.0.0.0 zoyh451l3.com
 0.0.0.0 zozdf2.com
 0.0.0.0 zp12ka.com
 0.0.0.0 zp1mmm.com
@@ -148130,6 +149803,7 @@
 0.0.0.0 zume.bet
 0.0.0.0 zumixbr.site
 0.0.0.0 zumu.bet
+0.0.0.0 zumvip.com
 0.0.0.0 zumy.bet
 0.0.0.0 zunabet.com
 0.0.0.0 zunpcdn.online
@@ -148158,9 +149832,14 @@
 0.0.0.0 zweitee.imgreddut.shop
 0.0.0.0 zwgalh.lddnhn8r.us
 0.0.0.0 zwi5jz9ttg.com
+0.0.0.0 zwi9p6.com
+0.0.0.0 zwin.casino
+0.0.0.0 zwin.site
 0.0.0.0 zwq163.com
 0.0.0.0 zwrdstlb001.kst14.click
 0.0.0.0 zws4gfim4tz5.venusia.fun
+0.0.0.0 zww-app.com
+0.0.0.0 zww-vip.com
 0.0.0.0 zww17.com
 0.0.0.0 zww27.com
 0.0.0.0 zww28.com
@@ -148174,6 +149853,11 @@
 0.0.0.0 zww68.com
 0.0.0.0 zww73.com
 0.0.0.0 zww86.com
+0.0.0.0 zwwbet.com
+0.0.0.0 zwwbr.com
+0.0.0.0 zwwgo.com
+0.0.0.0 zwwlogin.com
+0.0.0.0 zwwvip.com
 0.0.0.0 zwx.bet
 0.0.0.0 zwx180.com
 0.0.0.0 zwx2.com
@@ -148286,6 +149970,7 @@
 0.0.0.0 zzsf5t.com
 0.0.0.0 zzsss8.com
 0.0.0.0 zzw1p8.com
+0.0.0.0 zzwbr.com
 0.0.0.0 zzwcrxj133hd.longt.shop
 0.0.0.0 zzwin.bet
 0.0.0.0 zzwin15.com
@@ -148299,6 +149984,7 @@
 0.0.0.0 zzwin569.com
 0.0.0.0 zzwin606.vip
 0.0.0.0 zzwin705.com
+0.0.0.0 zzwvip.com
 0.0.0.0 zzx9b5.com
 0.0.0.0 zzxx.ai
 0.0.0.0 zzxx.one
@@ -148317,6 +150003,7 @@
 0.0.0.0 zzz6hu8a5por.cdnaabb2.top
 0.0.0.0 zzz777.net
 0.0.0.0 zzz77777.com
+0.0.0.0 zzz9a.com
 0.0.0.0 zzzalfa.bet
 0.0.0.0 zzzjogo.bet
 0.0.0.0 zzzkf.bet
