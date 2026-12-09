@@ -64271,6 +64271,7 @@
 0.0.0.0 animefire.io
 0.0.0.0 animefire.net
 0.0.0.0 animefire.plus
+0.0.0.0 animeplayer.com.br
 0.0.0.0 anitamitchell.co.uk
 0.0.0.0 anjogo.com
 0.0.0.0 anjos777.com
