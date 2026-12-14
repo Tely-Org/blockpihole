@@ -26663,6 +26663,7 @@
 0.0.0.0 30pmbetbet.com
 0.0.0.0 30pmbetbr.com
 0.0.0.0 30pmbetvip.com
+0.0.0.0 30q7r9suno.labopewapera.info
 0.0.0.0 30win-01.com
 0.0.0.0 30win-02.com
 0.0.0.0 30win-03.com
@@ -66765,6 +66766,7 @@
 0.0.0.0 9fbet.cc
 0.0.0.0 9fbgo.com
 0.0.0.0 9fbrzoqxrs.rihelalalesilup.info
+0.0.0.0 9ff7g2gd.zyfcwqmtj.com
 0.0.0.0 9ffff.vip
 0.0.0.0 9fgame.bet
 0.0.0.0 9fhygc.bet
@@ -70994,6 +70996,7 @@
 0.0.0.0 api.truwqooqdaidoada.cyou
 0.0.0.0 api.ttrgaydgsdacad.cyou
 0.0.0.0 api.tueuqidiacada.cyou
+0.0.0.0 api.tyeuaudiaodaca.cyou
 0.0.0.0 api.tyudsuacsoaloidsadg.cyou
 0.0.0.0 api.vgdyysdcsafas.cyou
 0.0.0.0 api.vizzionplay.com
@@ -73066,9 +73069,11 @@
 0.0.0.0 baixeryoucine.vip
 0.0.0.0 baixetorrentfilmes.org
 0.0.0.0 baixetorrenthd.net
+0.0.0.0 baixetorrenthd.org
 0.0.0.0 baixetorrenthds.org
 0.0.0.0 baixetorrents.net
 0.0.0.0 baixetorrents.org
+0.0.0.0 baixetorrents1.net
 0.0.0.0 baixetorrentshd.com
 0.0.0.0 baixetorrentshd.net
 0.0.0.0 baixetorrentshds.org
@@ -92028,6 +92033,7 @@
 0.0.0.0 efvfmo5m94.vobegukehusej.info
 0.0.0.0 efvfmo5m94.voleholabumebi.info
 0.0.0.0 efvfmo5m94.vonafugipovuwup.info
+0.0.0.0 efvfmo5m94.vucejanatobehaw.info
 0.0.0.0 efvfmo5m94.wacugovopegadu.info
 0.0.0.0 efvfmo5m94.wapukisuvaribev.info
 0.0.0.0 efvfmo5m94.wedecadefuwut.info
@@ -96721,6 +96727,7 @@
 0.0.0.0 futemax.cologne
 0.0.0.0 futemax.com.de
 0.0.0.0 futemax.company
+0.0.0.0 futemax.cool
 0.0.0.0 futemax.creditcard
 0.0.0.0 futemax.cricket
 0.0.0.0 futemax.dance
@@ -96842,6 +96849,7 @@
 0.0.0.0 futemax80.shop
 0.0.0.0 futemax95.shop
 0.0.0.0 futemax99.shop
+0.0.0.0 futemaxaovivo.club
 0.0.0.0 futemaxaovivo.com
 0.0.0.0 futemaxapp.top
 0.0.0.0 futemaxbr.cc
@@ -96884,6 +96892,7 @@
 0.0.0.0 futemaxtv.vip
 0.0.0.0 futemaxvip.top
 0.0.0.0 futemaxx.fail
+0.0.0.0 futemaxx.net
 0.0.0.0 futemaxx.rest
 0.0.0.0 futemaxx.shop
 0.0.0.0 futemaxx.top
@@ -102376,6 +102385,7 @@
 0.0.0.0 hypeflixtv.biz
 0.0.0.0 hypeflixtv.watch
 0.0.0.0 hypeflixup.com
+0.0.0.0 hypeflixvip.biz
 0.0.0.0 hypeflixweb.com
 0.0.0.0 hypepro.shop
 0.0.0.0 hyper5.sbs
@@ -116996,6 +117006,7 @@
 0.0.0.0 megafilmeshd.beauty
 0.0.0.0 megafilmeshd.cl
 0.0.0.0 megafilmeshd.date
+0.0.0.0 megafilmeshd.dog
 0.0.0.0 megafilmeshd.garden
 0.0.0.0 megafilmeshd.help
 0.0.0.0 megafilmeshd.host
@@ -118858,6 +118869,7 @@
 0.0.0.0 multicanaishd.credit
 0.0.0.0 multicanaishd.date
 0.0.0.0 multicanaishd.dev
+0.0.0.0 multicanaishd.directory
 0.0.0.0 multicanaishd.discount
 0.0.0.0 multicanaishd.email
 0.0.0.0 multicanaishd.enterprises
@@ -120015,6 +120027,7 @@
 0.0.0.0 netaxiom.online
 0.0.0.0 netbetcassino.top
 0.0.0.0 netcine.asia
+0.0.0.0 netcine.buzz
 0.0.0.0 netcine.mom
 0.0.0.0 netcine.wiki
 0.0.0.0 netcinebc.lat
@@ -123674,6 +123687,7 @@
 0.0.0.0 overflix.casa
 0.0.0.0 overflix.date
 0.0.0.0 overflix.forum
+0.0.0.0 overflix.ltd
 0.0.0.0 overflix.men
 0.0.0.0 overflix.monster
 0.0.0.0 overflix.party
@@ -127765,6 +127779,7 @@
 0.0.0.0 pobreflix.buzz
 0.0.0.0 pobreflix.cards
 0.0.0.0 pobreflix.cat
+0.0.0.0 pobreflix.cool
 0.0.0.0 pobreflix.courses
 0.0.0.0 pobreflix.deal
 0.0.0.0 pobreflix.design
@@ -127915,6 +127930,7 @@
 0.0.0.0 pobreflixtv.style
 0.0.0.0 pobreflixtv.tires
 0.0.0.0 pobreflixtv.website
+0.0.0.0 pobreflixtv.wine
 0.0.0.0 pobreflixtv.yachts
 0.0.0.0 pobreflixtv1filmes.com
 0.0.0.0 pobreflixtvbiz.com
@@ -131454,6 +131470,7 @@
 0.0.0.0 redecanais.af
 0.0.0.0 redecanais.at
 0.0.0.0 redecanais.beer
+0.0.0.0 redecanais.bi
 0.0.0.0 redecanais.bid
 0.0.0.0 redecanais.boo
 0.0.0.0 redecanais.by
@@ -134675,6 +134692,7 @@
 0.0.0.0 seriesflixpop.com
 0.0.0.0 seriesflixpro.com
 0.0.0.0 seriesflixs.us
+0.0.0.0 seriesflixtube.com
 0.0.0.0 seriesflixtv.se
 0.0.0.0 seriesflixweb.asia
 0.0.0.0 seriesflixweb.cfd
@@ -137784,6 +137802,7 @@
 0.0.0.0 superflix50.lol
 0.0.0.0 superflix53.lol
 0.0.0.0 superflix55.lol
+0.0.0.0 superflix57.lol
 0.0.0.0 superflixapi.baby
 0.0.0.0 superflixapi.beer
 0.0.0.0 superflixapi.boats
@@ -139847,6 +139866,7 @@
 0.0.0.0 tkyygz.39xf4z5hq.com
 0.0.0.0 tl.ld1f7o5.com
 0.0.0.0 tl4b2h.com
+0.0.0.0 tl9q1ndl.mn2gecrs38k.com
 0.0.0.0 tldl0gakxg8x.cdncdn4.online
 0.0.0.0 tlftp4ve2tt0.cdnmore2.top
 0.0.0.0 tlj1xh.bet
@@ -140267,9 +140287,11 @@
 0.0.0.0 torrentdosfilmes.lol
 0.0.0.0 torrentdosfilmes.shop
 0.0.0.0 torrentdosfilmes1.site
+0.0.0.0 torrentdosfilmes4.com
 0.0.0.0 torrentfilmehds.net
 0.0.0.0 torrentfilmeshd.net
 0.0.0.0 torrentfilmeshd2.org
+0.0.0.0 torrentfilmeshd3.org
 0.0.0.0 torrentfilmeshds.org
 0.0.0.0 torrentfilmeshdv2.org
 0.0.0.0 torrentfilmesx.com
@@ -145012,6 +145034,7 @@
 0.0.0.0 vizer.click
 0.0.0.0 vizer.courses
 0.0.0.0 vizer.digital
+0.0.0.0 vizer.dog
 0.0.0.0 vizer.fan
 0.0.0.0 vizer.forum
 0.0.0.0 vizer.garden
@@ -151513,6 +151536,7 @@
 0.0.0.0 xfcon.sbs
 0.0.0.0 xfg6.unifique.work
 0.0.0.0 xfilmes.cc
+0.0.0.0 xfilmes2.com
 0.0.0.0 xfilmeseserieshd.org
 0.0.0.0 xfilmeshd.com
 0.0.0.0 xfilmestorrents.org
@@ -153021,6 +153045,7 @@
 0.0.0.0 youcine.lol
 0.0.0.0 youcine.mom
 0.0.0.0 youcine.my
+0.0.0.0 youcine.net
 0.0.0.0 youcine.page
 0.0.0.0 youcine.se
 0.0.0.0 youcine.shop
