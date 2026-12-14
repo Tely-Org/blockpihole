@@ -71696,6 +71696,7 @@
 0.0.0.0 auth7.click
 0.0.0.0 authentic-x.online
 0.0.0.0 authority-dogfood.com
+0.0.0.0 autlander.com
 0.0.0.0 autlander.com.br
 0.0.0.0 auto147-pgslot.com
 0.0.0.0 autobedrijfwesterhuis.nl
@@ -116376,6 +116377,7 @@
 0.0.0.0 midasdasorte.fun
 0.0.0.0 midasgaming.io
 0.0.0.0 midasgoldentouchdemo.com
+0.0.0.0 midia101.com
 0.0.0.0 midia101.com.br
 0.0.0.0 midiaaccounts.shop
 0.0.0.0 midiadigital.cfd
