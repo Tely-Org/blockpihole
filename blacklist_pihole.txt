@@ -93139,8 +93139,6 @@
 0.0.0.0 dfek989.bid
 0.0.0.0 dff.bet
 0.0.0.0 dffe5e8e83e8819a88d5feb479b13.cloudflaire
-0.0.0.0 dfg.com.br
-0.0.0.0 dfgames.com.br
 0.0.0.0 dfk865.bet
 0.0.0.0 dfks-83-fsy30fs-38fsjif.xyz
 0.0.0.0 dfmfha.258.game
