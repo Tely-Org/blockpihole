@@ -11368,6 +11368,7 @@
 0.0.0.0 123movie.work
 0.0.0.0 123movie.works
 0.0.0.0 123movie.xyz
+0.0.0.0 123moviecodes.com
 0.0.0.0 123movieday.org
 0.0.0.0 123moviees.com
 0.0.0.0 123moviefree.club
@@ -11418,7 +11419,9 @@
 0.0.0.0 123movies4k.ltd
 0.0.0.0 123movies4kwatch.com
 0.0.0.0 123movies4ufree.com
+0.0.0.0 123movies4ufree.org
 0.0.0.0 123movies4up.net
+0.0.0.0 123movies4you.org
 0.0.0.0 123movies8.com
 0.0.0.0 123movies8.me
 0.0.0.0 123movies9.art
@@ -11448,6 +11451,7 @@
 0.0.0.0 123moviesbet.com
 0.0.0.0 123moviesbiz.com
 0.0.0.0 123moviesd.xyz
+0.0.0.0 123moviesdaily.pro
 0.0.0.0 123moviesdb.net
 0.0.0.0 123moviese.lol
 0.0.0.0 123moviesfast.com
@@ -11490,6 +11494,7 @@
 0.0.0.0 123moviesonly.com
 0.0.0.0 123moviesott.com
 0.0.0.0 123moviespack.com
+0.0.0.0 123moviespro.info
 0.0.0.0 123moviess.cloud
 0.0.0.0 123moviess.mov
 0.0.0.0 123moviess.vu
@@ -11501,8 +11506,10 @@
 0.0.0.0 123moviesto.info
 0.0.0.0 123moviesto.lat
 0.0.0.0 123moviestola.com
+0.0.0.0 123movieswood.com
 0.0.0.0 123moviesx.top
 0.0.0.0 123moviesy.xyz
+0.0.0.0 123moviesyes.com
 0.0.0.0 123moviesz.com.cv
 0.0.0.0 123movieszfree.day
 0.0.0.0 123movietoo.com
@@ -75254,6 +75261,7 @@
 0.0.0.0 assistirfilmes.cc
 0.0.0.0 assistirfilmes2.site
 0.0.0.0 assistirfilmes3.site
+0.0.0.0 assistirfilmes4.site
 0.0.0.0 assistirfilmeshdonline.com
 0.0.0.0 assistirfilmesonlinedublado.com
 0.0.0.0 assistirfilmespobreflix.com
@@ -82653,6 +82661,7 @@
 0.0.0.0 blubluplay.site
 0.0.0.0 bludv.ru
 0.0.0.0 bludv.site
+0.0.0.0 bludv2.com
 0.0.0.0 bludv2.xyz
 0.0.0.0 bludvfilmes1.xyz
 0.0.0.0 bludvfilmes2.xyz
@@ -86824,6 +86833,7 @@
 0.0.0.0 c111.org
 0.0.0.0 c111x.com
 0.0.0.0 c1229bet.com
+0.0.0.0 c123movies.cc
 0.0.0.0 c1400win.com
 0.0.0.0 c151ls.bet
 0.0.0.0 c1598qb6hd.pofewovojoji.info
@@ -91537,11 +91547,13 @@
 0.0.0.0 cuevana-8.lol
 0.0.0.0 cuevana-8.plus
 0.0.0.0 cuevana-hd.click
+0.0.0.0 cuevana-online.art
 0.0.0.0 cuevana.bar
 0.0.0.0 cuevana.cam
 0.0.0.0 cuevana.cz
 0.0.0.0 cuevana.garden
 0.0.0.0 cuevana.homes
+0.0.0.0 cuevana.org.es
 0.0.0.0 cuevana.sex
 0.0.0.0 cuevana.skin
 0.0.0.0 cuevana.st
@@ -91552,6 +91564,7 @@
 0.0.0.0 cuevana1.cyou
 0.0.0.0 cuevana1.homes
 0.0.0.0 cuevana1.mom
+0.0.0.0 cuevana1.shop
 0.0.0.0 cuevana16.xyz
 0.0.0.0 cuevana2.im
 0.0.0.0 cuevana22.com
@@ -91570,6 +91583,7 @@
 0.0.0.0 cuevana3.top
 0.0.0.0 cuevana3.vc
 0.0.0.0 cuevana365.live
+0.0.0.0 cuevana3ai.com
 0.0.0.0 cuevana3es.com
 0.0.0.0 cuevana3hd.lat
 0.0.0.0 cuevana3hd.one
@@ -91583,12 +91597,15 @@
 0.0.0.0 cuevana3site.com
 0.0.0.0 cuevana3tv.buzz
 0.0.0.0 cuevana3tv.lat
+0.0.0.0 cuevana3z.one
+0.0.0.0 cuevana3z.rest
 0.0.0.0 cuevana4.space
 0.0.0.0 cuevana6.biz
 0.0.0.0 cuevana69.com
 0.0.0.0 cuevana8.lat
 0.0.0.0 cuevana8.net
 0.0.0.0 cuevana8.world
+0.0.0.0 cuevanacc.xyz
 0.0.0.0 cuevanae.ink
 0.0.0.0 cuevanae.net
 0.0.0.0 cuevanaes.buzz
@@ -97373,6 +97390,7 @@
 0.0.0.0 f10.game
 0.0.0.0 f1183bet.com
 0.0.0.0 f11uubet.com
+0.0.0.0 f123moviesfree.com
 0.0.0.0 f1516bet.com
 0.0.0.0 f168betwin.com
 0.0.0.0 f175rb.com
@@ -99005,6 +99023,7 @@
 0.0.0.0 filmfox.org
 0.0.0.0 filmincuk.org
 0.0.0.0 filmize.pro
+0.0.0.0 filmizeonline.my
 0.0.0.0 filmlinks4u.xyz
 0.0.0.0 filmovie.org
 0.0.0.0 filmovienow.com
@@ -100657,6 +100676,7 @@
 0.0.0.0 futbolparatodos.ad
 0.0.0.0 futbolparatodos.sx
 0.0.0.0 futbolparatodos.vg
+0.0.0.0 futbolparatodostv.la
 0.0.0.0 futbolslibretv.su
 0.0.0.0 futcanarinhos.com
 0.0.0.0 futcombinada.net
@@ -100684,6 +100704,7 @@
 0.0.0.0 futebolplayhd.app
 0.0.0.0 futebolplayhd.biz
 0.0.0.0 futebolplayhd.cyou
+0.0.0.0 futebolplayhd.digital
 0.0.0.0 futebolplayhd.lat
 0.0.0.0 futebolplayhd.ooo
 0.0.0.0 futebolplayhd1.shop
@@ -103166,6 +103187,7 @@
 0.0.0.0 godsofplinko.bet
 0.0.0.0 godwenof88.top
 0.0.0.0 gofilmes.cyou
+0.0.0.0 gofilmes.lat
 0.0.0.0 goflix20.lol
 0.0.0.0 goflix40.lol
 0.0.0.0 gofun.games
@@ -105628,6 +105650,9 @@
 0.0.0.0 himovies.org.im
 0.0.0.0 himovies.page
 0.0.0.0 himovies.vg
+0.0.0.0 himoviess.cyou
+0.0.0.0 himoviess.lol
+0.0.0.0 himoviess.shop
 0.0.0.0 himoviessx.co
 0.0.0.0 himoviestv.lol
 0.0.0.0 himoviesx.my
@@ -121472,14 +121497,18 @@
 0.0.0.0 megacanais.org
 0.0.0.0 megacanaistv.space
 0.0.0.0 megacine.asia
+0.0.0.0 megacine.autos
 0.0.0.0 megacine.boats
 0.0.0.0 megacine.casa
 0.0.0.0 megacine.cyou
 0.0.0.0 megacine.homes
 0.0.0.0 megacine.online
+0.0.0.0 megacine.reisen
+0.0.0.0 megacine.yachts
 0.0.0.0 megacinehd.com.br
 0.0.0.0 megacinema2.site
 0.0.0.0 megacinema3.site
+0.0.0.0 megacinema4.site
 0.0.0.0 megacineon.biz
 0.0.0.0 megaclub.pro
 0.0.0.0 megadice.club
@@ -121514,6 +121543,7 @@
 0.0.0.0 megafilmeshd.host
 0.0.0.0 megafilmeshd.life
 0.0.0.0 megafilmeshd.live
+0.0.0.0 megafilmeshd.locker
 0.0.0.0 megafilmeshd.men
 0.0.0.0 megafilmeshd.monster
 0.0.0.0 megafilmeshd.pw
@@ -122556,6 +122586,7 @@
 0.0.0.0 mmdty1.com
 0.0.0.0 mmes075.lat
 0.0.0.0 mmeu.top
+0.0.0.0 mmfilmes.autos
 0.0.0.0 mmfilmes.buzz
 0.0.0.0 mmfilmes.click
 0.0.0.0 mmfilmes.lol
@@ -129983,6 +130014,7 @@
 0.0.0.0 pelisplus21.lat
 0.0.0.0 pelisplus24.me
 0.0.0.0 pelisplus2hd.online
+0.0.0.0 pelisplus2hd.top
 0.0.0.0 pelisplusflix.lat
 0.0.0.0 pelisplushd.at
 0.0.0.0 pelisplushd.boutique
@@ -150478,6 +150510,7 @@
 0.0.0.0 vizer.beer
 0.0.0.0 vizer.best
 0.0.0.0 vizer.bid
+0.0.0.0 vizer.bio
 0.0.0.0 vizer.biz
 0.0.0.0 vizer.blog
 0.0.0.0 vizer.bond
@@ -150486,7 +150519,9 @@
 0.0.0.0 vizer.cl
 0.0.0.0 vizer.click
 0.0.0.0 vizer.courses
+0.0.0.0 vizer.date
 0.0.0.0 vizer.digital
+0.0.0.0 vizer.diy
 0.0.0.0 vizer.dog
 0.0.0.0 vizer.fan
 0.0.0.0 vizer.forum
@@ -150495,6 +150530,7 @@
 0.0.0.0 vizer.host
 0.0.0.0 vizer.it.com
 0.0.0.0 vizer.life
+0.0.0.0 vizer.locker
 0.0.0.0 vizer.lol
 0.0.0.0 vizer.men
 0.0.0.0 vizer.mom
@@ -150510,6 +150546,9 @@
 0.0.0.0 vizer.website
 0.0.0.0 vizer.wiki
 0.0.0.0 vizer.win
+0.0.0.0 vizerapp.homes
+0.0.0.0 vizerassistindo.homes
+0.0.0.0 vizerbr.homes
 0.0.0.0 vizerflix.lat
 0.0.0.0 vizero.buzz
 0.0.0.0 vizertv.autos
@@ -150536,6 +150575,7 @@
 0.0.0.0 vizertv.zone
 0.0.0.0 vizerz1.site
 0.0.0.0 vizerz2.site
+0.0.0.0 vizerz3.site
 0.0.0.0 vizinho777.net
 0.0.0.0 vizinho777.vip
 0.0.0.0 vizinhopg.top
@@ -155772,9 +155812,11 @@
 0.0.0.0 www.mcmwin238.com
 0.0.0.0 www.mcmwin33i.com
 0.0.0.0 www.mcmwin6pju.com
+0.0.0.0 www.megacine.garden
 0.0.0.0 www.megacine.online
 0.0.0.0 www.megafilmes.quest
 0.0.0.0 www.megafilmeshd.date
+0.0.0.0 www.megafilmeshd.food
 0.0.0.0 www.megafilmeshd50.autos
 0.0.0.0 www.megafilmeshd50.beauty
 0.0.0.0 www.megafilmeshd50.boats
@@ -156316,12 +156358,14 @@
 0.0.0.0 www.unitvbr.com
 0.0.0.0 www.unitvbr.site
 0.0.0.0 www.unitvfacil.top
+0.0.0.0 www.unitvfreeplus.com
 0.0.0.0 www.unitvip.com.br
 0.0.0.0 www.unitvoficial.fun
 0.0.0.0 www.unitvoficialplanos.com.br
 0.0.0.0 www.unitvoriginal.online
 0.0.0.0 www.unitvparatodos.com
 0.0.0.0 www.unitvplay.online
+0.0.0.0 www.unitvpro.online
 0.0.0.0 www.unitvrecargaoficialvip.com.br
 0.0.0.0 www.unitvrecargas.pro
 0.0.0.0 www.unitvvoficialrecarga.com.br
