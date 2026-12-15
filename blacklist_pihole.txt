@@ -124642,6 +124642,7 @@
 0.0.0.0 netbetcassino.top
 0.0.0.0 netcine.asia
 0.0.0.0 netcine.buzz
+0.0.0.0 netcine.homes
 0.0.0.0 netcine.mom
 0.0.0.0 netcine.wiki
 0.0.0.0 netcinebc.lat
@@ -124663,6 +124664,7 @@
 0.0.0.0 netcineva.lat
 0.0.0.0 netcinevu.lat
 0.0.0.0 netcinewy.lat
+0.0.0.0 netcinexx.lat
 0.0.0.0 netcineye.lat
 0.0.0.0 netcinezz.lat
 0.0.0.0 netcoreapicdn.com
@@ -155813,6 +155815,7 @@
 0.0.0.0 www.nerdfilmestorrent.com
 0.0.0.0 www.nerdtorrents.com
 0.0.0.0 www.nerdxfilmes.com
+0.0.0.0 www.netcine.garden
 0.0.0.0 www.netcinerave.site
 0.0.0.0 www.newpubslz.com
 0.0.0.0 www.niowin4mz.com
@@ -157181,7 +157184,9 @@
 0.0.0.0 xilften.fr
 0.0.0.0 xilften.lovable.app
 0.0.0.0 xilften.stream
+0.0.0.0 xilften.sx
 0.0.0.0 xilftentv.lat
+0.0.0.0 xilftentv.top
 0.0.0.0 xilofone777.app
 0.0.0.0 xilofone777.bet
 0.0.0.0 xilofone777.fun
