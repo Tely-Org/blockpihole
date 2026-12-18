@@ -91726,6 +91726,7 @@
 0.0.0.0 captainsbet.ng
 0.0.0.0 captainsbet.ro
 0.0.0.0 captainsbet.si
+0.0.0.0 captainsbet.xn--qxam.com
 0.0.0.0 captainsbet.xyz
 0.0.0.0 captainsbet1.bond
 0.0.0.0 captainsbet2.bond
