@@ -93115,6 +93115,7 @@
 0.0.0.0 ceriaqqwin.com
 0.0.0.0 certaoficial.lovable.app
 0.0.0.0 certezapg.com
+0.0.0.0 certificadosuperior.com.br
 0.0.0.0 certopg.com
 0.0.0.0 certoqueta.site
 0.0.0.0 cerveja.lat
@@ -94702,7 +94703,9 @@
 0.0.0.0 comporpg.one
 0.0.0.0 comporpg.vip
 0.0.0.0 comprardiploma.blog
+0.0.0.0 comprardiplomasuperior.com.br
 0.0.0.0 comprardomnio.live
+0.0.0.0 comprarensinosuperior.com
 0.0.0.0 comprarpg.app
 0.0.0.0 comprarpg.vip
 0.0.0.0 comprarunitvoficial.com.br
@@ -94711,6 +94714,7 @@
 0.0.0.0 comprass.click
 0.0.0.0 comprasup.com
 0.0.0.0 comprazen.com.br
+0.0.0.0 comprediplomas.com
 0.0.0.0 comprehensive-rance.pages.dev
 0.0.0.0 compreimediato.com.br
 0.0.0.0 comprenashein.com
@@ -97427,6 +97431,10 @@
 0.0.0.0 diorse.net
 0.0.0.0 diorse.vip
 0.0.0.0 diorse.win
+0.0.0.0 diplomacomgarantia.com
+0.0.0.0 diplomacomprado.com.br
+0.0.0.0 diplomaoriginal.com.br
+0.0.0.0 diplomareconhecido.com.br
 0.0.0.0 diplomassuperior.com
 0.0.0.0 diplomasuperioronline.com
 0.0.0.0 diqk175.top
@@ -102018,6 +102026,7 @@
 0.0.0.0 fachai68.info
 0.0.0.0 fachai68.net
 0.0.0.0 facil.cfd
+0.0.0.0 facilitadiplomas.com
 0.0.0.0 facilitaminhavida.xyz
 0.0.0.0 facilithy.xyz
 0.0.0.0 facilityapp.top
