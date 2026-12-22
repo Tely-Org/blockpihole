@@ -95319,6 +95319,7 @@
 0.0.0.0 canaistop.casa
 0.0.0.0 canaistop.club
 0.0.0.0 canaistop.help
+0.0.0.0 canaistop.tech
 0.0.0.0 canaistop1.asia
 0.0.0.0 canaistop1.beer
 0.0.0.0 canaistop1.casa
@@ -135257,8 +135258,10 @@
 0.0.0.0 netaxiom.online
 0.0.0.0 netbetcassino.top
 0.0.0.0 netcine.asia
+0.0.0.0 netcine.bid
 0.0.0.0 netcine.buzz
 0.0.0.0 netcine.homes
+0.0.0.0 netcine.life
 0.0.0.0 netcine.mom
 0.0.0.0 netcine.wiki
 0.0.0.0 netcinebc.lat
