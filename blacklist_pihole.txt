@@ -122985,6 +122985,7 @@
 0.0.0.0 dani777.com
 0.0.0.0 danielboxip.site
 0.0.0.0 danielcpz.top
+0.0.0.0 danielgarciaevento.com
 0.0.0.0 danimoreno.com.br
 0.0.0.0 danitv.org
 0.0.0.0 danj8290jds8ujwdjdads.vip
